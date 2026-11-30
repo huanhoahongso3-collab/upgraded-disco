@@ -494,6 +494,12 @@
     .line 52
     invoke-virtual {p1, p2, v1}, Landroid/webkit/WebView;->evaluateJavascript(Ljava/lang/String;Landroid/webkit/ValueCallback;)V
 
+    invoke-static {}, Lzua;->spoofJs()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2, v1}, Landroid/webkit/WebView;->evaluateJavascript(Ljava/lang/String;Landroid/webkit/ValueCallback;)V
+
     .line 53
     .line 54
     .line 55
@@ -551,6 +557,8 @@
 
     .line 1
     invoke-super {p0, p1, p2, p3}, Landroid/webkit/WebViewClient;->onPageStarted(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V
+
+    invoke-static {p1, p2}, Lzua;->fix(Landroid/webkit/WebView;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -1642,7 +1650,9 @@
 .end method
 
 .method public final shouldOverrideUrlLoading(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Z
-    .locals 0
+    .locals 1
+
+    move-object v0, p1
 
     .line 1
     if-eqz p2, :cond_0
@@ -1667,6 +1677,8 @@
     .line 11
     .line 12
     move-result-object p1
+
+    invoke-static {v0, p1}, Lzua;->apply(Landroid/webkit/WebView;Ljava/lang/String;)V
 
     .line 13
     :cond_0
