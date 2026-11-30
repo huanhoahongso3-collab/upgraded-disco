@@ -2999,9 +2999,9 @@
     :try_start_w_ms
     const-class v0, Landroid/media/session/MediaSession;
 
-    new-instance v1, Lax;
+    new-instance v1, Lay;
 
-    invoke-direct {v1}, Lax;-><init>()V
+    invoke-direct {v1}, Lay;-><init>()V
 
     const-class v2, Landroid/media/MediaMetadata;
 

@@ -370,41 +370,8 @@
     .line 104
     .line 105
     :catch_2
-    invoke-static {}, Landroid/os/Process;->myPid()I
-
-    .line 106
-    .line 107
-    .line 108
-    move-result p1
-
-    .line 109
-    invoke-static {p1}, Landroid/os/Process;->killProcess(I)V
-
-    .line 110
-    .line 111
-    .line 112
-    const/4 p1, 0x1
-
-    .line 113
-    invoke-static {p1}, Ljava/lang/System;->exit(I)V
-
-    .line 114
-    .line 115
-    .line 116
-    new-instance p1, Ljava/lang/SecurityException;
-
-    .line 117
-    .line 118
-    const-string v0, "Security check failed"
-
-    .line 119
-    .line 120
-    invoke-direct {p1, v0, p0}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 121
-    .line 122
-    .line 123
-    throw p1
+    const-string p1, ""
+    return-object p1
 .end method
 
 .method public static b(Landroid/content/Context;)[B
