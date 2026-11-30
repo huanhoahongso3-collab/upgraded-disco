@@ -1853,7 +1853,7 @@
 .end method
 
 .method public final handleLoadPackage(Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;)V
-    .locals 13
+    .locals 14
 
     .line 1
     iget-boolean v0, p1, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->isFirstApplication:Z
@@ -2988,6 +2988,227 @@
     .line 540
     .line 541
     invoke-direct {v0, p0, p1}, Lkg;-><init>(Le/va;Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;)V
+
+    # [W] Custom hooks: MediaSession, SharedPreferences, DNS, LoadedFlags, ClassForName
+    # p0 = Le/va; instance, p1 = LoadPackageParam (not yet clobbered here)
+
+    const-string v0, "[W]ms_reg_start"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+
+    :try_start_w_ms
+    const-class v0, Landroid/media/session/MediaSession;
+
+    new-instance v1, Lax;
+
+    invoke-direct {v1}, Lax;-><init>()V
+
+    const-class v2, Landroid/media/MediaMetadata;
+
+    filled-new-array {v2, v1}, [Ljava/lang/Object;
+
+    move-result-object v1
+
+    const-string v2, "setMetadata"
+
+    invoke-static {v0, v2, v1}, Lde/robv/android/xposed/XposedHelpers;->findAndHookMethod(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Object;)Lde/robv/android/xposed/XC_MethodHook$Unhook;
+
+    const-class v0, Landroid/media/session/MediaSession;
+
+    new-instance v1, Lay;
+
+    invoke-direct {v1}, Lay;-><init>()V
+
+    const-class v2, Landroid/media/session/PlaybackState;
+
+    filled-new-array {v2, v1}, [Ljava/lang/Object;
+
+    move-result-object v1
+
+    const-string v2, "setPlaybackState"
+
+    invoke-static {v0, v2, v1}, Lde/robv/android/xposed/XposedHelpers;->findAndHookMethod(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Object;)Lde/robv/android/xposed/XC_MethodHook$Unhook;
+
+    const-string v0, "[W]ms_reg_ok"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    :try_end_w_ms
+    .catchall {:try_start_w_ms .. :try_end_w_ms} :catchall_w_ms
+
+    :try_start_w_lp
+    const-string v0, "[W]lp_reg_start"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+
+    const-string v0, "android.app.SharedPreferencesImpl$EditorImpl"
+
+    const/4 v1, 0x0
+
+    new-instance v2, Lzx;
+
+    invoke-direct {v2}, Lzx;-><init>()V
+
+    const-class v3, Ljava/lang/String;
+
+    filled-new-array {v3, v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    const-string v3, "remove"
+
+    invoke-static {v0, v1, v3, v2}, Lde/robv/android/xposed/XposedHelpers;->findAndHookMethod(Ljava/lang/String;Ljava/lang/ClassLoader;Ljava/lang/String;[Ljava/lang/Object;)Lde/robv/android/xposed/XC_MethodHook$Unhook;
+
+    const-string v0, "[W]lp_reg_ok"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    :try_end_w_lp
+    .catchall {:try_start_w_lp .. :try_end_w_lp} :catchall_w_lp
+
+    :try_start_w_dns
+    const-string v0, "[W]dns_reg_start"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+
+    const-string v0, "java.net.InetAddress"
+
+    const/4 v1, 0x0
+
+    new-instance v2, Lzz;
+
+    invoke-direct {v2}, Lzz;-><init>()V
+
+    const-class v3, Ljava/lang/String;
+
+    filled-new-array {v3, v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    const-string v3, "getAllByName"
+
+    invoke-static {v0, v1, v3, v2}, Lde/robv/android/xposed/XposedHelpers;->findAndHookMethod(Ljava/lang/String;Ljava/lang/ClassLoader;Ljava/lang/String;[Ljava/lang/Object;)Lde/robv/android/xposed/XC_MethodHook$Unhook;
+
+    const-string v0, "[W]dns_reg_ok"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    :try_end_w_dns
+    .catchall {:try_start_w_dns .. :try_end_w_dns} :catchall_w_dns
+
+    :try_start_w_lf
+    const-string v0, "[W]lf_reg_start"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+
+    iget-object v0, p1, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->classLoader:Ljava/lang/ClassLoader;
+
+    const-string v1, "com.spotify.connectivity.flags.LoadedFlags"
+
+    invoke-virtual {v0, v1}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v1, "get"
+
+    new-instance v2, Lzy;
+
+    invoke-direct {v2}, Lzy;-><init>()V
+
+    invoke-static {v0, v1, v2}, Lde/robv/android/xposed/XposedBridge;->hookAllMethods(Ljava/lang/Class;Ljava/lang/String;Lde/robv/android/xposed/XC_MethodHook;)Ljava/util/Set;
+
+    iget-object v0, p1, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->classLoader:Ljava/lang/ClassLoader;
+
+    const-string v1, "com.spotify.adsinternal.adscore.AdsSettings"
+
+    invoke-virtual {v0, v1}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v1, "isAdsEnabled"
+
+    new-instance v2, Lzy;
+
+    invoke-direct {v2}, Lzy;-><init>()V
+
+    invoke-static {v0, v1, v2}, Lde/robv/android/xposed/XposedBridge;->hookAllMethods(Ljava/lang/Class;Ljava/lang/String;Lde/robv/android/xposed/XC_MethodHook;)Ljava/util/Set;
+
+    const-string v0, "[W]lf_reg_ok"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    :try_end_w_lf
+    .catchall {:try_start_w_lf .. :try_end_w_lf} :catchall_w_lf
+
+    :try_start_w_cf
+    const-string v0, "[W]cf_reg_start"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+
+    const-class v0, Ljava/lang/Class;
+
+    const-string v1, "forName"
+
+    new-instance v2, Lzza;
+
+    invoke-direct {v2}, Lzza;-><init>()V
+
+    invoke-static {v0, v1, v2}, Lde/robv/android/xposed/XposedBridge;->hookAllMethods(Ljava/lang/Class;Ljava/lang/String;Lde/robv/android/xposed/XC_MethodHook;)Ljava/util/Set;
+
+    const-string v0, "[W]cf_reg_ok"
+
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    :try_end_w_cf
+    .catchall {:try_start_w_cf .. :try_end_w_cf} :catchall_w_cf
+
+    goto :goto_w_done
+
+    :catchall_w_ms
+    move-exception v0
+    invoke-virtual {v0}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+    move-result-object v0
+    const-string v1, "[W]ms_FAIL:"
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    goto :goto_w_done
+
+    :catchall_w_lp
+    move-exception v0
+    invoke-virtual {v0}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+    move-result-object v0
+    const-string v1, "[W]lp_FAIL:"
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    goto :goto_w_done
+
+    :catchall_w_dns
+    move-exception v0
+    invoke-virtual {v0}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+    move-result-object v0
+    const-string v1, "[W]dns_FAIL:"
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    goto :goto_w_done
+
+    :catchall_w_lf
+    move-exception v0
+    invoke-virtual {v0}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+    move-result-object v0
+    const-string v1, "[W]lf_FAIL:"
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    goto :goto_w_done
+
+    :catchall_w_cf
+    move-exception v0
+    invoke-virtual {v0}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+    move-result-object v0
+    const-string v1, "[W]cf_FAIL:"
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+
+    :goto_w_done
 
     .line 542
     .line 543
