@@ -2989,8 +2989,8 @@
     .line 541
     invoke-direct {v0, p0, p1}, Lkg;-><init>(Le/va;Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;)V
 
-    # [W] Custom hooks: MediaSession, SharedPreferences, DNS, LoadedFlags, ClassForName
-    # p0 = Le/va; instance, p1 = LoadPackageParam (not yet clobbered here)
+    # save v0 (Lkg) and v2 (int 0x2) before hooks clobber them
+    move-object v13, v0
 
     const-string v0, "[W]ms_reg_start"
 
@@ -3209,6 +3209,10 @@
     invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
 
     :goto_w_done
+
+    # restore v0 = Lkg instance, v2 = 0x2 (clobbered by hooks above)
+    move-object v0, v13
+    const/4 v2, 0x2
 
     .line 542
     .line 543
