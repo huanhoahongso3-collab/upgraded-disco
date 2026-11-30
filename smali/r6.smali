@@ -1,17 +1,59 @@
-.class public interface abstract Lr6;
+.class public final synthetic Lr6;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
+
+
+# instance fields
+.field public final synthetic a:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lr6;->a:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract c()Landroid/content/ClipData;
-.end method
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 1
 
-.method public abstract e()I
-.end method
+    .line 1
+    new-instance v0, Ljava/lang/Thread;
 
-.method public abstract g()Landroid/view/ContentInfo;
-.end method
+    .line 2
+    .line 3
+    iget-object p0, p0, Lr6;->a:Ljava/lang/String;
 
-.method public abstract o()I
+    .line 4
+    .line 5
+    invoke-direct {v0, p1, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const/16 p0, 0xa
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, p0}, Ljava/lang/Thread;->setPriority(I)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-object v0
 .end method

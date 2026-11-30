@@ -1,330 +1,181 @@
-.class public final Lyp;
+.class public final synthetic Lyp;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:Landroid/widget/LinearLayout;
+.field public final synthetic a:I
 
-.field public final synthetic b:Landroid/view/View;
-
-.field public final synthetic c:F
+.field public final synthetic b:Lzp;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/LinearLayout;Landroid/view/View;F)V
+.method public synthetic constructor <init>(Lzp;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lyp;->a:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lyp;->b:Lzp;
+
     .line 4
-    iput-object p1, p0, Lyp;->a:Landroid/widget/LinearLayout;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lyp;->b:Landroid/view/View;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput p3, p0, Lyp;->c:F
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onPreDraw()Z
-    .locals 8
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lyp;->a:Landroid/widget/LinearLayout;
+    iget v0, p0, Lyp;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    iget-object p0, p0, Lyp;->b:Lzp;
 
     .line 4
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
-    move-result-object v1
-
     .line 7
-    invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
-
     .line 8
+    iget-object p0, p0, Lzp;->b:Lbq;
+
     .line 9
     .line 10
-    const/4 v1, 0x1
+    iget-object p0, p0, Lbq;->j:Landroid/widget/TextView;
 
     .line 11
-    const/high16 v2, 0x40000000    # 2.0f
-
     .line 12
-    .line 13
-    iget-object v3, p0, Lyp;->b:Landroid/view/View;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 13
     .line 14
     .line 15
-    if-eqz v3, :cond_0
+    move-result-object p1
 
     .line 16
+    check-cast p1, Ljava/lang/Integer;
+
     .line 17
-    new-instance v4, Landroid/graphics/Rect;
-
     .line 18
-    .line 19
-    invoke-direct {v4}, Landroid/graphics/Rect;-><init>()V
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
+    .line 19
     .line 20
     .line 21
+    move-result p1
+
     .line 22
-    invoke-virtual {v3, v4}, Landroid/view/View;->getGlobalVisibleRect(Landroid/graphics/Rect;)Z
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     .line 23
     .line 24
     .line 25
-    const/4 v3, 0x2
+    move-result-object v0
 
     .line 26
-    new-array v3, v3, [I
+    iput p1, v0, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     .line 27
     .line 28
-    invoke-virtual {v0, v3}, Landroid/view/View;->getLocationOnScreen([I)V
+    invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 29
     .line 30
     .line 31
-    const/high16 v5, 0x43340000    # 180.0f
+    return-void
 
     .line 32
+    :pswitch_0
+    iget-object p0, p0, Lzp;->b:Lbq;
+
     .line 33
-    iget p0, p0, Lyp;->c:F
-
     .line 34
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
     .line 35
-    mul-float/2addr v5, p0
-
     .line 36
-    const/high16 v6, 0x43a00000    # 320.0f
-
     .line 37
+    move-result-object p1
+
     .line 38
-    mul-float/2addr v6, p0
+    check-cast p1, Ljava/lang/Float;
 
     .line 39
-    iget p0, v4, Landroid/graphics/Rect;->left:I
-
     .line 40
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
     .line 41
-    int-to-float p0, p0
-
     .line 42
-    invoke-virtual {v4}, Landroid/graphics/Rect;->width()I
-
     .line 43
+    move-result p1
+
     .line 44
+    invoke-static {p0, p1}, Lbq;->d(Lbq;F)V
+
     .line 45
-    move-result v7
-
     .line 46
-    int-to-float v7, v7
-
     .line 47
-    div-float/2addr v7, v2
+    return-void
 
     .line 48
-    add-float/2addr v7, p0
+    :pswitch_1
+    iget-object p0, p0, Lzp;->b:Lbq;
 
     .line 49
-    add-float/2addr v7, v5
-
     .line 50
-    iget p0, v4, Landroid/graphics/Rect;->top:I
+    iget-object p0, p0, Lbq;->g:Lcom/google/android/material/appbar/MaterialToolbar;
 
     .line 51
     .line 52
-    int-to-float p0, p0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 53
-    invoke-virtual {v4}, Landroid/graphics/Rect;->height()I
-
     .line 54
     .line 55
+    move-result-object p1
+
     .line 56
-    move-result v4
+    check-cast p1, Ljava/lang/Float;
 
     .line 57
-    int-to-float v4, v4
-
     .line 58
-    div-float/2addr v4, v2
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 59
-    add-float/2addr v4, p0
-
     .line 60
-    add-float/2addr v4, v6
-
     .line 61
-    const/4 p0, 0x0
+    move-result p1
 
     .line 62
-    aget p0, v3, p0
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 63
     .line 64
-    int-to-float p0, p0
-
     .line 65
-    sub-float/2addr v7, p0
+    return-void
 
     .line 66
-    invoke-virtual {v0, v7}, Landroid/view/View;->setPivotX(F)V
+    nop
 
     .line 67
-    .line 68
-    .line 69
-    aget p0, v3, v1
-
-    .line 70
-    .line 71
-    int-to-float p0, p0
-
-    .line 72
-    sub-float/2addr v4, p0
-
-    .line 73
-    invoke-virtual {v0, v4}, Landroid/view/View;->setPivotY(F)V
-
-    .line 74
-    .line 75
-    .line 76
-    goto :goto_0
-
-    .line 77
-    :cond_0
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
-
-    .line 78
-    .line 79
-    .line 80
-    move-result p0
-
-    .line 81
-    int-to-float p0, p0
-
-    .line 82
-    div-float/2addr p0, v2
-
-    .line 83
-    invoke-virtual {v0, p0}, Landroid/view/View;->setPivotX(F)V
-
-    .line 84
-    .line 85
-    .line 86
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    .line 87
-    .line 88
-    .line 89
-    move-result p0
-
-    .line 90
-    int-to-float p0, p0
-
-    .line 91
-    div-float/2addr p0, v2
-
-    .line 92
-    invoke-virtual {v0, p0}, Landroid/view/View;->setPivotY(F)V
-
-    .line 93
-    .line 94
-    .line 95
-    :goto_0
-    invoke-virtual {v0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    .line 96
-    .line 97
-    .line 98
-    move-result-object p0
-
-    .line 99
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    .line 100
-    .line 101
-    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->scaleX(F)Landroid/view/ViewPropertyAnimator;
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-object p0
-
-    .line 105
-    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->scaleY(F)Landroid/view/ViewPropertyAnimator;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object p0
-
-    .line 109
-    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
-
-    .line 110
-    .line 111
-    .line 112
-    move-result-object p0
-
-    .line 113
-    const-wide/16 v2, 0x3e8
-
-    .line 114
-    .line 115
-    invoke-virtual {p0, v2, v3}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
-
-    .line 116
-    .line 117
-    .line 118
-    move-result-object p0
-
-    .line 119
-    new-instance v0, Landroid/view/animation/OvershootInterpolator;
-
-    .line 120
-    .line 121
-    const v2, 0x3f8ccccd    # 1.1f
-
-    .line 122
-    .line 123
-    .line 124
-    invoke-direct {v0, v2}, Landroid/view/animation/OvershootInterpolator;-><init>(F)V
-
-    .line 125
-    .line 126
-    .line 127
-    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
-
-    .line 128
-    .line 129
-    .line 130
-    move-result-object p0
-
-    .line 131
-    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
-
-    .line 132
-    .line 133
-    .line 134
-    return v1
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

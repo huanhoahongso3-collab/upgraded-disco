@@ -1,10 +1,10 @@
 .class public Lcom/google/android/material/search/SearchView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lu6;
-.implements Lng;
+.implements Ly6;
+.implements Lbh;
 
 
 # annotations
@@ -26,11 +26,11 @@
 
 .field public final C:Z
 
-.field public D:Lhp;
+.field public D:Ltp;
 
 .field public E:Ljava/util/HashMap;
 
-.field public final F:Lwo;
+.field public final F:Lip;
 
 .field public final a:Landroid/view/View;
 
@@ -46,7 +46,7 @@
 
 .field public final g:Lcom/google/android/material/appbar/MaterialToolbar;
 
-.field public final h:Lys;
+.field public final h:Ltt;
 
 .field public final i:Landroid/widget/TextView;
 
@@ -62,13 +62,13 @@
 
 .field public final o:Z
 
-.field public final p:Lpp;
+.field public final p:Lbq;
 
-.field public final q:Lt2;
+.field public final q:Lw2;
 
 .field public final r:Z
 
-.field public final s:Lz8;
+.field public final s:Le9;
 
 .field public final t:Ljava/util/LinkedHashSet;
 
@@ -112,7 +112,7 @@
 
     .line 12
     .line 13
-    invoke-static {v3, v2, v4, v1}, Lzf;->v(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {v3, v2, v4, v1}, Lpb;->s(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     .line 14
     .line 15
@@ -125,16 +125,16 @@
     .line 18
     .line 19
     .line 20
-    new-instance v1, Lt2;
+    new-instance v1, Lw2;
 
     .line 21
     .line 22
-    invoke-direct {v1, v0}, Lt2;-><init>(Lcom/google/android/material/search/SearchView;)V
+    invoke-direct {v1, v0}, Lw2;-><init>(Lcom/google/android/material/search/SearchView;)V
 
     .line 23
     .line 24
     .line 25
-    iput-object v1, v0, Lcom/google/android/material/search/SearchView;->q:Lt2;
+    iput-object v1, v0, Lcom/google/android/material/search/SearchView;->q:Lw2;
 
     .line 26
     .line 27
@@ -159,24 +159,24 @@
 
     .line 37
     .line 38
-    sget-object v1, Lhp;->b:Lhp;
+    sget-object v1, Ltp;->b:Ltp;
 
     .line 39
     .line 40
-    iput-object v1, v0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iput-object v1, v0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 41
     .line 42
-    new-instance v1, Lwo;
+    new-instance v1, Lip;
 
     .line 43
     .line 44
-    invoke-direct {v1, v0}, Lwo;-><init>(Lcom/google/android/material/search/SearchView;)V
+    invoke-direct {v1, v0}, Lip;-><init>(Lcom/google/android/material/search/SearchView;)V
 
     .line 45
     .line 46
     .line 47
-    iput-object v1, v0, Lcom/google/android/material/search/SearchView;->F:Lwo;
+    iput-object v1, v0, Lcom/google/android/material/search/SearchView;->F:Lip;
 
     .line 48
     .line 49
@@ -195,7 +195,7 @@
 
     .line 55
     .line 56
-    sget-object v3, Lxl;->v:[I
+    sget-object v3, Lhm;->v:[I
 
     .line 57
     .line 58
@@ -204,7 +204,7 @@
     .line 59
     .line 60
     .line 61
-    invoke-static/range {v1 .. v6}, Lzf;->n(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+    invoke-static/range {v1 .. v6}, Lmb;->o(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
     .line 62
     .line 63
@@ -574,11 +574,11 @@
     move-result-object v8
 
     .line 249
-    check-cast v8, Lys;
+    check-cast v8, Ltt;
 
     .line 250
     .line 251
-    iput-object v8, v0, Lcom/google/android/material/search/SearchView;->h:Lys;
+    iput-object v8, v0, Lcom/google/android/material/search/SearchView;->h:Ltt;
 
     .line 252
     .line 253
@@ -741,33 +741,33 @@
 
     .line 335
     .line 336
-    new-instance v8, Lpp;
+    new-instance v8, Lbq;
 
     .line 337
     .line 338
-    invoke-direct {v8, v1, v0, v13}, Lpp;-><init>(Landroid/content/Context;Lcom/google/android/material/search/SearchView;Z)V
+    invoke-direct {v8, v1, v0, v13}, Lbq;-><init>(Landroid/content/Context;Lcom/google/android/material/search/SearchView;Z)V
 
     .line 339
     .line 340
     .line 341
-    iput-object v8, v0, Lcom/google/android/material/search/SearchView;->p:Lpp;
+    iput-object v8, v0, Lcom/google/android/material/search/SearchView;->p:Lbq;
 
     .line 342
     .line 343
-    new-instance v8, Lz8;
+    new-instance v8, Le9;
 
     .line 344
     .line 345
-    invoke-direct {v8, v1}, Lz8;-><init>(Landroid/content/Context;)V
+    invoke-direct {v8, v1}, Le9;-><init>(Landroid/content/Context;)V
 
     .line 346
     .line 347
     .line 348
-    iput-object v8, v0, Lcom/google/android/material/search/SearchView;->s:Lz8;
+    iput-object v8, v0, Lcom/google/android/material/search/SearchView;->s:Le9;
 
     .line 349
     .line 350
-    new-instance v1, Lto;
+    new-instance v1, Lgp;
 
     .line 351
     .line 352
@@ -827,11 +827,11 @@
     .line 381
     .line 382
     .line 383
-    new-instance v1, Lqo;
+    new-instance v1, Ldp;
 
     .line 384
     .line 385
-    invoke-direct {v1, v0}, Lqo;-><init>(Lcom/google/android/material/search/SearchView;)V
+    invoke-direct {v1, v0}, Ldp;-><init>(Lcom/google/android/material/search/SearchView;)V
 
     .line 386
     .line 387
@@ -857,19 +857,19 @@
 
     .line 398
     :cond_1
-    new-instance v1, Lno;
+    new-instance v1, Lap;
 
     .line 399
     .line 400
     const/4 v2, 0x0
 
     .line 401
-    invoke-direct {v1, v0, v2}, Lno;-><init>(Lcom/google/android/material/search/SearchView;I)V
+    invoke-direct {v1, v0, v2}, Lap;-><init>(Lcom/google/android/material/search/SearchView;I)V
 
     .line 402
     .line 403
     .line 404
-    invoke-virtual {v14, v1}, Lys;->setNavigationOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v14, v1}, Ltt;->setNavigationOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 405
     .line 406
@@ -878,7 +878,7 @@
 
     .line 408
     .line 409
-    new-instance v1, Ll8;
+    new-instance v1, Lq8;
 
     .line 410
     .line 411
@@ -890,7 +890,7 @@
     move-result-object v2
 
     .line 415
-    invoke-direct {v1, v2}, Ll8;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, v2}, Lq8;-><init>(Landroid/content/Context;)V
 
     .line 416
     .line 417
@@ -908,7 +908,7 @@
     .line 423
     .line 424
     .line 425
-    invoke-static {v0, v3}, Lfb;->A(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {v0, v3}, Ll4;->z(Landroid/view/View;I)Landroid/util/TypedValue;
 
     .line 426
     .line 427
@@ -916,7 +916,7 @@
     move-result-object v3
 
     .line 429
-    invoke-static {v2, v3}, Lib;->t(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v2, v3}, Lpb;->o(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 430
     .line 431
@@ -924,7 +924,7 @@
     move-result v2
 
     .line 433
-    iget-object v3, v1, Ll8;->a:Landroid/graphics/Paint;
+    iget-object v3, v1, Lq8;->a:Landroid/graphics/Paint;
 
     .line 434
     .line 435
@@ -958,14 +958,14 @@
     .line 450
     :cond_3
     :goto_0
-    new-instance v1, Lno;
+    new-instance v1, Lap;
 
     .line 451
     .line 452
     const/4 v2, 0x1
 
     .line 453
-    invoke-direct {v1, v0, v2}, Lno;-><init>(Lcom/google/android/material/search/SearchView;I)V
+    invoke-direct {v1, v0, v2}, Lap;-><init>(Lcom/google/android/material/search/SearchView;I)V
 
     .line 454
     .line 455
@@ -975,11 +975,11 @@
     .line 457
     .line 458
     .line 459
-    new-instance v1, Lvo;
+    new-instance v1, Lhp;
 
     .line 460
     .line 461
-    invoke-direct {v1, v0, v2}, Lvo;-><init>(Landroid/view/ViewGroup;I)V
+    invoke-direct {v1, v0, v2}, Lhp;-><init>(Landroid/view/ViewGroup;I)V
 
     .line 462
     .line 463
@@ -1010,11 +1010,11 @@
     .line 474
     .line 475
     .line 476
-    new-instance v1, Luo;
+    new-instance v1, Lng;
 
     .line 477
     .line 478
-    invoke-direct {v1, v0}, Luo;-><init>(Lcom/google/android/material/search/SearchView;)V
+    invoke-direct {v1, v2, v0}, Lng;-><init>(ILjava/lang/Object;)V
 
     .line 479
     .line 480
@@ -1024,16 +1024,16 @@
     .line 482
     .line 483
     .line 484
-    new-instance v1, Lso;
+    new-instance v1, Lfp;
 
     .line 485
     .line 486
-    invoke-direct {v1, v0}, Lso;-><init>(Lcom/google/android/material/search/SearchView;)V
+    invoke-direct {v1, v0}, Lfp;-><init>(Lcom/google/android/material/search/SearchView;)V
 
     .line 487
     .line 488
     .line 489
-    invoke-static {v14, v1}, Lib;->i(Landroid/view/View;Lov;)V
+    invoke-static {v14, v1}, Lse;->f(Landroid/view/View;Lkw;)V
 
     .line 490
     .line 491
@@ -1058,20 +1058,20 @@
 
     .line 501
     .line 502
-    new-instance v4, Lro;
+    new-instance v4, Lep;
 
     .line 503
     .line 504
-    invoke-direct {v4, v1, v2, v3}, Lro;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;II)V
+    invoke-direct {v4, v1, v2, v3}, Lep;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;II)V
 
     .line 505
     .line 506
     .line 507
-    sget-object v1, Lev;->a:Ljava/lang/reflect/Field;
+    sget-object v1, Law;->a:Ljava/lang/reflect/Field;
 
     .line 508
     .line 509
-    invoke-static {v15, v4}, Lxu;->g(Landroid/view/View;Lnj;)V
+    invoke-static {v15, v4}, Ltv;->g(Landroid/view/View;Lyj;)V
 
     .line 510
     .line 511
@@ -1089,16 +1089,16 @@
     .line 517
     .line 518
     .line 519
-    new-instance v1, Lso;
+    new-instance v1, Lfp;
 
     .line 520
     .line 521
-    invoke-direct {v1, v0}, Lso;-><init>(Lcom/google/android/material/search/SearchView;)V
+    invoke-direct {v1, v0}, Lfp;-><init>(Lcom/google/android/material/search/SearchView;)V
 
     .line 522
     .line 523
     .line 524
-    invoke-static {v9, v1}, Lxu;->g(Landroid/view/View;Lnj;)V
+    invoke-static {v9, v1}, Ltv;->g(Landroid/view/View;Lyj;)V
 
     .line 525
     .line 526
@@ -1184,7 +1184,7 @@
     return-void
 .end method
 
-.method public static e(Lcom/google/android/material/search/SearchView;Lpw;)V
+.method public static e(Lcom/google/android/material/search/SearchView;Lsx;)V
     .locals 1
 
     .line 1
@@ -1192,11 +1192,11 @@
 
     .line 2
     .line 3
-    iget-object p1, p1, Lpw;->a:Llw;
+    iget-object p1, p1, Lsx;->a:Lox;
 
     .line 4
     .line 5
-    invoke-virtual {p1, v0}, Llw;->f(I)Lhe;
+    invoke-virtual {p1, v0}, Lox;->f(I)Loe;
 
     .line 6
     .line 7
@@ -1204,7 +1204,7 @@
     move-result-object p1
 
     .line 9
-    iget p1, p1, Lhe;->b:I
+    iget p1, p1, Loe;->b:I
 
     .line 10
     .line 11
@@ -1470,7 +1470,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->s:Lz8;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->s:Le9;
 
     .line 2
     .line 3
@@ -1494,7 +1494,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0, p0, p1}, Lz8;->a(IF)I
+    invoke-virtual {v0, p0, p1}, Le9;->a(IF)I
 
     .line 13
     .line 14
@@ -1615,8 +1615,8 @@
 
 
 # virtual methods
-.method public final a(Lh3;)V
-    .locals 7
+.method public final a()V
+    .locals 5
 
     .line 1
     invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->h()Z
@@ -1627,149 +1627,182 @@
     move-result v0
 
     .line 5
-    if-nez v0, :cond_3
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->u:Lcom/google/android/material/search/SearchBar;
+    return-void
 
     .line 8
-    .line 9
-    if-nez v0, :cond_0
-
-    .line 10
-    .line 11
-    goto :goto_0
-
-    .line 12
     :cond_0
-    iget-boolean v1, p0, Lcom/google/android/material/search/SearchView;->C:Z
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->p:Lbq;
+
+    .line 9
+    .line 10
+    iget-object v1, v0, Lbq;->q:Lai;
+
+    .line 11
+    .line 12
+    iget-object v2, v1, Lah;->f:Lk3;
 
     .line 13
     .line 14
-    if-nez v1, :cond_1
+    const/4 v3, 0x0
 
     .line 15
+    iput-object v3, v1, Lah;->f:Lk3;
+
     .line 16
-    iget-object v1, p0, Lcom/google/android/material/search/SearchView;->k:Landroid/widget/EditText;
-
     .line 17
-    .line 18
-    invoke-virtual {v1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
 
+    .line 18
     .line 19
+    const/16 v4, 0x22
+
     .line 20
     .line 21
-    move-result-object v1
+    if-lt v1, v4, :cond_2
 
     .line 22
-    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
     .line 23
+    iget-object v1, p0, Lcom/google/android/material/search/SearchView;->u:Lcom/google/android/material/search/SearchBar;
+
     .line 24
     .line 25
-    move-result-object v1
+    if-eqz v1, :cond_2
 
     .line 26
-    invoke-virtual {v0, v1}, Lcom/google/android/material/search/SearchBar;->setPlaceholderText(Ljava/lang/String;)V
-
     .line 27
+    if-eqz v2, :cond_2
+
     .line 28
     .line 29
-    :cond_1
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->p:Lpp;
+    invoke-virtual {v0}, Lbq;->l()Landroid/animation/AnimatorSet;
 
     .line 30
     .line 31
-    iget-object v0, p0, Lpp;->q:Lnh;
-
     .line 32
+    move-result-object p0
+
     .line 33
-    iget-object p0, p0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->getTotalDuration()J
 
     .line 34
     .line 35
-    iput-object p1, v0, Lmg;->f:Lh3;
-
     .line 36
+    move-result-wide v1
+
     .line 37
-    iget p1, p1, Lh3;->b:F
+    iget-object p0, v0, Lbq;->q:Lai;
 
     .line 38
     .line 39
-    iget-object v1, v0, Lmg;->b:Landroid/view/View;
+    iget-object v4, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 40
     .line 41
-    new-instance v2, Landroid/graphics/Rect;
+    invoke-virtual {p0, v4}, Lai;->b(Landroid/view/View;)Landroid/animation/AnimatorSet;
 
     .line 42
     .line 43
-    invoke-virtual {v1}, Landroid/view/View;->getLeft()I
-
     .line 44
+    move-result-object v4
+
     .line 45
+    invoke-virtual {v4, v1, v2}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
+
     .line 46
-    move-result v3
-
     .line 47
-    invoke-virtual {v1}, Landroid/view/View;->getTop()I
-
     .line 48
+    invoke-virtual {v4}, Landroid/animation/AnimatorSet;->start()V
+
     .line 49
     .line 50
-    move-result v4
-
     .line 51
-    invoke-virtual {v1}, Landroid/view/View;->getRight()I
+    const/4 v1, 0x0
 
     .line 52
+    iput v1, p0, Lai;->i:F
+
     .line 53
     .line 54
-    move-result v5
+    iput-object v3, p0, Lai;->j:Landroid/graphics/Rect;
 
     .line 55
-    invoke-virtual {v1}, Landroid/view/View;->getBottom()I
-
     .line 56
+    iput-object v3, p0, Lai;->k:Landroid/graphics/Rect;
+
     .line 57
     .line 58
-    move-result v6
+    iget-object p0, v0, Lbq;->r:Landroid/animation/AnimatorSet;
 
     .line 59
-    invoke-direct {v2, v3, v4, v5, v6}, Landroid/graphics/Rect;-><init>(IIII)V
-
     .line 60
+    if-eqz p0, :cond_1
+
     .line 61
     .line 62
-    iput-object v2, v0, Lnh;->j:Landroid/graphics/Rect;
+    iget-object p0, v0, Lbq;->u:Lzp;
 
     .line 63
     .line 64
-    if-eqz p0, :cond_2
+    iget v1, p0, Lzp;->a:I
 
     .line 65
     .line 66
-    invoke-static {v1, p0}, Lib;->e(Landroid/view/View;Landroid/view/View;)Landroid/graphics/Rect;
+    packed-switch v1, :pswitch_data_0
 
     .line 67
     .line 68
     .line 69
-    move-result-object p0
+    const/4 v1, 0x0
 
     .line 70
-    iput-object p0, v0, Lnh;->k:Landroid/graphics/Rect;
+    invoke-virtual {p0, v1}, Lzp;->b(Z)Landroid/animation/AnimatorSet;
 
     .line 71
     .line 72
-    :cond_2
-    iput p1, v0, Lnh;->i:F
-
     .line 73
+    move-result-object p0
+
     .line 74
-    :cond_3
-    :goto_0
+    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->start()V
+
+    .line 75
+    .line 76
+    .line 77
+    :pswitch_0
+    iget-object p0, v0, Lbq;->r:Landroid/animation/AnimatorSet;
+
+    .line 78
+    .line 79
+    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->resume()V
+
+    .line 80
+    .line 81
+    .line 82
+    :cond_1
+    iput-object v3, v0, Lbq;->r:Landroid/animation/AnimatorSet;
+
+    .line 83
+    .line 84
     return-void
+
+    .line 85
+    :cond_2
+    invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->f()V
+
+    .line 86
+    .line 87
+    .line 88
+    return-void
+
+    .line 89
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
 .method public final addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
@@ -1805,197 +1838,7 @@
     return-void
 .end method
 
-.method public final b()V
-    .locals 5
-
-    .line 1
-    invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->h()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    return-void
-
-    .line 8
-    :cond_0
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->p:Lpp;
-
-    .line 9
-    .line 10
-    iget-object v1, v0, Lpp;->q:Lnh;
-
-    .line 11
-    .line 12
-    iget-object v2, v1, Lmg;->f:Lh3;
-
-    .line 13
-    .line 14
-    const/4 v3, 0x0
-
-    .line 15
-    iput-object v3, v1, Lmg;->f:Lh3;
-
-    .line 16
-    .line 17
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 18
-    .line 19
-    const/16 v4, 0x22
-
-    .line 20
-    .line 21
-    if-lt v1, v4, :cond_2
-
-    .line 22
-    .line 23
-    iget-object v1, p0, Lcom/google/android/material/search/SearchView;->u:Lcom/google/android/material/search/SearchBar;
-
-    .line 24
-    .line 25
-    if-eqz v1, :cond_2
-
-    .line 26
-    .line 27
-    if-eqz v2, :cond_2
-
-    .line 28
-    .line 29
-    invoke-virtual {v0}, Lpp;->l()Landroid/animation/AnimatorSet;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p0
-
-    .line 33
-    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->getTotalDuration()J
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-wide v1
-
-    .line 37
-    iget-object p0, v0, Lpp;->q:Lnh;
-
-    .line 38
-    .line 39
-    iget-object v4, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
-
-    .line 40
-    .line 41
-    invoke-virtual {p0, v4}, Lnh;->b(Landroid/view/View;)Landroid/animation/AnimatorSet;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v4
-
-    .line 45
-    invoke-virtual {v4, v1, v2}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {v4}, Landroid/animation/AnimatorSet;->start()V
-
-    .line 49
-    .line 50
-    .line 51
-    const/4 v1, 0x0
-
-    .line 52
-    iput v1, p0, Lnh;->i:F
-
-    .line 53
-    .line 54
-    iput-object v3, p0, Lnh;->j:Landroid/graphics/Rect;
-
-    .line 55
-    .line 56
-    iput-object v3, p0, Lnh;->k:Landroid/graphics/Rect;
-
-    .line 57
-    .line 58
-    iget-object p0, v0, Lpp;->r:Landroid/animation/AnimatorSet;
-
-    .line 59
-    .line 60
-    if-eqz p0, :cond_1
-
-    .line 61
-    .line 62
-    iget-object p0, v0, Lpp;->u:Lnp;
-
-    .line 63
-    .line 64
-    iget v1, p0, Lnp;->a:I
-
-    .line 65
-    .line 66
-    packed-switch v1, :pswitch_data_0
-
-    .line 67
-    .line 68
-    .line 69
-    const/4 v1, 0x0
-
-    .line 70
-    invoke-virtual {p0, v1}, Lnp;->b(Z)Landroid/animation/AnimatorSet;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object p0
-
-    .line 74
-    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->start()V
-
-    .line 75
-    .line 76
-    .line 77
-    :pswitch_0
-    iget-object p0, v0, Lpp;->r:Landroid/animation/AnimatorSet;
-
-    .line 78
-    .line 79
-    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->resume()V
-
-    .line 80
-    .line 81
-    .line 82
-    :cond_1
-    iput-object v3, v0, Lpp;->r:Landroid/animation/AnimatorSet;
-
-    .line 83
-    .line 84
-    return-void
-
-    .line 85
-    :cond_2
-    invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->f()V
-
-    .line 86
-    .line 87
-    .line 88
-    return-void
-
-    .line 89
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final c(Lh3;)V
+.method public final b(Lk3;)V
     .locals 23
 
     .line 1
@@ -2044,15 +1887,15 @@
     .line 22
     .line 23
     :cond_0
-    iget-object v0, v0, Lcom/google/android/material/search/SearchView;->p:Lpp;
+    iget-object v0, v0, Lcom/google/android/material/search/SearchView;->p:Lbq;
 
     .line 24
     .line 25
-    iget-object v2, v0, Lpp;->a:Lcom/google/android/material/search/SearchView;
+    iget-object v2, v0, Lbq;->a:Lcom/google/android/material/search/SearchView;
 
     .line 26
     .line 27
-    iget v3, v1, Lh3;->c:F
+    iget v3, v1, Lk3;->c:F
 
     .line 28
     .line 29
@@ -2072,11 +1915,11 @@
     .line 35
     .line 36
     :cond_1
-    iget-object v5, v0, Lpp;->q:Lnh;
+    iget-object v5, v0, Lbq;->q:Lai;
 
     .line 37
     .line 38
-    iget-object v6, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v6, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 39
     .line 40
@@ -2088,7 +1931,7 @@
     move-result v7
 
     .line 44
-    iget-object v8, v5, Lmg;->f:Lh3;
+    iget-object v8, v5, Lah;->f:Lk3;
 
     .line 45
     .line 46
@@ -2110,11 +1953,11 @@
     .line 54
     .line 55
     :cond_2
-    iget-object v8, v5, Lmg;->f:Lh3;
+    iget-object v8, v5, Lah;->f:Lk3;
 
     .line 56
     .line 57
-    iput-object v1, v5, Lmg;->f:Lh3;
+    iput-object v1, v5, Lah;->f:Lk3;
 
     .line 58
     .line 59
@@ -2151,7 +1994,7 @@
     .line 73
     .line 74
     :cond_4
-    iget v6, v1, Lh3;->d:I
+    iget v6, v1, Lk3;->d:I
 
     .line 75
     .line 76
@@ -2170,15 +2013,15 @@
 
     .line 81
     :goto_0
-    iget v1, v1, Lh3;->b:F
+    iget v1, v1, Lk3;->b:F
 
     .line 82
     .line 83
-    iget v11, v5, Lnh;->g:F
+    iget v11, v5, Lai;->g:F
 
     .line 84
     .line 85
-    iget-object v12, v5, Lmg;->a:Landroid/view/animation/PathInterpolator;
+    iget-object v12, v5, Lah;->a:Landroid/view/animation/PathInterpolator;
 
     .line 86
     .line 87
@@ -2190,7 +2033,7 @@
     move-result v12
 
     .line 91
-    iget-object v13, v5, Lmg;->b:Landroid/view/View;
+    iget-object v13, v5, Lah;->b:Landroid/view/View;
 
     .line 92
     .line 93
@@ -2338,7 +2181,7 @@
     move-result v6
 
     .line 158
-    iget v10, v5, Lnh;->h:F
+    iget v10, v5, Lai;->h:F
 
     .line 159
     .line 160
@@ -2350,7 +2193,7 @@
     move-result v6
 
     .line 164
-    iget v10, v5, Lnh;->i:F
+    iget v10, v5, Lai;->i:F
 
     .line 165
     .line 166
@@ -2464,7 +2307,7 @@
 
     .line 220
     .line 221
-    invoke-virtual {v5}, Lnh;->c()[F
+    invoke-virtual {v5}, Lai;->c()[F
 
     .line 222
     .line 223
@@ -2700,7 +2543,7 @@
     .line 335
     :cond_9
     :goto_2
-    iget-object v1, v0, Lpp;->r:Landroid/animation/AnimatorSet;
+    iget-object v1, v0, Lbq;->r:Landroid/animation/AnimatorSet;
 
     .line 336
     .line 337
@@ -2720,7 +2563,7 @@
 
     .line 344
     .line 345
-    iget-object v1, v0, Lpp;->k:Landroid/widget/EditText;
+    iget-object v1, v0, Lbq;->k:Landroid/widget/EditText;
 
     .line 346
     .line 347
@@ -2751,7 +2594,7 @@
     .line 358
     .line 359
     .line 360
-    invoke-virtual {v0, v1}, Lpp;->h(Landroid/animation/AnimatorSet;)V
+    invoke-virtual {v0, v1}, Lbq;->h(Landroid/animation/AnimatorSet;)V
 
     .line 361
     .line 362
@@ -2765,11 +2608,11 @@
     .line 366
     .line 367
     .line 368
-    sget-object v2, Ln1;->b:Lua;
+    sget-object v2, Ln1;->b:Lab;
 
     .line 369
     .line 370
-    invoke-static {v9, v2}, Lon;->a(ZLandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v9, v2}, Lyn;->a(ZLandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 371
     .line 372
@@ -2782,7 +2625,7 @@
     .line 375
     .line 376
     .line 377
-    iput-object v1, v0, Lpp;->r:Landroid/animation/AnimatorSet;
+    iput-object v1, v0, Lbq;->r:Landroid/animation/AnimatorSet;
 
     .line 378
     .line 379
@@ -2791,7 +2634,7 @@
     .line 380
     .line 381
     .line 382
-    iget-object v0, v0, Lpp;->r:Landroid/animation/AnimatorSet;
+    iget-object v0, v0, Lbq;->r:Landroid/animation/AnimatorSet;
 
     .line 383
     .line 384
@@ -2828,6 +2671,163 @@
     .line 398
     :cond_d
     :goto_3
+    return-void
+.end method
+
+.method public final c(Lk3;)V
+    .locals 7
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->h()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_3
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->u:Lcom/google/android/material/search/SearchBar;
+
+    .line 8
+    .line 9
+    if-nez v0, :cond_0
+
+    .line 10
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    iget-boolean v1, p0, Lcom/google/android/material/search/SearchView;->C:Z
+
+    .line 13
+    .line 14
+    if-nez v1, :cond_1
+
+    .line 15
+    .line 16
+    iget-object v1, p0, Lcom/google/android/material/search/SearchView;->k:Landroid/widget/EditText;
+
+    .line 17
+    .line 18
+    invoke-virtual {v1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v1
+
+    .line 22
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v1
+
+    .line 26
+    invoke-virtual {v0, v1}, Lcom/google/android/material/search/SearchBar;->setPlaceholderText(Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    :cond_1
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->p:Lbq;
+
+    .line 30
+    .line 31
+    iget-object v0, p0, Lbq;->q:Lai;
+
+    .line 32
+    .line 33
+    iget-object p0, p0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
+
+    .line 34
+    .line 35
+    iput-object p1, v0, Lah;->f:Lk3;
+
+    .line 36
+    .line 37
+    iget p1, p1, Lk3;->b:F
+
+    .line 38
+    .line 39
+    iget-object v1, v0, Lah;->b:Landroid/view/View;
+
+    .line 40
+    .line 41
+    new-instance v2, Landroid/graphics/Rect;
+
+    .line 42
+    .line 43
+    invoke-virtual {v1}, Landroid/view/View;->getLeft()I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v3
+
+    .line 47
+    invoke-virtual {v1}, Landroid/view/View;->getTop()I
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v4
+
+    .line 51
+    invoke-virtual {v1}, Landroid/view/View;->getRight()I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v5
+
+    .line 55
+    invoke-virtual {v1}, Landroid/view/View;->getBottom()I
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v6
+
+    .line 59
+    invoke-direct {v2, v3, v4, v5, v6}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    .line 60
+    .line 61
+    .line 62
+    iput-object v2, v0, Lai;->j:Landroid/graphics/Rect;
+
+    .line 63
+    .line 64
+    if-eqz p0, :cond_2
+
+    .line 65
+    .line 66
+    invoke-static {v1, p0}, Lse;->c(Landroid/view/View;Landroid/view/View;)Landroid/graphics/Rect;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object p0
+
+    .line 70
+    iput-object p0, v0, Lai;->k:Landroid/graphics/Rect;
+
+    .line 71
+    .line 72
+    :cond_2
+    iput p1, v0, Lai;->i:F
+
+    .line 73
+    .line 74
+    :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -2871,19 +2871,19 @@
 
     .line 18
     :cond_0
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->p:Lpp;
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->p:Lbq;
 
     .line 19
     .line 20
-    iget-object v0, p0, Lpp;->q:Lnh;
+    iget-object v0, p0, Lbq;->q:Lai;
 
     .line 21
     .line 22
-    iget-object v1, p0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v1, p0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 23
     .line 24
-    invoke-virtual {v0}, Lmg;->a()Lh3;
+    invoke-virtual {v0}, Lah;->a()Lk3;
 
     .line 25
     .line 26
@@ -2902,7 +2902,7 @@
 
     .line 32
     :cond_1
-    invoke-virtual {v0, v1}, Lnh;->b(Landroid/view/View;)Landroid/animation/AnimatorSet;
+    invoke-virtual {v0, v1}, Lai;->b(Landroid/view/View;)Landroid/animation/AnimatorSet;
 
     .line 33
     .line 34
@@ -2910,7 +2910,7 @@
     move-result-object v1
 
     .line 36
-    iget-object v2, v0, Lmg;->b:Landroid/view/View;
+    iget-object v2, v0, Lah;->b:Landroid/view/View;
 
     .line 37
     .line 38
@@ -2926,7 +2926,7 @@
 
     .line 43
     .line 44
-    new-instance v4, Lmh;
+    new-instance v4, Lzh;
 
     .line 45
     .line 46
@@ -2943,7 +2943,7 @@
     move-result-object v5
 
     .line 53
-    invoke-virtual {v0}, Lnh;->c()[F
+    invoke-virtual {v0}, Lai;->c()[F
 
     .line 54
     .line 55
@@ -2967,14 +2967,14 @@
     move-result-object v4
 
     .line 65
-    new-instance v5, Ljh;
+    new-instance v5, Lwh;
 
     .line 66
     .line 67
     const/4 v6, 0x1
 
     .line 68
-    invoke-direct {v5, v6, v2}, Ljh;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v5, v6, v2}, Lwh;-><init>(ILjava/lang/Object;)V
 
     .line 69
     .line 70
@@ -3001,7 +3001,7 @@
     .line 81
     .line 82
     :cond_2
-    iget v2, v0, Lmg;->e:I
+    iget v2, v0, Lah;->e:I
 
     .line 83
     .line 84
@@ -3021,20 +3021,20 @@
     const/4 v1, 0x0
 
     .line 92
-    iput v1, v0, Lnh;->i:F
+    iput v1, v0, Lai;->i:F
 
     .line 93
     .line 94
-    iput-object v3, v0, Lnh;->j:Landroid/graphics/Rect;
+    iput-object v3, v0, Lai;->j:Landroid/graphics/Rect;
 
     .line 95
     .line 96
-    iput-object v3, v0, Lnh;->k:Landroid/graphics/Rect;
+    iput-object v3, v0, Lai;->k:Landroid/graphics/Rect;
 
     .line 97
     .line 98
     :goto_0
-    iget-object v0, p0, Lpp;->r:Landroid/animation/AnimatorSet;
+    iget-object v0, p0, Lbq;->r:Landroid/animation/AnimatorSet;
 
     .line 99
     .line 100
@@ -3048,7 +3048,7 @@
     .line 104
     .line 105
     :cond_3
-    iput-object v3, p0, Lpp;->r:Landroid/animation/AnimatorSet;
+    iput-object v3, p0, Lbq;->r:Landroid/animation/AnimatorSet;
 
     .line 106
     .line 107
@@ -3061,11 +3061,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 2
     .line 3
-    sget-object v1, Lhp;->b:Lhp;
+    sget-object v1, Ltp;->b:Ltp;
 
     .line 4
     .line 5
@@ -3081,11 +3081,11 @@
 
     .line 10
     .line 11
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 12
     .line 13
-    sget-object v1, Lhp;->a:Lhp;
+    sget-object v1, Ltp;->a:Ltp;
 
     .line 14
     .line 15
@@ -3109,7 +3109,7 @@
 
     .line 23
     .line 24
-    iget-object v1, p0, Lcom/google/android/material/search/SearchView;->p:Lpp;
+    iget-object v1, p0, Lcom/google/android/material/search/SearchView;->p:Lbq;
 
     .line 25
     .line 26
@@ -3176,14 +3176,14 @@
     .line 56
     .line 57
     .line 58
-    new-instance v0, Lpo;
+    new-instance v0, Lcp;
 
     .line 59
     .line 60
     const/4 v2, 0x0
 
     .line 61
-    invoke-direct {v0, v1, v2}, Lpo;-><init>(Lpp;I)V
+    invoke-direct {v0, v1, v2}, Lcp;-><init>(Lbq;I)V
 
     .line 62
     .line 63
@@ -3197,7 +3197,7 @@
 
     .line 68
     :cond_2
-    invoke-virtual {v1}, Lpp;->l()Landroid/animation/AnimatorSet;
+    invoke-virtual {v1}, Lbq;->l()Landroid/animation/AnimatorSet;
 
     .line 69
     .line 70
@@ -3236,27 +3236,27 @@
     return p0
 .end method
 
-.method public getBackHelper()Lnh;
+.method public getBackHelper()Lai;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->p:Lpp;
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->p:Lbq;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lpp;->q:Lnh;
+    iget-object p0, p0, Lbq;->q:Lai;
 
     .line 4
     .line 5
     return-object p0
 .end method
 
-.method public getBehavior()Lv6$a;
+.method public getBehavior()Lz6$a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lv6$a;"
+            "Lz6$a;"
         }
     .end annotation
 
@@ -3273,11 +3273,11 @@
     return-object p0
 .end method
 
-.method public getCurrentTransitionState()Lhp;
+.method public getCurrentTransitionState()Ltp;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 2
     .line 3
@@ -3397,7 +3397,7 @@
     return-object p0
 .end method
 
-.method public getToolbar()Lys;
+.method public getToolbar()Ltt;
     .locals 0
 
     .line 1
@@ -3412,11 +3412,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 2
     .line 3
-    sget-object v1, Lhp;->b:Lhp;
+    sget-object v1, Ltp;->b:Ltp;
 
     .line 4
     .line 5
@@ -3432,11 +3432,11 @@
 
     .line 10
     .line 11
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 12
     .line 13
-    sget-object v0, Lhp;->a:Lhp;
+    sget-object v0, Ltp;->a:Ltp;
 
     .line 14
     .line 15
@@ -3490,14 +3490,14 @@
 
     .line 8
     .line 9
-    new-instance v0, Loo;
+    new-instance v0, Lbp;
 
     .line 10
     .line 11
     const/4 v4, 0x1
 
     .line 12
-    invoke-direct {v0, p0, v4}, Loo;-><init>(Lcom/google/android/material/search/SearchView;I)V
+    invoke-direct {v0, p0, v4}, Lbp;-><init>(Lcom/google/android/material/search/SearchView;I)V
 
     .line 13
     .line 14
@@ -3523,14 +3523,14 @@
 
     .line 24
     .line 25
-    new-instance v0, Loo;
+    new-instance v0, Lbp;
 
     .line 26
     .line 27
     const/4 v4, 0x0
 
     .line 28
-    invoke-direct {v0, p0, v4}, Loo;-><init>(Lcom/google/android/material/search/SearchView;I)V
+    invoke-direct {v0, p0, v4}, Lbp;-><init>(Lcom/google/android/material/search/SearchView;I)V
 
     .line 29
     .line 30
@@ -3544,11 +3544,11 @@
     return-void
 .end method
 
-.method public final j(Lhp;Z)V
+.method public final j(Ltp;Z)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 2
     .line 3
@@ -3568,7 +3568,7 @@
 
     .line 10
     :cond_0
-    sget-object v0, Lhp;->b:Lhp;
+    sget-object v0, Ltp;->b:Ltp;
 
     .line 11
     .line 12
@@ -3576,7 +3576,7 @@
 
     .line 13
     .line 14
-    sget-object p2, Lhp;->d:Lhp;
+    sget-object p2, Ltp;->d:Ltp;
 
     .line 15
     .line 16
@@ -3610,7 +3610,7 @@
     .line 29
     :cond_2
     :goto_0
-    iput-object p1, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iput-object p1, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 30
     .line 31
@@ -3647,7 +3647,7 @@
 
     .line 47
     .line 48
-    invoke-virtual {p0, p1}, Lcom/google/android/material/search/SearchView;->m(Lhp;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/search/SearchView;->m(Ltp;)V
 
     .line 49
     .line 50
@@ -3692,7 +3692,7 @@
     .line 68
     .line 69
     .line 70
-    invoke-static {}, Lxi;->c()V
+    invoke-static {}, Lhg;->a()V
 
     .line 71
     .line 72
@@ -3704,11 +3704,11 @@
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 2
     .line 3
-    sget-object v1, Lhp;->d:Lhp;
+    sget-object v1, Ltp;->d:Ltp;
 
     .line 4
     .line 5
@@ -3724,11 +3724,11 @@
 
     .line 10
     .line 11
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->D:Ltp;
 
     .line 12
     .line 13
-    sget-object v1, Lhp;->c:Lhp;
+    sget-object v1, Ltp;->c:Ltp;
 
     .line 14
     .line 15
@@ -3749,24 +3749,24 @@
     .line 22
     .line 23
     :cond_0
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->p:Lpp;
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->p:Lbq;
 
     .line 24
     .line 25
-    iget-object v0, p0, Lpp;->a:Lcom/google/android/material/search/SearchView;
+    iget-object v0, p0, Lbq;->a:Lcom/google/android/material/search/SearchView;
 
     .line 26
     .line 27
-    invoke-virtual {p0}, Lpp;->i()V
+    invoke-virtual {p0}, Lbq;->i()V
 
     .line 28
     .line 29
     .line 30
-    iget-object v2, p0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v2, p0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 31
     .line 32
-    iget-object v3, p0, Lpp;->d:Lcom/google/android/material/internal/ClippableRoundedCornerLayout;
+    iget-object v3, p0, Lbq;->d:Lcom/google/android/material/internal/ClippableRoundedCornerLayout;
 
     .line 33
     .line 34
@@ -3777,7 +3777,7 @@
 
     .line 36
     .line 37
-    iget-object v2, p0, Lpp;->k:Landroid/widget/EditText;
+    iget-object v2, p0, Lbq;->k:Landroid/widget/EditText;
 
     .line 38
     .line 39
@@ -3799,16 +3799,16 @@
     .line 47
     .line 48
     :cond_1
-    invoke-virtual {v0, v1}, Lcom/google/android/material/search/SearchView;->setTransitionState(Lhp;)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/search/SearchView;->setTransitionState(Ltp;)V
 
     .line 49
     .line 50
     .line 51
-    iget-object v0, p0, Lpp;->u:Lnp;
+    iget-object v0, p0, Lbq;->u:Lzp;
 
     .line 52
     .line 53
-    iget v1, v0, Lnp;->a:I
+    iget v1, v0, Lzp;->a:I
 
     .line 54
     .line 55
@@ -3820,15 +3820,15 @@
     .line 57
     .line 58
     .line 59
-    iget-object v0, v0, Lnp;->b:Lpp;
+    iget-object v0, v0, Lzp;->b:Lbq;
 
     .line 60
     .line 61
-    iget-object v1, v0, Lpp;->h:Lys;
+    iget-object v1, v0, Lbq;->h:Ltt;
 
     .line 62
     .line 63
-    invoke-virtual {v1}, Lys;->getMenu()Landroid/view/Menu;
+    invoke-virtual {v1}, Ltt;->getMenu()Landroid/view/Menu;
 
     .line 64
     .line 65
@@ -3846,7 +3846,7 @@
     .line 71
     .line 72
     :cond_2
-    invoke-static {v0}, Lpp;->e(Lpp;)Z
+    invoke-static {v0}, Lbq;->e(Lbq;)Z
 
     .line 73
     .line 74
@@ -3858,7 +3858,7 @@
 
     .line 77
     .line 78
-    iget-object v6, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v6, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 79
     .line 80
@@ -3870,12 +3870,12 @@
     move-result v6
 
     .line 84
-    invoke-virtual {v1, v6}, Lys;->l(I)V
+    invoke-virtual {v1, v6}, Ltt;->l(I)V
 
     .line 85
     .line 86
     .line 87
-    invoke-static {v0, v1}, Lpp;->f(Lpp;Lys;)V
+    invoke-static {v0, v1}, Lbq;->f(Lbq;Ltt;)V
 
     .line 88
     .line 89
@@ -3902,15 +3902,15 @@
 
     .line 100
     :pswitch_0
-    iget-object v0, v0, Lnp;->b:Lpp;
+    iget-object v0, v0, Lzp;->b:Lbq;
 
     .line 101
     .line 102
-    iget-object v1, v0, Lpp;->h:Lys;
+    iget-object v1, v0, Lbq;->h:Ltt;
 
     .line 103
     .line 104
-    iget-object v6, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v6, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 105
     .line 106
@@ -3922,7 +3922,7 @@
     move-result-object v6
 
     .line 110
-    iget-object v7, v0, Lpp;->j:Landroid/widget/TextView;
+    iget-object v7, v0, Lbq;->j:Landroid/widget/TextView;
 
     .line 111
     .line 112
@@ -3957,7 +3957,7 @@
     .line 127
     .line 128
     .line 129
-    iget-object v5, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v5, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 130
     .line 131
@@ -3973,7 +3973,7 @@
 
     .line 136
     .line 137
-    iget-object v5, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v5, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 138
     .line 139
@@ -3997,7 +3997,7 @@
 
     .line 148
     .line 149
-    iget-object v5, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v5, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 150
     .line 151
@@ -4031,7 +4031,7 @@
     .line 165
     .line 166
     :cond_4
-    invoke-virtual {v1}, Lys;->getMenu()Landroid/view/Menu;
+    invoke-virtual {v1}, Ltt;->getMenu()Landroid/view/Menu;
 
     .line 167
     .line 168
@@ -4049,7 +4049,7 @@
     .line 174
     .line 175
     :cond_5
-    invoke-static {v0}, Lpp;->e(Lpp;)Z
+    invoke-static {v0}, Lbq;->e(Lbq;)Z
 
     .line 176
     .line 177
@@ -4061,7 +4061,7 @@
 
     .line 180
     .line 181
-    iget-object v5, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v5, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 182
     .line 183
@@ -4073,19 +4073,19 @@
     move-result v5
 
     .line 187
-    invoke-virtual {v1, v5}, Lys;->l(I)V
+    invoke-virtual {v1, v5}, Ltt;->l(I)V
 
     .line 188
     .line 189
     .line 190
-    invoke-static {v0, v1}, Lpp;->f(Lpp;Lys;)V
+    invoke-static {v0, v1}, Lbq;->f(Lbq;Ltt;)V
 
     .line 191
     .line 192
     .line 193
     :cond_6
     :goto_0
-    iget-object v0, p0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iget-object v0, p0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 194
     .line 195
@@ -4128,14 +4128,14 @@
     .line 214
     .line 215
     .line 216
-    new-instance v0, Lpo;
+    new-instance v0, Lcp;
 
     .line 217
     .line 218
     const/4 v1, 0x1
 
     .line 219
-    invoke-direct {v0, p0, v1}, Lpo;-><init>(Lpp;I)V
+    invoke-direct {v0, p0, v1}, Lcp;-><init>(Lbq;I)V
 
     .line 220
     .line 221
@@ -4161,14 +4161,14 @@
 
     .line 231
     .line 232
-    new-instance v1, Loo;
+    new-instance v1, Lbp;
 
     .line 233
     .line 234
     const/4 v2, 0x3
 
     .line 235
-    invoke-direct {v1, v0, v2}, Loo;-><init>(Lcom/google/android/material/search/SearchView;I)V
+    invoke-direct {v1, v0, v2}, Lbp;-><init>(Lcom/google/android/material/search/SearchView;I)V
 
     .line 236
     .line 237
@@ -4188,14 +4188,14 @@
     .line 244
     .line 245
     .line 246
-    new-instance v0, Lpo;
+    new-instance v0, Lcp;
 
     .line 247
     .line 248
     const/4 v1, 0x2
 
     .line 249
-    invoke-direct {v0, p0, v1}, Lpo;-><init>(Lpp;I)V
+    invoke-direct {v0, p0, v1}, Lcp;-><init>(Lbq;I)V
 
     .line 250
     .line 251
@@ -4391,7 +4391,7 @@
     return-void
 .end method
 
-.method public final m(Lhp;)V
+.method public final m(Ltp;)V
     .locals 2
 
     .line 1
@@ -4411,7 +4411,7 @@
 
     .line 8
     .line 9
-    sget-object v0, Lhp;->d:Lhp;
+    sget-object v0, Ltp;->d:Ltp;
 
     .line 10
     .line 11
@@ -4423,7 +4423,7 @@
     move-result v0
 
     .line 15
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->q:Lt2;
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->q:Lw2;
 
     .line 16
     .line 17
@@ -4431,11 +4431,11 @@
 
     .line 18
     .line 19
-    iget-object p1, p0, Lt2;->b:Ljava/lang/Object;
+    iget-object p1, p0, Lw2;->b:Ljava/lang/Object;
 
     .line 20
     .line 21
-    check-cast p1, Lpg;
+    check-cast p1, Ldh;
 
     .line 22
     .line 23
@@ -4443,7 +4443,7 @@
 
     .line 24
     .line 25
-    iget-object v0, p0, Lt2;->c:Ljava/lang/Object;
+    iget-object v0, p0, Lw2;->c:Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -4451,7 +4451,7 @@
 
     .line 28
     .line 29
-    iget-object p0, p0, Lt2;->d:Ljava/lang/Object;
+    iget-object p0, p0, Lw2;->d:Ljava/lang/Object;
 
     .line 30
     .line 31
@@ -4462,7 +4462,7 @@
     const/4 v1, 0x0
 
     .line 34
-    invoke-virtual {p1, v0, p0, v1}, Lpg;->b(Lng;Landroid/view/View;Z)V
+    invoke-virtual {p1, v0, p0, v1}, Ldh;->b(Lbh;Landroid/view/View;Z)V
 
     .line 35
     .line 36
@@ -4471,7 +4471,7 @@
 
     .line 38
     :cond_0
-    sget-object v0, Lhp;->b:Lhp;
+    sget-object v0, Ltp;->b:Ltp;
 
     .line 39
     .line 40
@@ -4487,11 +4487,11 @@
 
     .line 45
     .line 46
-    iget-object p1, p0, Lt2;->b:Ljava/lang/Object;
+    iget-object p1, p0, Lw2;->b:Ljava/lang/Object;
 
     .line 47
     .line 48
-    check-cast p1, Lpg;
+    check-cast p1, Ldh;
 
     .line 49
     .line 50
@@ -4499,7 +4499,7 @@
 
     .line 51
     .line 52
-    iget-object p0, p0, Lt2;->d:Ljava/lang/Object;
+    iget-object p0, p0, Lw2;->d:Ljava/lang/Object;
 
     .line 53
     .line 54
@@ -4507,7 +4507,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {p1, p0}, Lpg;->c(Landroid/view/View;)V
+    invoke-virtual {p1, p0}, Ldh;->c(Landroid/view/View;)V
 
     .line 57
     .line 58
@@ -4524,7 +4524,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lgo;->n(Lys;)Landroid/widget/ImageButton;
+    invoke-static {v0}, Ll4;->j(Ltt;)Landroid/widget/ImageButton;
 
     .line 4
     .line 5
@@ -4575,7 +4575,7 @@
     move-result-object v0
 
     .line 25
-    instance-of v1, v0, Ll8;
+    instance-of v1, v0, Lq8;
 
     .line 26
     .line 27
@@ -4586,14 +4586,14 @@
     move-object v1, v0
 
     .line 30
-    check-cast v1, Ll8;
+    check-cast v1, Lq8;
 
     .line 31
     .line 32
     int-to-float v2, p0
 
     .line 33
-    iget v3, v1, Ll8;->i:F
+    iget v3, v1, Lq8;->i:F
 
     .line 34
     .line 35
@@ -4605,7 +4605,7 @@
 
     .line 38
     .line 39
-    iput v2, v1, Ll8;->i:F
+    iput v2, v1, Lq8;->i:F
 
     .line 40
     .line 41
@@ -4615,7 +4615,7 @@
     .line 43
     .line 44
     :cond_2
-    instance-of v1, v0, Lsa;
+    instance-of v1, v0, Lya;
 
     .line 45
     .line 46
@@ -4623,14 +4623,14 @@
 
     .line 47
     .line 48
-    check-cast v0, Lsa;
+    check-cast v0, Lya;
 
     .line 49
     .line 50
     int-to-float p0, p0
 
     .line 51
-    invoke-virtual {v0, p0}, Lsa;->a(F)V
+    invoke-virtual {v0, p0}, Lya;->a(F)V
 
     .line 52
     .line 53
@@ -4657,7 +4657,7 @@
     move-result-object v0
 
     .line 8
-    instance-of v1, v0, Lrh;
+    instance-of v1, v0, Lei;
 
     .line 9
     .line 10
@@ -4665,17 +4665,17 @@
 
     .line 11
     .line 12
-    check-cast v0, Lrh;
+    check-cast v0, Lei;
 
     .line 13
     .line 14
-    invoke-static {p0, v0}, Lzf;->r(Landroid/view/View;Lrh;)V
+    invoke-static {p0, v0}, Lfg;->r(Landroid/view/View;Lei;)V
 
     .line 15
     .line 16
     .line 17
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->getCurrentTransitionState()Lhp;
+    invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->getCurrentTransitionState()Ltp;
 
     .line 18
     .line 19
@@ -4683,7 +4683,7 @@
     move-result-object v0
 
     .line 21
-    sget-object v1, Lhp;->d:Lhp;
+    sget-object v1, Ltp;->d:Ltp;
 
     .line 22
     .line 23
@@ -4703,7 +4703,7 @@
 
     .line 30
     :cond_1
-    sget-object v1, Lhp;->b:Lhp;
+    sget-object v1, Ltp;->b:Ltp;
 
     .line 31
     .line 32
@@ -4721,7 +4721,7 @@
     .line 38
     :cond_2
     :goto_0
-    invoke-virtual {p0, v0}, Lcom/google/android/material/search/SearchView;->m(Lhp;)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/search/SearchView;->m(Ltp;)V
 
     .line 39
     .line 40
@@ -4734,7 +4734,7 @@
     move-result-object v0
 
     .line 45
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->F:Lwo;
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->F:Lip;
 
     .line 46
     .line 47
@@ -4763,15 +4763,15 @@
     .line 6
     .line 7
     .line 8
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->q:Lt2;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->q:Lw2;
 
     .line 9
     .line 10
-    iget-object v1, v0, Lt2;->b:Ljava/lang/Object;
+    iget-object v1, v0, Lw2;->b:Ljava/lang/Object;
 
     .line 11
     .line 12
-    check-cast v1, Lpg;
+    check-cast v1, Ldh;
 
     .line 13
     .line 14
@@ -4779,7 +4779,7 @@
 
     .line 15
     .line 16
-    iget-object v0, v0, Lt2;->d:Ljava/lang/Object;
+    iget-object v0, v0, Lw2;->d:Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -4787,7 +4787,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {v1, v0}, Lpg;->c(Landroid/view/View;)V
+    invoke-virtual {v1, v0}, Ldh;->c(Landroid/view/View;)V
 
     .line 21
     .line 22
@@ -4801,7 +4801,7 @@
     move-result-object v0
 
     .line 27
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->F:Lwo;
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->F:Lip;
 
     .line 28
     .line 29
@@ -4858,7 +4858,7 @@
     .locals 1
 
     .line 1
-    instance-of v0, p1, Lfp;
+    instance-of v0, p1, Lrp;
 
     .line 2
     .line 3
@@ -4875,7 +4875,7 @@
 
     .line 9
     :cond_0
-    check-cast p1, Lfp;
+    check-cast p1, Lrp;
 
     .line 10
     .line 11
@@ -4888,7 +4888,7 @@
     .line 14
     .line 15
     .line 16
-    iget-object v0, p1, Lfp;->c:Ljava/lang/String;
+    iget-object v0, p1, Lrp;->c:Ljava/lang/String;
 
     .line 17
     .line 18
@@ -4897,7 +4897,7 @@
     .line 19
     .line 20
     .line 21
-    iget p1, p1, Lfp;->d:I
+    iget p1, p1, Lrp;->d:I
 
     .line 22
     .line 23
@@ -4928,7 +4928,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lfp;
+    new-instance v0, Lrp;
 
     .line 2
     .line 3
@@ -4973,7 +4973,7 @@
 
     .line 22
     :goto_0
-    iput-object v1, v0, Lfp;->c:Ljava/lang/String;
+    iput-object v1, v0, Lrp;->c:Ljava/lang/String;
 
     .line 23
     .line 24
@@ -4989,7 +4989,7 @@
     move-result p0
 
     .line 30
-    iput p0, v0, Lfp;->d:I
+    iput p0, v0, Lrp;->d:I
 
     .line 31
     .line 32
@@ -5149,7 +5149,7 @@
     return-void
 .end method
 
-.method public setOnMenuItemClickListener(Lzs;)V
+.method public setOnMenuItemClickListener(Lut;)V
     .locals 0
 
     .line 1
@@ -5157,7 +5157,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lys;->setOnMenuItemClickListener(Lzs;)V
+    invoke-virtual {p0, p1}, Ltt;->setOnMenuItemClickListener(Lut;)V
 
     .line 4
     .line 5
@@ -5286,14 +5286,14 @@
     return-void
 .end method
 
-.method public setTransitionState(Lhp;)V
+.method public setTransitionState(Ltp;)V
     .locals 1
 
     .line 1
     const/4 v0, 0x1
 
     .line 2
-    invoke-virtual {p0, p1, v0}, Lcom/google/android/material/search/SearchView;->j(Lhp;Z)V
+    invoke-virtual {p0, p1, v0}, Lcom/google/android/material/search/SearchView;->j(Ltp;Z)V
 
     .line 3
     .line 4
@@ -5379,7 +5379,7 @@
 
     .line 27
     .line 28
-    sget-object v0, Lhp;->d:Lhp;
+    sget-object v0, Ltp;->d:Ltp;
 
     .line 29
     .line 30
@@ -5387,7 +5387,7 @@
 
     .line 31
     :cond_2
-    sget-object v0, Lhp;->b:Lhp;
+    sget-object v0, Ltp;->b:Ltp;
 
     .line 32
     .line 33
@@ -5404,7 +5404,7 @@
 
     .line 37
     :goto_3
-    invoke-virtual {p0, v0, v2}, Lcom/google/android/material/search/SearchView;->j(Lhp;Z)V
+    invoke-virtual {p0, v0, v2}, Lcom/google/android/material/search/SearchView;->j(Ltp;Z)V
 
     .line 38
     .line 39
@@ -5420,11 +5420,11 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->p:Lpp;
+    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->p:Lbq;
 
     .line 4
     .line 5
-    iput-object p1, v0, Lpp;->s:Lcom/google/android/material/search/SearchBar;
+    iput-object p1, v0, Lbq;->s:Lcom/google/android/material/search/SearchBar;
 
     .line 6
     .line 7
@@ -5432,14 +5432,14 @@
 
     .line 8
     .line 9
-    new-instance v0, Lno;
+    new-instance v0, Lap;
 
     .line 10
     .line 11
     const/4 v1, 0x2
 
     .line 12
-    invoke-direct {v0, p0, v1}, Lno;-><init>(Lcom/google/android/material/search/SearchView;I)V
+    invoke-direct {v0, p0, v1}, Lap;-><init>(Lcom/google/android/material/search/SearchView;I)V
 
     .line 13
     .line 14
@@ -5462,16 +5462,16 @@
     .line 23
     .line 24
     :try_start_0
-    new-instance v0, Loo;
+    new-instance v0, Lbp;
 
     .line 25
     .line 26
-    invoke-direct {v0, p0, v1}, Loo;-><init>(Lcom/google/android/material/search/SearchView;I)V
+    invoke-direct {v0, p0, v1}, Lbp;-><init>(Lcom/google/android/material/search/SearchView;I)V
 
     .line 27
     .line 28
     .line 29
-    invoke-static {p1, v0}, Lko;->d(Lcom/google/android/material/search/SearchBar;Loo;)V
+    invoke-static {p1, v0}, Lxo;->d(Lcom/google/android/material/search/SearchBar;Lbp;)V
 
     .line 30
     .line 31
@@ -5480,7 +5480,7 @@
 
     .line 33
     .line 34
-    invoke-static {p1}, Lko;->b(Landroid/widget/EditText;)V
+    invoke-static {p1}, Lxo;->b(Landroid/widget/EditText;)V
     :try_end_0
     .catch Ljava/lang/LinkageError; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -5501,7 +5501,7 @@
 
     .line 42
     :cond_1
-    invoke-virtual {p1}, Lys;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p1}, Ltt;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
 
     .line 43
     .line 44
@@ -5509,7 +5509,7 @@
     move-result-object v0
 
     .line 46
-    instance-of v0, v0, Ll8;
+    instance-of v0, v0, Lq8;
 
     .line 47
     .line 48
@@ -5537,7 +5537,7 @@
 
     .line 58
     .line 59
-    invoke-virtual {p1, v0}, Lys;->setNavigationIcon(I)V
+    invoke-virtual {p1, v0}, Ltt;->setNavigationIcon(I)V
 
     .line 60
     .line 61
@@ -5554,7 +5554,7 @@
     move-result-object v1
 
     .line 67
-    invoke-static {v1, v0}, Lgu;->i(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v1, v0}, Lmb;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 68
     .line 69
@@ -5617,7 +5617,7 @@
     .line 97
     .line 98
     .line 99
-    new-instance v1, Lsa;
+    new-instance v1, Lya;
 
     .line 100
     .line 101
@@ -5625,7 +5625,7 @@
 
     .line 102
     .line 103
-    invoke-virtual {v2}, Lys;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v2}, Ltt;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
 
     .line 104
     .line 105
@@ -5633,7 +5633,7 @@
     move-result-object v2
 
     .line 107
-    invoke-direct {v1, v2, v0}, Lsa;-><init>(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    invoke-direct {v1, v2, v0}, Lya;-><init>(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
     .line 108
     .line 109
@@ -5662,7 +5662,7 @@
     .line 121
     .line 122
     .line 123
-    invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->getCurrentTransitionState()Lhp;
+    invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->getCurrentTransitionState()Ltp;
 
     .line 124
     .line 125
@@ -5670,7 +5670,7 @@
     move-result-object p1
 
     .line 127
-    invoke-virtual {p0, p1}, Lcom/google/android/material/search/SearchView;->m(Lhp;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/search/SearchView;->m(Ltp;)V
 
     .line 128
     .line 129

@@ -1,8 +1,21 @@
-.class public interface abstract Lnj;
+.class public abstract Lnj;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# virtual methods
-.method public abstract d(Landroid/view/View;Lpw;)Lpw;
+# direct methods
+.method public static a(Landroidx/core/widget/NestedScrollView;F)V
+    .locals 0
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p0, p1}, Landroid/view/View;->setFrameContentVelocity(F)V
+    :try_end_0
+    .catch Ljava/lang/LinkageError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 2
+    .line 3
+    .line 4
+    :catch_0
+    return-void
 .end method

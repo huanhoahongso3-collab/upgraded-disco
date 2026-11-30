@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/behavior/SwipeDismissBehavior;
-.super Lv6$a;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lz6$a;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
@@ -9,13 +9,13 @@
         "<V:",
         "Landroid/view/View;",
         ">",
-        "Lv6$a;"
+        "Lz6$a;"
     }
 .end annotation
 
 
 # instance fields
-.field public a:Lgv;
+.field public a:Lcw;
 
 .field public b:Z
 
@@ -27,7 +27,7 @@
 
 .field public f:F
 
-.field public final g:Ljs;
+.field public final g:Ldt;
 
 
 # direct methods
@@ -62,16 +62,16 @@
 
     .line 13
     .line 14
-    new-instance v0, Ljs;
+    new-instance v0, Ldt;
 
     .line 15
     .line 16
-    invoke-direct {v0, p0}, Ljs;-><init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;)V
+    invoke-direct {v0, p0}, Ldt;-><init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;)V
 
     .line 17
     .line 18
     .line 19
-    iput-object v0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g:Ljs;
+    iput-object v0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g:Ldt;
 
     .line 20
     .line 21
@@ -80,7 +80,7 @@
 
 
 # virtual methods
-.method public k(Lv6;Landroid/view/View;Landroid/view/MotionEvent;)Z
+.method public k(Lz6;Landroid/view/View;Landroid/view/MotionEvent;)Z
     .locals 4
 
     .line 1
@@ -151,7 +151,7 @@
     float-to-int v1, v1
 
     .line 30
-    invoke-virtual {p1, p2, v0, v1}, Lv6;->p(Landroid/view/View;II)Z
+    invoke-virtual {p1, p2, v0, v1}, Lz6;->p(Landroid/view/View;II)Z
 
     .line 31
     .line 32
@@ -168,7 +168,7 @@
 
     .line 37
     .line 38
-    iget-object p2, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lgv;
+    iget-object p2, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lcw;
 
     .line 39
     .line 40
@@ -176,7 +176,7 @@
 
     .line 41
     .line 42
-    new-instance p2, Lgv;
+    new-instance p2, Lcw;
 
     .line 43
     .line 44
@@ -188,16 +188,16 @@
     move-result-object v0
 
     .line 48
-    iget-object v1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g:Ljs;
+    iget-object v1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g:Ldt;
 
     .line 49
     .line 50
-    invoke-direct {p2, v0, p1, v1}, Lgv;-><init>(Landroid/content/Context;Lv6;Lfb;)V
+    invoke-direct {p2, v0, p1, v1}, Lcw;-><init>(Landroid/content/Context;Lz6;Lpb;)V
 
     .line 51
     .line 52
     .line 53
-    iput-object p2, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lgv;
+    iput-object p2, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lcw;
 
     .line 54
     .line 55
@@ -210,11 +210,11 @@
 
     .line 58
     .line 59
-    iget-object p0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lgv;
+    iget-object p0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lcw;
 
     .line 60
     .line 61
-    invoke-virtual {p0, p3}, Lgv;->o(Landroid/view/MotionEvent;)Z
+    invoke-virtual {p0, p3}, Lcw;->o(Landroid/view/MotionEvent;)Z
 
     .line 62
     .line 63
@@ -233,7 +233,7 @@
     return v3
 .end method
 
-.method public final l(Lv6;Landroid/view/View;I)Z
+.method public final l(Lz6;Landroid/view/View;I)Z
     .locals 1
 
     .line 1
@@ -264,12 +264,12 @@
 
     .line 13
     .line 14
-    invoke-static {p2, p1}, Lev;->h(Landroid/view/View;I)V
+    invoke-static {p2, p1}, Law;->h(Landroid/view/View;I)V
 
     .line 15
     .line 16
     .line 17
-    invoke-static {p2, p3}, Lev;->f(Landroid/view/View;I)V
+    invoke-static {p2, p3}, Law;->f(Landroid/view/View;I)V
 
     .line 18
     .line 19
@@ -290,16 +290,16 @@
 
     .line 27
     .line 28
-    new-instance v0, Lvq;
+    new-instance v0, Llr;
 
     .line 29
     .line 30
-    invoke-direct {v0, p0}, Lvq;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, Llr;-><init>(Ljava/lang/Object;)V
 
     .line 31
     .line 32
     .line 33
-    invoke-static {p2, p1, v0}, Lev;->i(Landroid/view/View;Lc0;Lp0;)V
+    invoke-static {p2, p1, v0}, Law;->i(Landroid/view/View;Lc0;Lp0;)V
 
     .line 34
     .line 35
@@ -308,11 +308,11 @@
     return p3
 .end method
 
-.method public final v(Lv6;Landroid/view/View;Landroid/view/MotionEvent;)Z
+.method public final v(Lz6;Landroid/view/View;Landroid/view/MotionEvent;)Z
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lgv;
+    iget-object p1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lcw;
 
     .line 2
     .line 3
@@ -344,11 +344,11 @@
     .line 15
     .line 16
     :cond_0
-    iget-object p0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lgv;
+    iget-object p0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lcw;
 
     .line 17
     .line 18
-    invoke-virtual {p0, p3}, Lgv;->i(Landroid/view/MotionEvent;)V
+    invoke-virtual {p0, p3}, Lcw;->i(Landroid/view/MotionEvent;)V
 
     .line 19
     .line 20

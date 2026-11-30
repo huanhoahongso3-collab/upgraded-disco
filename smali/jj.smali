@@ -1,29 +1,17 @@
 .class public final Ljj;
-.super Ljava/lang/RuntimeException;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lb5;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 1
+.method public constructor <init>()V
+    .locals 0
 
     .line 1
-    const-string v0, "query did not return a unique result: "
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {v0, p1}, Lab;->b(Ljava/lang/String;I)Ljava/lang/String;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method

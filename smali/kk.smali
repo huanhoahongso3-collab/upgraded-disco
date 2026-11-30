@@ -1,113 +1,154 @@
-.class public final synthetic Lkk;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Lic;
+.class public final Lkk;
+.super Lxl;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Llk;
-
-
-# direct methods
-.method public synthetic constructor <init>(Llk;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lkk;->a:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lkk;->b:Llk;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public k:I
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 1
+.method public final d(Ldq;)Lxl;
+    .locals 2
 
     .line 1
-    iget v0, p0, Lkk;->a:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lkk;->b:Llk;
-
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    new-instance p0, Lgq;
 
+    .line 5
     .line 6
+    new-instance v0, Ljava/lang/StringBuilder;
+
     .line 7
     .line 8
-    iget-object v0, p0, Llk;->i:Lue;
+    const-string v1, "Packing only supports primitive number types. The input type however was a struct: "
 
     .line 9
     .line 10
-    invoke-interface {v0}, Lue;->getValue()Ljava/lang/Object;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 11
     .line 12
     .line 13
-    move-result-object v0
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 14
-    check-cast v0, [Lrp;
-
     .line 15
     .line 16
-    invoke-static {p0, v0}, Lme;->l(Lrp;[Lrp;)I
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 17
     .line 18
     .line 19
-    move-result p0
+    move-result-object p1
 
     .line 20
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     .line 21
     .line 22
     .line 23
-    move-result-object p0
+    throw p0
+.end method
+
+.method public final e(Ldq;)I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p1, p0, Lxl;->d:Lam;
+
+    .line 5
+    .line 6
+    iget-boolean v0, p1, Lam;->d:Z
+
+    .line 7
+    .line 8
+    if-nez v0, :cond_0
+
+    .line 9
+    .line 10
+    iget-object p1, p1, Lam;->a:Ln4;
+
+    .line 11
+    .line 12
+    iget v0, p1, Ln4;->b:I
+
+    .line 13
+    .line 14
+    iget p1, p1, Ln4;->c:I
+
+    .line 15
+    .line 16
+    sub-int/2addr v0, p1
+
+    .line 17
+    if-nez v0, :cond_0
+
+    .line 18
+    .line 19
+    const/4 p0, -0x1
+
+    .line 20
+    return p0
+
+    .line 21
+    :cond_0
+    iget p1, p0, Lkk;->k:I
+
+    .line 22
+    .line 23
+    add-int/lit8 v0, p1, 0x1
 
     .line 24
-    return-object p0
-
     .line 25
-    :pswitch_0
-    iget-object p0, p0, Llk;->b:Lkd;
+    iput v0, p0, Lkk;->k:I
 
     .line 26
     .line 27
-    invoke-interface {p0}, Lkd;->c()[Lqe;
+    return p1
+.end method
 
-    .line 28
-    .line 29
-    .line 30
-    move-result-object p0
+.method public final i(J)Ljava/lang/String;
+    .locals 0
 
-    .line 31
-    return-object p0
+    .line 1
+    new-instance p0, Lgq;
 
-    .line 32
-    nop
+    .line 2
+    .line 3
+    const-string p1, "Packing only supports primitive number types. The actual reading is for string."
 
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final l(Ldq;I)J
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    const-wide/16 p0, 0x4c2c
+
+    .line 5
+    .line 6
+    return-wide p0
 .end method

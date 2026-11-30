@@ -1,313 +1,155 @@
-.class public final Ls8;
-.super Lgo;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public abstract Ls8;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# instance fields
-.field public final synthetic c:I
+# static fields
+.field public static final a:Ljava/lang/reflect/Method;
+
+.field public static final b:Ljava/lang/reflect/Method;
+
+.field public static final c:Ljava/lang/reflect/Method;
+
+.field public static final d:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 7
 
     .line 1
-    iput p1, p0, Ls8;->c:I
+    const-class v0, Landroid/widget/AdapterView;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    :try_start_0
+    const-class v1, Landroid/widget/AbsListView;
 
     .line 4
     .line 5
+    const-string v2, "positionSelector"
+
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final s(Ljava/lang/Object;)F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ls8;->c:I
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    check-cast p1, Landroid/view/View;
-
     .line 7
-    .line 8
-    invoke-virtual {p1}, Landroid/view/View;->getRotationY()F
+    sget-object v3, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
+    .line 8
     .line 9
+    const-class v4, Landroid/view/View;
+
     .line 10
     .line 11
-    move-result p0
+    sget-object v5, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
     .line 12
-    return p0
-
     .line 13
-    :pswitch_0
-    check-cast p1, Landroid/view/View;
+    sget-object v6, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
 
     .line 14
     .line 15
-    invoke-virtual {p1}, Landroid/view/View;->getRotationX()F
+    filled-new-array {v3, v4, v5, v6, v6}, [Ljava/lang/Class;
 
     .line 16
     .line 17
     .line 18
-    move-result p0
+    move-result-object v4
 
     .line 19
-    return p0
+    invoke-virtual {v1, v2, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     .line 20
-    :pswitch_1
-    check-cast p1, Landroid/view/View;
-
     .line 21
     .line 22
-    invoke-virtual {p1}, Landroid/view/View;->getRotation()F
+    move-result-object v1
 
     .line 23
+    sput-object v1, Ls8;->a:Ljava/lang/reflect/Method;
+
     .line 24
     .line 25
-    move-result p0
+    const/4 v2, 0x1
 
     .line 26
-    return p0
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     .line 27
-    :pswitch_2
-    check-cast p1, Landroid/view/View;
-
     .line 28
     .line 29
-    invoke-virtual {p1}, Landroid/view/View;->getScaleY()F
+    const-string v1, "setSelectedPositionInt"
 
     .line 30
     .line 31
+    filled-new-array {v3}, [Ljava/lang/Class;
+
     .line 32
-    move-result p0
-
     .line 33
-    return p0
-
     .line 34
-    :pswitch_3
-    check-cast p1, Landroid/view/View;
+    move-result-object v4
 
     .line 35
-    .line 36
-    invoke-virtual {p1}, Landroid/view/View;->getScaleX()F
+    invoke-virtual {v0, v1, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
+    .line 36
     .line 37
     .line 38
+    move-result-object v1
+
     .line 39
-    move-result p0
+    sput-object v1, Ls8;->b:Ljava/lang/reflect/Method;
 
     .line 40
-    return p0
-
     .line 41
-    :pswitch_4
-    check-cast p1, Landroid/view/View;
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     .line 42
     .line 43
-    invoke-virtual {p1}, Landroid/view/View;->getTranslationY()F
-
     .line 44
+    const-string v1, "setNextSelectedPositionInt"
+
     .line 45
     .line 46
-    move-result p0
+    filled-new-array {v3}, [Ljava/lang/Class;
 
     .line 47
-    return p0
-
     .line 48
-    :pswitch_5
-    check-cast p1, Landroid/view/View;
-
     .line 49
+    move-result-object v3
+
     .line 50
-    invoke-virtual {p1}, Landroid/view/View;->getTranslationX()F
+    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     .line 51
     .line 52
     .line 53
-    move-result p0
+    move-result-object v0
 
     .line 54
-    return p0
+    sput-object v0, Ls8;->c:Ljava/lang/reflect/Method;
 
     .line 55
-    :pswitch_6
-    check-cast p1, Landroid/view/View;
-
     .line 56
-    .line 57
-    invoke-virtual {p1}, Landroid/view/View;->getAlpha()F
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
+    .line 57
     .line 58
     .line 59
-    .line 60
-    move-result p0
+    sput-boolean v2, Ls8;->d:Z
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 60
     .line 61
-    return p0
+    return-void
 
     .line 62
-    nop
+    :catch_0
+    move-exception v0
 
     .line 63
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
-.method public final z(Ljava/lang/Object;F)V
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ls8;->c:I
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    check-cast p1, Landroid/view/View;
-
-    .line 7
-    .line 8
-    invoke-virtual {p1, p2}, Landroid/view/View;->setRotationY(F)V
-
-    .line 9
-    .line 10
-    .line 11
+    .line 64
+    .line 65
+    .line 66
     return-void
-
-    .line 12
-    :pswitch_0
-    check-cast p1, Landroid/view/View;
-
-    .line 13
-    .line 14
-    invoke-virtual {p1, p2}, Landroid/view/View;->setRotationX(F)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    :pswitch_1
-    check-cast p1, Landroid/view/View;
-
-    .line 19
-    .line 20
-    invoke-virtual {p1, p2}, Landroid/view/View;->setRotation(F)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    :pswitch_2
-    check-cast p1, Landroid/view/View;
-
-    .line 25
-    .line 26
-    invoke-virtual {p1, p2}, Landroid/view/View;->setScaleY(F)V
-
-    .line 27
-    .line 28
-    .line 29
-    return-void
-
-    .line 30
-    :pswitch_3
-    check-cast p1, Landroid/view/View;
-
-    .line 31
-    .line 32
-    invoke-virtual {p1, p2}, Landroid/view/View;->setScaleX(F)V
-
-    .line 33
-    .line 34
-    .line 35
-    return-void
-
-    .line 36
-    :pswitch_4
-    check-cast p1, Landroid/view/View;
-
-    .line 37
-    .line 38
-    invoke-virtual {p1, p2}, Landroid/view/View;->setTranslationY(F)V
-
-    .line 39
-    .line 40
-    .line 41
-    return-void
-
-    .line 42
-    :pswitch_5
-    check-cast p1, Landroid/view/View;
-
-    .line 43
-    .line 44
-    invoke-virtual {p1, p2}, Landroid/view/View;->setTranslationX(F)V
-
-    .line 45
-    .line 46
-    .line 47
-    return-void
-
-    .line 48
-    :pswitch_6
-    check-cast p1, Landroid/view/View;
-
-    .line 49
-    .line 50
-    invoke-virtual {p1, p2}, Landroid/view/View;->setAlpha(F)V
-
-    .line 51
-    .line 52
-    .line 53
-    return-void
-
-    .line 54
-    nop
-
-    .line 55
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -1,6 +1,6 @@
 .class public final synthetic Ll1;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
 .implements Landroid/view/Choreographer$FrameCallback;
@@ -156,14 +156,14 @@
     move-result p2
 
     .line 50
-    new-instance v0, Lbl;
+    new-instance v0, Lll;
 
     .line 51
     .line 52
     const/4 v1, 0x0
 
     .line 53
-    invoke-direct {v0, p0, v1}, Lbl;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v0, p0, v1}, Lll;-><init>(Landroid/content/Context;I)V
 
     .line 54
     .line 55

@@ -1,244 +1,186 @@
-.class public abstract Lk3;
-.super Lme;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public final Lk3;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+# instance fields
+.field public final a:F
 
-    .line 1
-    if-ne p0, p1, :cond_0
+.field public final b:F
 
-    .line 2
-    .line 3
-    const/4 p0, 0x1
+.field public final c:F
 
-    .line 4
-    return p0
+.field public final d:I
 
-    .line 5
-    :cond_0
-    if-eqz p1, :cond_2
 
-    .line 6
-    .line 7
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v1
-
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v0
-
-    .line 19
-    if-nez v0, :cond_1
-
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_1
-    check-cast p1, Lk3;
-
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Lk3;->t()[B
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object p0
-
-    .line 28
-    invoke-virtual {p1}, Lk3;->t()[B
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p1
-
-    .line 32
-    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([B[B)Z
-
-    .line 33
-    .line 34
-    .line 35
-    move-result p0
-
-    .line 36
-    return p0
-
-    .line 37
-    :cond_2
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 38
-    return p0
-.end method
-
-.method public final hashCode()I
+# direct methods
+.method public constructor <init>(Landroid/window/BackEvent;)V
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lk3;->t()[B
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    sget-object v0, Lo1;->a:Lo1;
 
     .line 5
-    array-length v0, p0
-
     .line 6
-    const v1, -0x7ee3623b
+    invoke-virtual {v0, p1}, Lo1;->d(Landroid/window/BackEvent;)F
 
     .line 7
     .line 8
     .line 9
-    const/4 v2, 0x0
-
-    .line 10
-    :goto_0
-    if-ge v2, v0, :cond_0
-
-    .line 11
-    .line 12
-    aget-byte v3, p0, v2
-
-    .line 13
-    .line 14
-    and-int/lit16 v3, v3, 0xff
-
-    .line 15
-    .line 16
-    xor-int/2addr v1, v3
-
-    .line 17
-    const v3, 0x1000193
-
-    .line 18
-    .line 19
-    .line 20
-    mul-int/2addr v1, v3
-
-    .line 21
-    add-int/lit8 v2, v2, 0x1
-
-    .line 22
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    return v1
-.end method
-
-.method public final t()[B
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljb;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljb;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0, v0}, Lme;->n(Ljb;)I
-
-    .line 7
-    .line 8
-    .line 9
-    iget p0, v0, Ljb;->b:I
-
-    .line 10
-    .line 11
-    iget-object v1, v0, Ljb;->a:Ljava/nio/ByteBuffer;
-
-    .line 12
-    .line 13
-    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
-
-    .line 14
-    .line 15
-    .line 16
     move-result v1
 
+    .line 10
+    invoke-virtual {v0, p1}, Lo1;->e(Landroid/window/BackEvent;)F
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v2
+
+    .line 14
+    invoke-virtual {v0, p1}, Lo1;->b(Landroid/window/BackEvent;)F
+
+    .line 15
+    .line 16
     .line 17
-    iget v2, v0, Ljb;->b:I
+    move-result v3
 
     .line 18
+    invoke-virtual {v0, p1}, Lo1;->c(Landroid/window/BackEvent;)I
+
     .line 19
-    sub-int/2addr v1, v2
-
     .line 20
-    iget-boolean v2, v0, Ljb;->g:Z
-
     .line 21
+    move-result p1
+
     .line 22
-    if-eqz v2, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 23
     .line 24
-    new-array v1, v1, [B
-
     .line 25
+    iput v1, p0, Lk3;->a:F
+
     .line 26
-    iget-object v2, v0, Ljb;->a:Ljava/nio/ByteBuffer;
-
     .line 27
-    .line 28
-    invoke-virtual {v2, p0}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+    iput v2, p0, Lk3;->b:F
 
+    .line 28
     .line 29
+    iput v3, p0, Lk3;->c:F
+
     .line 30
     .line 31
-    iget-object p0, v0, Ljb;->a:Ljava/nio/ByteBuffer;
+    iput p1, p0, Lk3;->d:I
 
     .line 32
     .line 33
-    invoke-virtual {p0, v1}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "BackEventCompat{touchX="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lk3;->a:F
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", touchY="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget v1, p0, Lk3;->b:F
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", progress="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget v1, p0, Lk3;->c:F
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    const-string v1, ", swipeEdge="
 
     .line 34
     .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 36
-    return-object v1
-
     .line 37
-    :cond_0
-    new-instance p0, Ljava/lang/AssertionError;
-
     .line 38
+    iget p0, p0, Lk3;->d:I
+
     .line 39
-    const-string v0, "FlatBuffers: you can only access the serialized buffer after it has been finished by FlatBufferBuilder.finish()."
-
     .line 40
-    .line 41
-    invoke-direct {p0, v0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 41
     .line 42
     .line 43
+    const/16 p0, 0x7d
+
     .line 44
-    throw p0
+    .line 45
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p0
+
+    .line 52
+    return-object p0
 .end method

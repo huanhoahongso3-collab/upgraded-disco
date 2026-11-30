@@ -1,90 +1,57 @@
-.class public final Lgq;
-.super Lmq;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-
-# instance fields
-.field public final synthetic c:Ljava/util/ArrayList;
-
-.field public final synthetic d:Landroid/graphics/Matrix;
+.class public Lgq;
+.super Ljava/lang/IllegalArgumentException;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/ArrayList;Landroid/graphics/Matrix;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lgq;->c:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    iput-object p2, p0, Lgq;->d:Landroid/graphics/Matrix;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Lmq;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Landroid/graphics/Matrix;Laq;ILandroid/graphics/Canvas;)V
+.method public constructor <init>(II)V
     .locals 2
 
     .line 1
-    iget-object p1, p0, Lgq;->c:Ljava/util/ArrayList;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    const-string v1, "Unpaired surrogate at index "
 
     .line 4
     .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 6
-    move-result-object p1
-
     .line 7
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
     .line 8
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
     .line 9
     .line 10
-    move-result v0
-
     .line 11
-    if-eqz v0, :cond_0
+    const-string p1, " of "
 
     .line 12
     .line 13
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 14
     .line 15
     .line 16
-    move-result-object v0
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 17
-    check-cast v0, Lmq;
-
     .line 18
     .line 19
-    iget-object v1, p0, Lgq;->d:Landroid/graphics/Matrix;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 20
     .line 21
-    invoke-virtual {v0, v1, p2, p3, p4}, Lmq;->a(Landroid/graphics/Matrix;Laq;ILandroid/graphics/Canvas;)V
-
     .line 22
-    .line 23
-    .line 24
-    goto :goto_0
+    move-result-object p1
 
+    .line 23
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 24
     .line 25
-    :cond_0
+    .line 26
     return-void
 .end method

@@ -1,6 +1,6 @@
 .class public Landroidx/recyclerview/widget/StaggeredGridLayoutManager;
 .super Landroidx/recyclerview/widget/i;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
@@ -16,9 +16,9 @@
 
 .field public final i:[Landroidx/recyclerview/widget/m;
 
-.field public final j:Lxj;
+.field public final j:Lik;
 
-.field public final k:Lxj;
+.field public final k:Lik;
 
 .field public final l:I
 
@@ -32,7 +32,7 @@
 
 .field public final q:Z
 
-.field public final r:Lg3;
+.field public final r:Lj3;
 
 
 # direct methods
@@ -92,7 +92,7 @@
     .line 25
     .line 26
     .line 27
-    new-instance v2, Lx8;
+    new-instance v2, Lc9;
 
     .line 28
     .line 29
@@ -100,7 +100,7 @@
 
     .line 30
     .line 31
-    invoke-direct {v2, v3, p0}, Lx8;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, p0}, Lc9;-><init>(ILjava/lang/Object;)V
 
     .line 32
     .line 33
@@ -112,23 +112,23 @@
 
     .line 36
     .line 37
-    new-instance v3, Lg3;
+    new-instance v3, Lj3;
 
     .line 38
     .line 39
     const/4 v4, 0x5
 
     .line 40
-    invoke-direct {v3, v4, p0}, Lg3;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v3, v4, p0}, Lj3;-><init>(ILjava/lang/Object;)V
 
     .line 41
     .line 42
     .line 43
-    iput-object v3, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->r:Lg3;
+    iput-object v3, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->r:Lj3;
 
     .line 44
     .line 45
-    invoke-static {p1, p2, p3, p4}, Landroidx/recyclerview/widget/i;->x(Landroid/content/Context;Landroid/util/AttributeSet;II)Lem;
+    invoke-static {p1, p2, p3, p4}, Landroidx/recyclerview/widget/i;->x(Landroid/content/Context;Landroid/util/AttributeSet;II)Lom;
 
     .line 46
     .line 47
@@ -136,7 +136,7 @@
     move-result-object p1
 
     .line 49
-    iget p2, p1, Lem;->a:I
+    iget p2, p1, Lom;->a:I
 
     .line 50
     .line 51
@@ -159,7 +159,7 @@
 
     .line 58
     .line 59
-    invoke-static {p0}, Ll3;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Lhg;->f(Ljava/lang/String;)V
 
     .line 60
     .line 61
@@ -190,19 +190,19 @@
 
     .line 72
     .line 73
-    iget-object p2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object p2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 74
     .line 75
-    iget-object p4, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->k:Lxj;
+    iget-object p4, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->k:Lik;
 
     .line 76
     .line 77
-    iput-object p4, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iput-object p4, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 78
     .line 79
-    iput-object p2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->k:Lxj;
+    iput-object p2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->k:Lik;
 
     .line 80
     .line 81
@@ -212,7 +212,7 @@
     .line 83
     .line 84
     :goto_1
-    iget p2, p1, Lem;->b:I
+    iget p2, p1, Lom;->b:I
 
     .line 85
     .line 86
@@ -308,7 +308,7 @@
     .line 132
     .line 133
     :cond_4
-    iget-boolean p1, p1, Lem;->c:Z
+    iget-boolean p1, p1, Lom;->c:Z
 
     .line 134
     .line 135
@@ -330,7 +330,7 @@
 
     .line 144
     .line 145
-    invoke-static {p0, p1}, Lxj;->a(Landroidx/recyclerview/widget/i;I)Lxj;
+    invoke-static {p0, p1}, Lik;->a(Landroidx/recyclerview/widget/i;I)Lik;
 
     .line 146
     .line 147
@@ -338,7 +338,7 @@
     move-result-object p1
 
     .line 149
-    iput-object p1, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iput-object p1, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 150
     .line 151
@@ -349,7 +349,7 @@
     sub-int/2addr v2, p1
 
     .line 154
-    invoke-static {p0, v2}, Lxj;->a(Landroidx/recyclerview/widget/i;I)Lxj;
+    invoke-static {p0, v2}, Lik;->a(Landroidx/recyclerview/widget/i;I)Lik;
 
     .line 155
     .line 156
@@ -357,7 +357,7 @@
     move-result-object p1
 
     .line 158
-    iput-object p1, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->k:Lxj;
+    iput-object p1, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->k:Lik;
 
     .line 159
     .line 160
@@ -427,7 +427,7 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->r:Lg3;
+    iget-object v1, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->r:Lj3;
 
     .line 6
     .line 7
@@ -562,7 +562,7 @@
     .locals 9
 
     .line 1
-    new-instance v0, Lmr;
+    new-instance v0, Lfs;
 
     .line 2
     .line 3
@@ -575,22 +575,22 @@
 
     .line 7
     .line 8
-    iput-boolean v1, v0, Lmr;->h:Z
+    iput-boolean v1, v0, Lfs;->h:Z
 
     .line 9
     .line 10
     const/4 v1, 0x0
 
     .line 11
-    iput-boolean v1, v0, Lmr;->i:Z
+    iput-boolean v1, v0, Lfs;->i:Z
 
     .line 12
     .line 13
-    iput-boolean v1, v0, Lmr;->j:Z
+    iput-boolean v1, v0, Lfs;->j:Z
 
     .line 14
     .line 15
-    iput v1, v0, Lmr;->e:I
+    iput v1, v0, Lfs;->e:I
 
     .line 16
     .line 17
@@ -614,7 +614,7 @@
     .line 25
     .line 26
     .line 27
-    iput v1, v0, Lmr;->a:I
+    iput v1, v0, Lfs;->a:I
 
     .line 28
     .line 29
@@ -654,7 +654,7 @@
 
     .line 44
     .line 45
-    iput v3, v0, Lmr;->b:I
+    iput v3, v0, Lfs;->b:I
 
     .line 46
     .line 47
@@ -662,7 +662,7 @@
 
     .line 48
     .line 49
-    iput v2, v0, Lmr;->c:I
+    iput v2, v0, Lfs;->c:I
 
     .line 50
     .line 51
@@ -670,7 +670,7 @@
 
     .line 52
     .line 53
-    iput-object v3, v0, Lmr;->d:[I
+    iput-object v3, v0, Lfs;->d:[I
 
     .line 54
     .line 55
@@ -757,11 +757,11 @@
 
     .line 92
     .line 93
-    iget-object v8, v8, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object v8, v8, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 94
     .line 95
-    invoke-virtual {v8, v5}, Lxj;->c(Landroid/view/View;)I
+    invoke-virtual {v8, v5}, Lik;->c(Landroid/view/View;)I
 
     .line 96
     .line 97
@@ -787,11 +787,11 @@
 
     .line 107
     .line 108
-    iget-object v4, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object v4, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 109
     .line 110
-    invoke-virtual {v4}, Lxj;->e()I
+    invoke-virtual {v4}, Lik;->e()I
 
     .line 111
     .line 112
@@ -803,7 +803,7 @@
 
     .line 115
     :cond_3
-    iget-object v4, v0, Lmr;->d:[I
+    iget-object v4, v0, Lfs;->d:[I
 
     .line 116
     .line 117
@@ -847,15 +847,15 @@
 
     .line 134
     :cond_6
-    iput v3, v0, Lmr;->a:I
+    iput v3, v0, Lfs;->a:I
 
     .line 135
     .line 136
-    iput v3, v0, Lmr;->b:I
+    iput v3, v0, Lfs;->b:I
 
     .line 137
     .line 138
-    iput v1, v0, Lmr;->c:I
+    iput v1, v0, Lfs;->c:I
 
     .line 139
     .line 140
@@ -996,7 +996,7 @@
 
     .line 56
     .line 57
-    sget-object v5, Lev;->a:Ljava/lang/reflect/Field;
+    sget-object v5, Law;->a:Ljava/lang/reflect/Field;
 
     .line 58
     .line 59
@@ -1080,7 +1080,7 @@
     return v1
 .end method
 
-.method public final M(Llm;)V
+.method public final M(Lvm;)V
     .locals 2
 
     .line 1
@@ -1136,7 +1136,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {p1}, Llm;->a()I
+    invoke-virtual {p1}, Lvm;->a()I
 
     .line 27
     .line 28
@@ -1192,11 +1192,11 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object v0, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lxj;->e()I
+    invoke-virtual {v0}, Lik;->e()I
 
     .line 4
     .line 5
@@ -1204,7 +1204,7 @@
     move-result v1
 
     .line 7
-    invoke-virtual {v0}, Lxj;->d()I
+    invoke-virtual {v0}, Lik;->d()I
 
     .line 8
     .line 9
@@ -1240,7 +1240,7 @@
     move-result-object v5
 
     .line 24
-    invoke-virtual {v0, v5}, Lxj;->c(Landroid/view/View;)I
+    invoke-virtual {v0, v5}, Lik;->c(Landroid/view/View;)I
 
     .line 25
     .line 26
@@ -1248,7 +1248,7 @@
     move-result v6
 
     .line 28
-    invoke-virtual {v0, v5}, Lxj;->b(Landroid/view/View;)I
+    invoke-virtual {v0, v5}, Lik;->b(Landroid/view/View;)I
 
     .line 29
     .line 30
@@ -1312,11 +1312,11 @@
     .locals 9
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object v0, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lxj;->e()I
+    invoke-virtual {v0}, Lik;->e()I
 
     .line 4
     .line 5
@@ -1324,7 +1324,7 @@
     move-result v1
 
     .line 7
-    invoke-virtual {v0}, Lxj;->d()I
+    invoke-virtual {v0}, Lik;->d()I
 
     .line 8
     .line 9
@@ -1359,7 +1359,7 @@
     move-result-object v6
 
     .line 23
-    invoke-virtual {v0, v6}, Lxj;->c(Landroid/view/View;)I
+    invoke-virtual {v0, v6}, Lik;->c(Landroid/view/View;)I
 
     .line 24
     .line 25
@@ -1367,7 +1367,7 @@
     move-result v7
 
     .line 27
-    invoke-virtual {v0, v6}, Lxj;->b(Landroid/view/View;)I
+    invoke-virtual {v0, v6}, Lik;->b(Landroid/view/View;)I
 
     .line 28
     .line 29
@@ -1573,7 +1573,7 @@
     return p0
 .end method
 
-.method public final f(Llm;)I
+.method public final f(Lvm;)I
     .locals 7
 
     .line 1
@@ -1624,7 +1624,7 @@
 
     .line 22
     .line 23
-    iget-object v2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object v2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 24
     .line 25
@@ -1634,7 +1634,7 @@
     move-object v1, p1
 
     .line 27
-    invoke-static/range {v1 .. v6}, Lfb;->g(Llm;Lxj;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/i;Z)I
+    invoke-static/range {v1 .. v6}, Lcv;->c(Lvm;Lik;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/i;Z)I
 
     .line 28
     .line 29
@@ -1645,11 +1645,11 @@
     return p0
 .end method
 
-.method public final g(Llm;)I
+.method public final g(Lvm;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->M(Llm;)V
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->M(Lvm;)V
 
     .line 2
     .line 3
@@ -1660,7 +1660,7 @@
     return p0
 .end method
 
-.method public final h(Llm;)I
+.method public final h(Lvm;)I
     .locals 7
 
     .line 1
@@ -1711,7 +1711,7 @@
 
     .line 22
     .line 23
-    iget-object v2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object v2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 24
     .line 25
@@ -1721,7 +1721,7 @@
     move-object v1, p1
 
     .line 27
-    invoke-static/range {v1 .. v6}, Lfb;->h(Llm;Lxj;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/i;Z)I
+    invoke-static/range {v1 .. v6}, Lcv;->d(Lvm;Lik;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/i;Z)I
 
     .line 28
     .line 29
@@ -1732,7 +1732,7 @@
     return p0
 .end method
 
-.method public final i(Llm;)I
+.method public final i(Lvm;)I
     .locals 7
 
     .line 1
@@ -1783,7 +1783,7 @@
 
     .line 22
     .line 23
-    iget-object v2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object v2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 24
     .line 25
@@ -1793,7 +1793,7 @@
     move-object v1, p1
 
     .line 27
-    invoke-static/range {v1 .. v6}, Lfb;->g(Llm;Lxj;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/i;Z)I
+    invoke-static/range {v1 .. v6}, Lcv;->c(Lvm;Lik;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/i;Z)I
 
     .line 28
     .line 29
@@ -1804,11 +1804,11 @@
     return p0
 .end method
 
-.method public final j(Llm;)I
+.method public final j(Lvm;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->M(Llm;)V
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->M(Lvm;)V
 
     .line 2
     .line 3
@@ -1819,7 +1819,7 @@
     return p0
 .end method
 
-.method public final k(Llm;)I
+.method public final k(Lvm;)I
     .locals 7
 
     .line 1
@@ -1870,7 +1870,7 @@
 
     .line 22
     .line 23
-    iget-object v2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lxj;
+    iget-object v2, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->j:Lik;
 
     .line 24
     .line 25
@@ -1880,7 +1880,7 @@
     move-object v1, p1
 
     .line 27
-    invoke-static/range {v1 .. v6}, Lfb;->h(Llm;Lxj;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/i;Z)I
+    invoke-static/range {v1 .. v6}, Lcv;->d(Lvm;Lik;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/i;Z)I
 
     .line 28
     .line 29

@@ -1,3 +1,28 @@
-.class public interface abstract Lkc;
+.class public final Lkc;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+# interfaces
+.implements Ljc;
+
+
+# instance fields
+.field public final a:[Llc;
+
+
+# direct methods
+.method public constructor <init>([Llc;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lkc;->a:[Llc;
+
+    .line 5
+    .line 6
+    return-void
+.end method

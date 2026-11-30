@@ -1,131 +1,97 @@
 .class public final Lqf;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Landroid/widget/AdapterView$OnItemSelectedListener;
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lqf;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:I
+.field public a:I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public b:I
+
+.field public c:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p1, p0, Lqf;->a:I
+    new-instance v0, Lpf;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lqf;->b:Ljava/lang/Object;
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, v1}, Lpf;-><init>(I)V
 
+    .line 5
     .line 6
     .line 7
+    sput-object v0, Lqf;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 8
-    return-void
-.end method
-
-.method private final a(Landroid/widget/AdapterView;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final b(Landroid/widget/AdapterView;)V
-    .locals 0
-
-    .line 1
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final onItemSelected(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+.method public final describeContents()I
     .locals 0
 
     .line 1
-    iget p1, p0, Lqf;->a:I
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+
+    .line 1
+    iget p2, p0, Lqf;->a:I
 
     .line 2
     .line 3
-    iget-object p0, p0, Lqf;->b:Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
-
     .line 6
+    iget p2, p0, Lqf;->b:I
+
     .line 7
     .line 8
-    check-cast p0, Landroidx/appcompat/widget/SearchView;
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 9
     .line 10
-    invoke-virtual {p0, p3}, Landroidx/appcompat/widget/SearchView;->l(I)V
-
     .line 11
+    iget-boolean p0, p0, Lqf;->c:Z
+
     .line 12
     .line 13
-    return-void
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 14
-    :pswitch_0
-    const/4 p1, -0x1
-
     .line 15
-    if-eq p3, p1, :cond_0
-
     .line 16
-    .line 17
-    check-cast p0, Lwf;
-
-    .line 18
-    .line 19
-    iget-object p0, p0, Lwf;->c:Lr8;
-
-    .line 20
-    .line 21
-    if-eqz p0, :cond_0
-
-    .line 22
-    .line 23
-    const/4 p1, 0x0
-
-    .line 24
-    invoke-virtual {p0, p1}, Lr8;->setListSelectionHidden(Z)V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_0
-    return-void
-
-    .line 28
-    nop
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final onNothingSelected(Landroid/widget/AdapterView;)V
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lqf;->a:I
-
-    .line 2
-    .line 3
     return-void
 .end method

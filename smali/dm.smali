@@ -1,21 +1,50 @@
 .class public abstract Ldm;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
 
 
-# instance fields
-.field public a:Lx8;
-
-.field public b:Ljava/util/ArrayList;
-
-.field public c:J
-
-.field public d:J
+# static fields
+.field public static final a:[I
 
 
-# virtual methods
-.method public abstract a()V
-.end method
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
 
-.method public abstract b()Z
+    .line 1
+    const/16 v0, 0xd
+
+    .line 2
+    .line 3
+    new-array v0, v0, [I
+
+    .line 4
+    .line 5
+    fill-array-data v0, :array_0
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Ldm;->a:[I
+
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :array_0
+    .array-data 4
+        0x101013f
+        0x1010140
+        0x7f0400a0
+        0x7f0400a1
+        0x7f0400a2
+        0x7f0400a4
+        0x7f0400a5
+        0x7f0400a6
+        0x7f040161
+        0x7f040162
+        0x7f040164
+        0x7f040165
+        0x7f040167
+    .end array-data
 .end method

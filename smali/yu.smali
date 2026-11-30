@@ -1,61 +1,50 @@
-.class public abstract Lyu;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public final synthetic Lyu;
+.super Lol;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+
+# static fields
+.field public static final synthetic h:I
 
 
 # direct methods
-.method public static a(Landroid/view/View;)Lpw;
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getRootWindowInsets()Landroid/view/WindowInsets;
+    new-instance v0, Lyu;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    const-string v1, "contextFromJsonFingerprint"
 
+    .line 4
     .line 5
-    const/4 v1, 0x0
+    const-string v2, "getContextFromJsonFingerprint()Lkotlin/jvm/functions/Function1;"
 
     .line 6
-    if-nez v0, :cond_0
-
     .line 7
-    .line 8
-    return-object v1
+    const-class v3, Lmb;
 
+    .line 8
     .line 9
-    :cond_0
-    invoke-static {v0, v1}, Lpw;->f(Landroid/view/WindowInsets;Landroid/view/View;)Lpw;
+    invoke-direct {v0, v3, v1, v2}, Lol;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 10
     .line 11
     .line 12
-    move-result-object v0
+    return-void
+.end method
 
-    .line 13
-    iget-object v1, v0, Lpw;->a:Llw;
 
-    .line 14
-    .line 15
-    invoke-virtual {v1, v0}, Llw;->o(Lpw;)V
+# virtual methods
+.method public final g()Ljava/lang/Object;
+    .locals 0
 
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Landroid/view/View;->getRootView()Landroid/view/View;
+    .line 1
+    sget-object p0, Lmb;->d:Lf;
 
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    invoke-virtual {v1, p0}, Llw;->d(Landroid/view/View;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-object v0
+    .line 2
+    .line 3
+    return-object p0
 .end method

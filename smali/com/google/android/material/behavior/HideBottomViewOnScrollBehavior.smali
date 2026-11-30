@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
-.super Lv6$a;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lz6$a;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
@@ -9,7 +9,7 @@
         "<V:",
         "Landroid/view/View;",
         ">",
-        "Lv6$a;"
+        "Lz6$a;"
     }
 .end annotation
 
@@ -32,7 +32,7 @@
 
 .field public g:Landroid/view/accessibility/AccessibilityManager;
 
-.field public h:Lvd;
+.field public h:Lce;
 
 .field public final i:Z
 
@@ -92,7 +92,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lv6$a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {p0, p1, p2}, Lz6$a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 2
     .line 3
@@ -148,7 +148,7 @@
 
 
 # virtual methods
-.method public l(Lv6;Landroid/view/View;I)Z
+.method public l(Lz6;Landroid/view/View;I)Z
     .locals 1
 
     .line 1
@@ -200,7 +200,7 @@
 
     .line 24
     .line 25
-    invoke-static {p1, p3, v0}, Lib;->u(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Lmb;->p(Landroid/content/Context;II)I
 
     .line 26
     .line 27
@@ -229,7 +229,7 @@
 
     .line 39
     .line 40
-    invoke-static {p1, p3, v0}, Lib;->u(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Lmb;->p(Landroid/content/Context;II)I
 
     .line 41
     .line 42
@@ -249,7 +249,7 @@
     move-result-object p1
 
     .line 50
-    sget-object p3, Ln1;->d:Lua;
+    sget-object p3, Ln1;->d:Lab;
 
     .line 51
     .line 52
@@ -258,7 +258,7 @@
     .line 53
     .line 54
     .line 55
-    invoke-static {p1, v0, p3}, Lib;->v(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, p3}, Lmb;->q(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 56
     .line 57
@@ -278,11 +278,11 @@
     move-result-object p1
 
     .line 65
-    sget-object p3, Ln1;->c:Lua;
+    sget-object p3, Ln1;->c:Lab;
 
     .line 66
     .line 67
-    invoke-static {p1, v0, p3}, Lib;->v(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, p3}, Lmb;->q(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 68
     .line 69
@@ -342,7 +342,7 @@
 
     .line 95
     .line 96
-    iget-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lvd;
+    iget-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lce;
 
     .line 97
     .line 98
@@ -350,16 +350,16 @@
 
     .line 99
     .line 100
-    new-instance v0, Lvd;
+    new-instance v0, Lce;
 
     .line 101
     .line 102
-    invoke-direct {v0, p0, p2, p3}, Lvd;-><init>(Lv6$a;Landroid/view/View;I)V
+    invoke-direct {v0, p0, p2, p3}, Lce;-><init>(Lz6$a;Landroid/view/View;I)V
 
     .line 103
     .line 104
     .line 105
-    iput-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lvd;
+    iput-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lce;
 
     .line 106
     .line 107
@@ -368,14 +368,14 @@
     .line 108
     .line 109
     .line 110
-    new-instance p1, Lz4;
+    new-instance p1, Ld5;
 
     .line 111
     .line 112
     const/4 v0, 0x1
 
     .line 113
-    invoke-direct {p1, v0, p0}, Lz4;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, Ld5;-><init>(ILjava/lang/Object;)V
 
     .line 114
     .line 115
@@ -389,7 +389,7 @@
     return p3
 .end method
 
-.method public final p(Lv6;Landroid/view/View;III[I)V
+.method public final p(Lz6;Landroid/view/View;III[I)V
     .locals 1
 
     .line 1
@@ -525,11 +525,11 @@
     move-result-object p1
 
     .line 64
-    new-instance p4, Lpa;
+    new-instance p4, Lva;
 
     .line 65
     .line 66
-    invoke-direct {p4, p0, p2, p3}, Lpa;-><init>(Lv6$a;Landroid/view/View;I)V
+    invoke-direct {p4, p0, p2, p3}, Lva;-><init>(Lz6$a;Landroid/view/View;I)V
 
     .line 67
     .line 68
@@ -564,7 +564,7 @@
     return-void
 .end method
 
-.method public t(Lv6;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)Z
+.method public t(Lz6;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)Z
     .locals 0
 
     .line 1
@@ -677,14 +677,14 @@
     move-result-object v0
 
     .line 42
-    new-instance v1, Lpa;
+    new-instance v1, Lva;
 
     .line 43
     .line 44
     const/4 v2, 0x1
 
     .line 45
-    invoke-direct {v1, p0, p1, v2}, Lpa;-><init>(Lv6$a;Landroid/view/View;I)V
+    invoke-direct {v1, p0, p1, v2}, Lva;-><init>(Lz6$a;Landroid/view/View;I)V
 
     .line 46
     .line 47
@@ -892,7 +892,7 @@
     .line 87
     .line 88
     .line 89
-    invoke-static {}, Lxi;->c()V
+    invoke-static {}, Lhg;->a()V
 
     .line 90
     .line 91

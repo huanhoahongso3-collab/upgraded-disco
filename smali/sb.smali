@@ -1,87 +1,222 @@
 .class public final synthetic Lsb;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Ljava/util/Comparator;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
-# virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 3
+# instance fields
+.field public final synthetic a:Lwb;
+
+.field public final synthetic b:F
+
+.field public final synthetic c:F
+
+.field public final synthetic d:F
+
+.field public final synthetic e:F
+
+.field public final synthetic f:F
+
+.field public final synthetic g:F
+
+.field public final synthetic h:F
+
+.field public final synthetic i:Landroid/graphics/Matrix;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lwb;FFFFFFFLandroid/graphics/Matrix;)V
+    .locals 0
 
     .line 1
-    check-cast p1, [B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    check-cast p2, [B
-
     .line 4
-    .line 5
-    array-length p0, p1
+    iput-object p1, p0, Lsb;->a:Lwb;
 
+    .line 5
     .line 6
-    array-length v0, p2
+    iput p2, p0, Lsb;->b:F
 
     .line 7
-    if-eq p0, v0, :cond_0
-
     .line 8
-    .line 9
-    array-length p0, p1
+    iput p3, p0, Lsb;->c:F
 
+    .line 9
     .line 10
-    array-length p1, p2
+    iput p4, p0, Lsb;->d:F
 
     .line 11
-    sub-int/2addr p0, p1
-
     .line 12
-    return p0
+    iput p5, p0, Lsb;->e:F
 
     .line 13
-    :cond_0
-    const/4 p0, 0x0
-
     .line 14
-    move v0, p0
+    iput p6, p0, Lsb;->f:F
 
     .line 15
-    :goto_0
-    array-length v1, p1
-
     .line 16
-    if-ge v0, v1, :cond_2
+    iput p7, p0, Lsb;->g:F
 
     .line 17
     .line 18
-    aget-byte v1, p1, v0
+    iput p8, p0, Lsb;->h:F
 
     .line 19
     .line 20
-    aget-byte v2, p2, v0
+    iput-object p9, p0, Lsb;->i:Landroid/graphics/Matrix;
 
     .line 21
     .line 22
-    if-eq v1, v2, :cond_1
+    return-void
+.end method
 
+
+# virtual methods
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 6
+
+    .line 1
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    check-cast p1, Ljava/lang/Float;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    iget-object v0, p0, Lsb;->a:Lwb;
+
+    .line 12
+    .line 13
+    iget-object v1, v0, Lwb;->v:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+
+    .line 14
+    .line 15
+    const/4 v2, 0x0
+
+    .line 16
+    const v3, 0x3e4ccccd    # 0.2f
+
+    .line 17
+    .line 18
+    .line 19
+    iget v4, p0, Lsb;->b:F
+
+    .line 20
+    .line 21
+    iget v5, p0, Lsb;->c:F
+
+    .line 22
     .line 23
+    invoke-static {v4, v5, v2, v3, p1}, Ln1;->b(FFFFF)F
+
     .line 24
-    sub-int/2addr v1, v2
-
     .line 25
-    return v1
-
     .line 26
-    :cond_1
-    add-int/lit8 v0, v0, 0x1
+    move-result v2
 
     .line 27
-    .line 28
-    goto :goto_0
+    invoke-virtual {v1, v2}, Landroid/view/View;->setAlpha(F)V
 
+    .line 28
     .line 29
-    :cond_2
-    return p0
+    .line 30
+    iget v2, p0, Lsb;->d:F
+
+    .line 31
+    .line 32
+    iget v3, p0, Lsb;->e:F
+
+    .line 33
+    .line 34
+    invoke-static {v2, v3, p1}, Ln1;->a(FFF)F
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v2
+
+    .line 38
+    invoke-virtual {v1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->setScaleX(F)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget v2, p0, Lsb;->f:F
+
+    .line 42
+    .line 43
+    invoke-static {v2, v3, p1}, Ln1;->a(FFF)F
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v2
+
+    .line 47
+    invoke-virtual {v1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->setScaleY(F)V
+
+    .line 48
+    .line 49
+    .line 50
+    iget v2, p0, Lsb;->g:F
+
+    .line 51
+    .line 52
+    iget v3, p0, Lsb;->h:F
+
+    .line 53
+    .line 54
+    invoke-static {v2, v3, p1}, Ln1;->a(FFF)F
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v4
+
+    .line 58
+    iput v4, v0, Lwb;->p:F
+
+    .line 59
+    .line 60
+    invoke-static {v2, v3, p1}, Ln1;->a(FFF)F
+
+    .line 61
+    .line 62
+    .line 63
+    move-result p1
+
+    .line 64
+    iget-object p0, p0, Lsb;->i:Landroid/graphics/Matrix;
+
+    .line 65
+    .line 66
+    invoke-virtual {v0, p1, p0}, Lwb;->a(FLandroid/graphics/Matrix;)V
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-virtual {v1, p0}, Landroid/widget/ImageView;->setImageMatrix(Landroid/graphics/Matrix;)V
+
+    .line 70
+    .line 71
+    .line 72
+    return-void
 .end method

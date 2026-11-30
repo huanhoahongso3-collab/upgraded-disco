@@ -1,9 +1,9 @@
 .class public Lcom/google/android/material/bottomappbar/BottomAppBar;
-.super Lys;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Ltt;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lu6;
+.implements Ly6;
 
 
 # annotations
@@ -21,7 +21,7 @@
 # instance fields
 .field public P:Ljava/lang/Integer;
 
-.field public final Q:Lrh;
+.field public final Q:Lei;
 
 .field public R:Landroid/animation/AnimatorSet;
 
@@ -61,9 +61,9 @@
 
 .field public m0:I
 
-.field public final n0:Lt3;
+.field public final n0:Lw3;
 
-.field public final o0:Lu3;
+.field public final o0:Lx3;
 
 
 # direct methods
@@ -93,7 +93,7 @@
 
     .line 12
     .line 13
-    invoke-static {v1, v2, v4, v7}, Lzf;->v(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {v1, v2, v4, v7}, Lpb;->s(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     .line 14
     .line 15
@@ -101,21 +101,21 @@
     move-result-object v1
 
     .line 17
-    invoke-direct {v0, v1, v2, v4}, Lys;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v0, v1, v2, v4}, Ltt;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 18
     .line 19
     .line 20
-    new-instance v8, Lrh;
+    new-instance v8, Lei;
 
     .line 21
     .line 22
-    invoke-direct {v8}, Lrh;-><init>()V
+    invoke-direct {v8}, Lei;-><init>()V
 
     .line 23
     .line 24
     .line 25
-    iput-object v8, v0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iput-object v8, v0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 26
     .line 27
@@ -133,29 +133,29 @@
 
     .line 32
     .line 33
-    new-instance v1, Lt3;
+    new-instance v1, Lw3;
 
     .line 34
     .line 35
-    invoke-direct {v1, v0, v9}, Lt3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
+    invoke-direct {v1, v0, v9}, Lw3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
 
     .line 36
     .line 37
     .line 38
-    iput-object v1, v0, Lcom/google/android/material/bottomappbar/BottomAppBar;->n0:Lt3;
+    iput-object v1, v0, Lcom/google/android/material/bottomappbar/BottomAppBar;->n0:Lw3;
 
     .line 39
     .line 40
-    new-instance v1, Lu3;
+    new-instance v1, Lx3;
 
     .line 41
     .line 42
-    invoke-direct {v1, v0}, Lu3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
+    invoke-direct {v1, v0}, Lx3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
 
     .line 43
     .line 44
     .line 45
-    iput-object v1, v0, Lcom/google/android/material/bottomappbar/BottomAppBar;->o0:Lu3;
+    iput-object v1, v0, Lcom/google/android/material/bottomappbar/BottomAppBar;->o0:Lx3;
 
     .line 46
     .line 47
@@ -176,11 +176,11 @@
 
     .line 55
     .line 56
-    sget-object v3, Lxl;->c:[I
+    sget-object v3, Lhm;->c:[I
 
     .line 57
     .line 58
-    invoke-static/range {v1 .. v6}, Lzf;->n(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+    invoke-static/range {v1 .. v6}, Lmb;->o(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
     .line 59
     .line 60
@@ -188,7 +188,7 @@
     move-result-object v3
 
     .line 62
-    invoke-static {v1, v3, v10}, Lme;->g(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v1, v3, v10}, Lse;->j(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 63
     .line 64
@@ -478,11 +478,11 @@
 
     .line 202
     .line 203
-    new-instance v3, La4;
+    new-instance v3, Ld4;
 
     .line 204
     .line 205
-    invoke-direct {v3, v9}, Lx8;-><init>(I)V
+    invoke-direct {v3, v9}, Lc9;-><init>(I)V
 
     .line 206
     .line 207
@@ -491,19 +491,19 @@
 
     .line 209
     .line 210
-    iput v7, v3, La4;->k:F
+    iput v7, v3, Ld4;->l:F
 
     .line 211
     .line 212
-    iput v13, v3, La4;->g:F
+    iput v13, v3, Ld4;->h:F
 
     .line 213
     .line 214
-    iput v14, v3, La4;->f:F
+    iput v14, v3, Ld4;->g:F
 
     .line 215
     .line 216
-    invoke-virtual {v3, v15}, La4;->m(F)V
+    invoke-virtual {v3, v15}, Ld4;->n(F)V
 
     .line 217
     .line 218
@@ -511,11 +511,11 @@
     const/4 v7, 0x0
 
     .line 220
-    iput v7, v3, La4;->j:F
+    iput v7, v3, Ld4;->k:F
 
     .line 221
     .line 222
-    new-instance v13, Lsn;
+    new-instance v13, Lco;
 
     .line 223
     .line 224
@@ -524,7 +524,7 @@
     .line 225
     .line 226
     .line 227
-    new-instance v14, Lsn;
+    new-instance v14, Lco;
 
     .line 228
     .line 229
@@ -533,7 +533,7 @@
     .line 230
     .line 231
     .line 232
-    new-instance v15, Lsn;
+    new-instance v15, Lco;
 
     .line 233
     .line 234
@@ -542,7 +542,7 @@
     .line 235
     .line 236
     .line 237
-    new-instance v4, Lsn;
+    new-instance v4, Lco;
 
     .line 238
     .line 239
@@ -591,23 +591,23 @@
     .line 262
     .line 263
     .line 264
-    new-instance v7, Lx8;
+    new-instance v7, Lc9;
 
     .line 265
     .line 266
     const/4 v2, 0x0
 
     .line 267
-    invoke-direct {v7, v2}, Lx8;-><init>(I)V
+    invoke-direct {v7, v2}, Lc9;-><init>(I)V
 
     .line 268
     .line 269
     .line 270
-    new-instance v0, Lx8;
+    new-instance v0, Lc9;
 
     .line 271
     .line 272
-    invoke-direct {v0, v2}, Lx8;-><init>(I)V
+    invoke-direct {v0, v2}, Lc9;-><init>(I)V
 
     .line 273
     .line 274
@@ -616,16 +616,16 @@
 
     .line 276
     .line 277
-    new-instance v11, Lx8;
+    new-instance v11, Lc9;
 
     .line 278
     .line 279
-    invoke-direct {v11, v2}, Lx8;-><init>(I)V
+    invoke-direct {v11, v2}, Lc9;-><init>(I)V
 
     .line 280
     .line 281
     .line 282
-    new-instance v2, Ldq;
+    new-instance v2, Ltq;
 
     .line 283
     .line 284
@@ -634,55 +634,55 @@
     .line 285
     .line 286
     .line 287
-    iput-object v13, v2, Ldq;->a:Lgu;
+    iput-object v13, v2, Ltq;->a:Lto;
 
     .line 288
     .line 289
-    iput-object v14, v2, Ldq;->b:Lgu;
+    iput-object v14, v2, Ltq;->b:Lto;
 
     .line 290
     .line 291
-    iput-object v15, v2, Ldq;->c:Lgu;
+    iput-object v15, v2, Ltq;->c:Lto;
 
     .line 292
     .line 293
-    iput-object v4, v2, Ldq;->d:Lgu;
+    iput-object v4, v2, Ltq;->d:Lto;
 
     .line 294
     .line 295
-    iput-object v10, v2, Ldq;->e:Lc7;
+    iput-object v10, v2, Ltq;->e:Lg7;
 
     .line 296
     .line 297
-    iput-object v6, v2, Ldq;->f:Lc7;
+    iput-object v6, v2, Ltq;->f:Lg7;
 
     .line 298
     .line 299
-    iput-object v9, v2, Ldq;->g:Lc7;
+    iput-object v9, v2, Ltq;->g:Lg7;
 
     .line 300
     .line 301
-    iput-object v12, v2, Ldq;->h:Lc7;
+    iput-object v12, v2, Ltq;->h:Lg7;
 
     .line 302
     .line 303
-    iput-object v3, v2, Ldq;->i:Lx8;
+    iput-object v3, v2, Ltq;->i:Lc9;
 
     .line 304
     .line 305
-    iput-object v7, v2, Ldq;->j:Lx8;
+    iput-object v7, v2, Ltq;->j:Lc9;
 
     .line 306
     .line 307
-    iput-object v0, v2, Ldq;->k:Lx8;
+    iput-object v0, v2, Ltq;->k:Lc9;
 
     .line 308
     .line 309
-    iput-object v11, v2, Ldq;->l:Lx8;
+    iput-object v11, v2, Ltq;->l:Lc9;
 
     .line 310
     .line 311
-    invoke-virtual {v8, v2}, Lrh;->setShapeAppearanceModel(Ldq;)V
+    invoke-virtual {v8, v2}, Lei;->setShapeAppearanceModel(Ltq;)V
 
     .line 312
     .line 313
@@ -694,7 +694,7 @@
     const/4 v0, 0x2
 
     .line 317
-    invoke-virtual {v8, v0}, Lrh;->t(I)V
+    invoke-virtual {v8, v0}, Lei;->t(I)V
 
     .line 318
     .line 319
@@ -706,7 +706,7 @@
     const/4 v0, 0x1
 
     .line 322
-    invoke-virtual {v8, v0}, Lrh;->t(I)V
+    invoke-virtual {v8, v0}, Lei;->t(I)V
 
     .line 323
     .line 324
@@ -723,12 +723,12 @@
 
     .line 330
     .line 331
-    invoke-static/range {p0 .. p0}, Lx;->q(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
+    invoke-static/range {p0 .. p0}, Lx;->r(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
 
     .line 332
     .line 333
     .line 334
-    invoke-static/range {p0 .. p0}, Lx;->w(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
+    invoke-static/range {p0 .. p0}, Lx;->x(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
 
     .line 335
     .line 336
@@ -739,17 +739,17 @@
 
     .line 338
     .line 339
-    invoke-virtual {v8}, Lrh;->r()V
+    invoke-virtual {v8}, Lei;->r()V
 
     .line 340
     .line 341
     .line 342
-    invoke-virtual {v8, v1}, Lrh;->l(Landroid/content/Context;)V
+    invoke-virtual {v8, v1}, Lei;->l(Landroid/content/Context;)V
 
     .line 343
     .line 344
     .line 345
-    invoke-virtual {v8, v5}, Lrh;->setTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v8, v5}, Lei;->setTintList(Landroid/content/res/ColorStateList;)V
 
     .line 346
     .line 347
@@ -775,11 +775,11 @@
     .line 357
     .line 358
     .line 359
-    new-instance v0, Lu3;
+    new-instance v0, Lx3;
 
     .line 360
     .line 361
-    invoke-direct {v0, v1}, Lu3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
+    invoke-direct {v0, v1}, Lx3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
 
     .line 362
     .line 363
@@ -792,7 +792,7 @@
     move-result-object v2
 
     .line 368
-    sget-object v3, Lxl;->k:[I
+    sget-object v3, Lhm;->k:[I
 
     .line 369
     .line 370
@@ -859,16 +859,16 @@
     .line 399
     .line 400
     .line 401
-    new-instance v2, Lmv;
+    new-instance v2, Liw;
 
     .line 402
     .line 403
-    invoke-direct {v2, v3, v5, v4, v0}, Lmv;-><init>(ZZZLu3;)V
+    invoke-direct {v2, v3, v5, v4, v0}, Liw;-><init>(ZZZLx3;)V
 
     .line 404
     .line 405
     .line 406
-    invoke-static {v1, v2}, Lib;->i(Landroid/view/View;Lov;)V
+    invoke-static {v1, v2}, Lse;->f(Landroid/view/View;Lkw;)V
 
     .line 407
     .line 408
@@ -888,7 +888,7 @@
     move-result-object p1
 
     .line 5
-    check-cast p1, Ly6;
+    check-cast p1, Lc7;
 
     .line 6
     .line 7
@@ -896,7 +896,7 @@
 
     .line 8
     .line 9
-    iput v0, p1, Ly6;->d:I
+    iput v0, p1, Lc7;->d:I
 
     .line 10
     .line 11
@@ -915,7 +915,7 @@
 
     .line 17
     .line 18
-    iput v0, p1, Ly6;->d:I
+    iput v0, p1, Lc7;->d:I
 
     .line 19
     .line 20
@@ -924,7 +924,7 @@
 
     .line 21
     .line 22
-    iget p0, p1, Ly6;->d:I
+    iget p0, p1, Lc7;->d:I
 
     .line 23
     .line 24
@@ -932,7 +932,7 @@
 
     .line 25
     .line 26
-    iput p0, p1, Ly6;->d:I
+    iput p0, p1, Lc7;->d:I
 
     .line 27
     .line 28
@@ -1030,7 +1030,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0, v0, v1}, Lib;->u(Landroid/content/Context;II)I
+    invoke-static {p0, v0, v1}, Lmb;->p(Landroid/content/Context;II)I
 
     .line 11
     .line 12
@@ -1075,7 +1075,7 @@
 
     .line 5
     .line 6
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 7
     .line 8
@@ -1083,7 +1083,7 @@
     move-result-object p0
 
     .line 10
-    iget p0, p0, La4;->i:F
+    iget p0, p0, Ld4;->j:F
 
     .line 11
     .line 12
@@ -1179,15 +1179,15 @@
     return p0
 .end method
 
-.method private getTopEdgeTreatment()La4;
+.method private getTopEdgeTreatment()Ld4;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lrh;->g()Ldq;
+    invoke-virtual {p0}, Lei;->g()Ltq;
 
     .line 4
     .line 5
@@ -1195,11 +1195,11 @@
     move-result-object p0
 
     .line 7
-    iget-object p0, p0, Ldq;->i:Lx8;
+    iget-object p0, p0, Ltq;->i:Lc9;
 
     .line 8
     .line 9
-    check-cast p0, La4;
+    check-cast p0, Ld4;
 
     .line 10
     .line 11
@@ -1266,11 +1266,11 @@
     return p0
 .end method
 
-.method public static synthetic x(Lcom/google/android/material/bottomappbar/BottomAppBar;)La4;
+.method public static synthetic x(Lcom/google/android/material/bottomappbar/BottomAppBar;)Ld4;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 2
     .line 3
@@ -1706,11 +1706,11 @@
     .line 98
     .line 99
     .line 100
-    new-instance v4, Lx3;
+    new-instance v4, La4;
 
     .line 101
     .line 102
-    invoke-direct {v4, p0, v2, p1, p2}, Lx3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;Landroidx/appcompat/widget/b;IZ)V
+    invoke-direct {v4, p0, v2, p1, p2}, La4;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;Landroidx/appcompat/widget/b;IZ)V
 
     .line 103
     .line 104
@@ -1796,11 +1796,11 @@
 
     .line 146
     .line 147
-    new-instance p2, Lt3;
+    new-instance p2, Lw3;
 
     .line 148
     .line 149
-    invoke-direct {p2, p0, v3}, Lt3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
+    invoke-direct {p2, p0, v3}, Lw3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
 
     .line 150
     .line 151
@@ -1900,7 +1900,7 @@
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 2
     .line 3
@@ -1916,7 +1916,7 @@
     move-result v1
 
     .line 9
-    iput v1, v0, La4;->j:F
+    iput v1, v0, Ld4;->k:F
 
     .line 10
     .line 11
@@ -1963,11 +1963,11 @@
 
     .line 30
     :goto_0
-    iget-object v1, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object v1, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 31
     .line 32
-    invoke-virtual {v1, v0}, Lrh;->q(F)V
+    invoke-virtual {v1, v0}, Lei;->q(F)V
 
     .line 33
     .line 34
@@ -2021,7 +2021,7 @@
     int-to-float p1, p1
 
     .line 2
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 3
     .line 4
@@ -2029,7 +2029,7 @@
     move-result-object v0
 
     .line 6
-    iget v0, v0, La4;->h:F
+    iget v0, v0, Ld4;->i:F
 
     .line 7
     .line 8
@@ -2041,7 +2041,7 @@
 
     .line 11
     .line 12
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 13
     .line 14
@@ -2049,15 +2049,15 @@
     move-result-object v0
 
     .line 16
-    iput p1, v0, La4;->h:F
+    iput p1, v0, Ld4;->i:F
 
     .line 17
     .line 18
-    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Lrh;->invalidateSelf()V
+    invoke-virtual {p0}, Lei;->invalidateSelf()V
 
     .line 21
     .line 22
@@ -2070,11 +2070,11 @@
     .locals 1
 
     .line 1
-    new-instance v0, Ly3;
+    new-instance v0, Lb4;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0, p1, p2, p3}, Ly3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;Landroidx/appcompat/widget/b;IZ)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lb4;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;Landroidx/appcompat/widget/b;IZ)V
 
     .line 4
     .line 5
@@ -2092,7 +2092,7 @@
 
     .line 12
     :cond_0
-    invoke-virtual {v0}, Ly3;->run()V
+    invoke-virtual {v0}, Lb4;->run()V
 
     .line 13
     .line 14
@@ -2104,15 +2104,15 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lrh;->b:Lph;
+    iget-object p0, p0, Lei;->b:Lci;
 
     .line 4
     .line 5
-    iget-object p0, p0, Lph;->e:Landroid/content/res/ColorStateList;
+    iget-object p0, p0, Lci;->e:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -2152,7 +2152,7 @@
     return-object p0
 .end method
 
-.method public bridge synthetic getBehavior()Lv6$a;
+.method public bridge synthetic getBehavior()Lz6$a;
     .locals 0
 
     .line 15
@@ -2167,7 +2167,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 2
     .line 3
@@ -2175,7 +2175,7 @@
     move-result-object p0
 
     .line 5
-    iget p0, p0, La4;->i:F
+    iget p0, p0, Ld4;->j:F
 
     .line 6
     .line 7
@@ -2230,7 +2230,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 2
     .line 3
@@ -2238,7 +2238,7 @@
     move-result-object p0
 
     .line 5
-    iget p0, p0, La4;->g:F
+    iget p0, p0, Ld4;->h:F
 
     .line 6
     .line 7
@@ -2249,7 +2249,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 2
     .line 3
@@ -2257,7 +2257,7 @@
     move-result-object p0
 
     .line 5
-    iget p0, p0, La4;->f:F
+    iget p0, p0, Ld4;->g:F
 
     .line 6
     .line 7
@@ -2290,16 +2290,16 @@
     .locals 1
 
     .line 1
-    invoke-super {p0}, Lys;->onAttachedToWindow()V
+    invoke-super {p0}, Ltt;->onAttachedToWindow()V
 
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object v0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lzf;->r(Landroid/view/View;Lrh;)V
+    invoke-static {p0, v0}, Lfg;->r(Landroid/view/View;Lei;)V
 
     .line 7
     .line 8
@@ -2348,7 +2348,7 @@
     .locals 0
 
     .line 1
-    invoke-super/range {p0 .. p5}, Lys;->onLayout(ZIIII)V
+    invoke-super/range {p0 .. p5}, Ltt;->onLayout(ZIIII)V
 
     .line 2
     .line 3
@@ -2414,14 +2414,14 @@
 
     .line 34
     .line 35
-    new-instance p2, Ls3;
+    new-instance p2, Lv3;
 
     .line 36
     .line 37
     const/4 p3, 0x0
 
     .line 38
-    invoke-direct {p2, p1, p3}, Ls3;-><init>(Landroid/view/View;I)V
+    invoke-direct {p2, p1, p3}, Lv3;-><init>(Landroid/view/View;I)V
 
     .line 39
     .line 40
@@ -2444,7 +2444,7 @@
     .locals 1
 
     .line 1
-    instance-of v0, p1, Lz3;
+    instance-of v0, p1, Lc4;
 
     .line 2
     .line 3
@@ -2452,7 +2452,7 @@
 
     .line 4
     .line 5
-    invoke-super {p0, p1}, Lys;->onRestoreInstanceState(Landroid/os/Parcelable;)V
+    invoke-super {p0, p1}, Ltt;->onRestoreInstanceState(Landroid/os/Parcelable;)V
 
     .line 6
     .line 7
@@ -2461,7 +2461,7 @@
 
     .line 9
     :cond_0
-    check-cast p1, Lz3;
+    check-cast p1, Lc4;
 
     .line 10
     .line 11
@@ -2469,12 +2469,12 @@
 
     .line 12
     .line 13
-    invoke-super {p0, v0}, Lys;->onRestoreInstanceState(Landroid/os/Parcelable;)V
+    invoke-super {p0, v0}, Ltt;->onRestoreInstanceState(Landroid/os/Parcelable;)V
 
     .line 14
     .line 15
     .line 16
-    iget v0, p1, Lz3;->c:I
+    iget v0, p1, Lc4;->c:I
 
     .line 17
     .line 18
@@ -2482,7 +2482,7 @@
 
     .line 19
     .line 20
-    iget-boolean p1, p1, Lz3;->d:Z
+    iget-boolean p1, p1, Lc4;->d:Z
 
     .line 21
     .line 22
@@ -2497,7 +2497,7 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Lys;->onSaveInstanceState()Landroid/os/Parcelable;
+    invoke-super {p0}, Ltt;->onSaveInstanceState()Landroid/os/Parcelable;
 
     .line 2
     .line 3
@@ -2505,7 +2505,7 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lz3;
+    new-instance v1, Lc4;
 
     .line 6
     .line 7
@@ -2518,7 +2518,7 @@
 
     .line 11
     .line 12
-    iput v0, v1, Lz3;->c:I
+    iput v0, v1, Lc4;->c:I
 
     .line 13
     .line 14
@@ -2526,7 +2526,7 @@
 
     .line 15
     .line 16
-    iput-boolean p0, v1, Lz3;->d:Z
+    iput-boolean p0, v1, Lc4;->d:Z
 
     .line 17
     .line 18
@@ -2537,11 +2537,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lrh;->setTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lei;->setTintList(Landroid/content/res/ColorStateList;)V
 
     .line 4
     .line 5
@@ -2569,7 +2569,7 @@
 
     .line 8
     .line 9
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 10
     .line 11
@@ -2577,16 +2577,16 @@
     move-result-object v0
 
     .line 13
-    invoke-virtual {v0, p1}, La4;->m(F)V
+    invoke-virtual {v0, p1}, Ld4;->n(F)V
 
     .line 14
     .line 15
     .line 16
-    iget-object p1, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p1, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 17
     .line 18
-    invoke-virtual {p1}, Lrh;->invalidateSelf()V
+    invoke-virtual {p1}, Lei;->invalidateSelf()V
 
     .line 19
     .line 20
@@ -2604,24 +2604,24 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object v0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lrh;->o(F)V
+    invoke-virtual {v0, p1}, Lei;->o(F)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, v0, Lrh;->b:Lph;
+    iget-object p1, v0, Lei;->b:Lci;
 
     .line 7
     .line 8
-    iget p1, p1, Lph;->o:I
+    iget p1, p1, Lci;->o:I
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Lrh;->f()I
+    invoke-virtual {v0}, Lei;->f()I
 
     .line 11
     .line 12
@@ -2877,16 +2877,16 @@
 
     .line 96
     :cond_5
-    new-instance v2, Lw3;
+    new-instance v2, Lz3;
 
     .line 97
     .line 98
-    invoke-direct {v2, p0, p1}, Lw3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
+    invoke-direct {v2, p0, p1}, Lz3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
 
     .line 99
     .line 100
     .line 101
-    invoke-virtual {v3, v2, v0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->h(Lw3;Z)V
+    invoke-virtual {v3, v2, v0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->h(Lz3;Z)V
 
     .line 102
     .line 103
@@ -2924,7 +2924,7 @@
 
     .line 120
     .line 121
-    invoke-static {v1, v3, v4}, Lib;->v(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v1, v3, v4}, Lmb;->q(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 122
     .line 123
@@ -2941,11 +2941,11 @@
 
     .line 129
     .line 130
-    new-instance v1, Lt3;
+    new-instance v1, Lw3;
 
     .line 131
     .line 132
-    invoke-direct {v1, p0, v0}, Lt3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
+    invoke-direct {v1, p0, v0}, Lw3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
 
     .line 133
     .line 134
@@ -3033,11 +3033,11 @@
     .line 16
     .line 17
     .line 18
-    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Lrh;->invalidateSelf()V
+    invoke-virtual {p0}, Lei;->invalidateSelf()V
 
     .line 21
     .line 22
@@ -3061,7 +3061,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 2
     .line 3
@@ -3069,7 +3069,7 @@
     move-result-object v0
 
     .line 5
-    iget v0, v0, La4;->k:F
+    iget v0, v0, Ld4;->l:F
 
     .line 6
     .line 7
@@ -3081,7 +3081,7 @@
 
     .line 10
     .line 11
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 12
     .line 13
@@ -3089,15 +3089,15 @@
     move-result-object v0
 
     .line 15
-    iput p1, v0, La4;->k:F
+    iput p1, v0, Ld4;->l:F
 
     .line 16
     .line 17
-    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 18
     .line 19
-    invoke-virtual {p0}, Lrh;->invalidateSelf()V
+    invoke-virtual {p0}, Lei;->invalidateSelf()V
 
     .line 20
     .line 21
@@ -3126,7 +3126,7 @@
 
     .line 8
     .line 9
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 10
     .line 11
@@ -3134,15 +3134,15 @@
     move-result-object v0
 
     .line 13
-    iput p1, v0, La4;->g:F
+    iput p1, v0, Ld4;->h:F
 
     .line 14
     .line 15
-    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Lrh;->invalidateSelf()V
+    invoke-virtual {p0}, Lei;->invalidateSelf()V
 
     .line 18
     .line 19
@@ -3171,7 +3171,7 @@
 
     .line 8
     .line 9
-    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()La4;
+    invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getTopEdgeTreatment()Ld4;
 
     .line 10
     .line 11
@@ -3179,15 +3179,15 @@
     move-result-object v0
 
     .line 13
-    iput p1, v0, La4;->f:F
+    iput p1, v0, Ld4;->g:F
 
     .line 14
     .line 15
-    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lrh;
+    iget-object p0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->Q:Lei;
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Lrh;->invalidateSelf()V
+    invoke-virtual {p0}, Lei;->invalidateSelf()V
 
     .line 18
     .line 19
@@ -3301,7 +3301,7 @@
     .line 19
     .line 20
     :cond_0
-    invoke-super {p0, p1}, Lys;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+    invoke-super {p0, p1}, Ltt;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
 
     .line 21
     .line 22
@@ -3325,7 +3325,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Lys;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p0}, Ltt;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
 
     .line 8
     .line 9
@@ -3372,7 +3372,7 @@
     move-result-object v0
 
     .line 5
-    instance-of v0, v0, Lv6;
+    instance-of v0, v0, Lz6;
 
     .line 6
     .line 7
@@ -3392,23 +3392,23 @@
     move-result-object v0
 
     .line 14
-    check-cast v0, Lv6;
+    check-cast v0, Lz6;
 
     .line 15
     .line 16
-    iget-object v1, v0, Lv6;->b:Le8;
+    iget-object v1, v0, Lz6;->b:Lj8;
 
     .line 17
     .line 18
-    iget-object v1, v1, Le8;->b:Ljava/lang/Object;
+    iget-object v1, v1, Lj8;->b:Ljava/lang/Object;
 
     .line 19
     .line 20
-    check-cast v1, Ltq;
+    check-cast v1, Ljr;
 
     .line 21
     .line 22
-    invoke-virtual {v1, p0}, Ltq;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, p0}, Ljr;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -3420,7 +3420,7 @@
 
     .line 27
     .line 28
-    iget-object v0, v0, Lv6;->d:Ljava/util/ArrayList;
+    iget-object v0, v0, Lz6;->d:Ljava/util/ArrayList;
 
     .line 29
     .line 30
@@ -3603,7 +3603,7 @@
     move-result-object v3
 
     .line 43
-    instance-of v3, v3, Lys$a;
+    instance-of v3, v3, Ltt$a;
 
     .line 44
     .line 45
@@ -3619,7 +3619,7 @@
     move-result-object v3
 
     .line 51
-    check-cast v3, Lys$a;
+    check-cast v3, Ltt$a;
 
     .line 52
     .line 53
@@ -3739,7 +3739,7 @@
 
     .line 105
     :goto_5
-    invoke-virtual {p0}, Lys;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p0}, Ltt;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
 
     .line 106
     .line 107

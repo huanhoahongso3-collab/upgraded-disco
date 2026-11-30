@@ -1,130 +1,141 @@
 .class public final Lat;
-.super Ld;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+# interfaces
+.implements Landroid/view/MenuItem$OnMenuItemClickListener;
 
 
 # static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lat;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final c:[Ljava/lang/Class;
 
 
 # instance fields
-.field public c:I
+.field public a:Ljava/lang/Object;
 
-.field public d:Z
+.field public b:Ljava/lang/reflect/Method;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
     .line 1
-    new-instance v0, Lc;
+    const-class v0, Landroid/view/MenuItem;
 
     .line 2
     .line 3
-    const/16 v1, 0xb
+    filled-new-array {v0}, [Ljava/lang/Class;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lc;-><init>(I)V
-
     .line 6
+    move-result-object v0
+
     .line 7
-    .line 8
-    sput-object v0, Lat;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ld;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p2
+    sput-object v0, Lat;->c:[Ljava/lang/Class;
 
     .line 8
-    iput p2, p0, Lat;->c:I
-
     .line 9
-    .line 10
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p1
-
-    .line 14
-    if-eqz p1, :cond_0
-
-    .line 15
-    .line 16
-    const/4 p1, 0x1
-
-    .line 17
-    goto :goto_0
-
-    .line 18
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 19
-    :goto_0
-    iput-boolean p1, p0, Lat;->d:Z
-
-    .line 20
-    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
+.method public final onMenuItemClick(Landroid/view/MenuItem;)Z
+    .locals 3
 
     .line 1
-    invoke-super {p0, p1, p2}, Ld;->writeToParcel(Landroid/os/Parcel;I)V
+    iget-object v0, p0, Lat;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
+    iget-object p0, p0, Lat;->b:Ljava/lang/reflect/Method;
+
     .line 4
-    iget p2, p0, Lat;->c:I
-
     .line 5
-    .line 6
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    :try_start_0
+    invoke-virtual {p0}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
 
+    .line 6
     .line 7
     .line 8
+    move-result-object v1
+
     .line 9
-    iget-boolean p0, p0, Lat;->d:Z
+    sget-object v2, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
     .line 10
     .line 11
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    if-ne v1, v2, :cond_0
 
     .line 12
     .line 13
+    filled-new-array {p1}, [Ljava/lang/Object;
+
     .line 14
-    return-void
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    invoke-virtual {p0, v0, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p0
+
+    .line 21
+    check-cast p0, Ljava/lang/Boolean;
+
+    .line 22
+    .line 23
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
+
+    .line 27
+    return p0
+
+    .line 28
+    :cond_0
+    filled-new-array {p1}, [Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p1
+
+    .line 32
+    invoke-virtual {p0, v0, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 33
+    .line 34
+    .line 35
+    const/4 p0, 0x1
+
+    .line 36
+    return p0
+
+    .line 37
+    :catch_0
+    move-exception p0
+
+    .line 38
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    .line 39
+    .line 40
+    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    .line 41
+    .line 42
+    .line 43
+    throw p1
 .end method

@@ -1,83 +1,110 @@
 .class public final Lax;
-.super Lde/robv/android/xposed/XC_MethodHook;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lbx;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+
+# instance fields
+.field public final e:Landroid/view/WindowInsetsAnimation;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 0
+.method public constructor <init>(Landroid/view/WindowInsetsAnimation;)V
+    .locals 4
 
-    invoke-direct {p0}, Lde/robv/android/xposed/XC_MethodHook;-><init>()V
+    .line 1
+    const/4 v0, 0x0
 
+    .line 2
+    const-wide/16 v1, 0x0
+
+    .line 3
+    .line 4
+    const/4 v3, 0x0
+
+    .line 5
+    invoke-direct {p0, v3, v0, v1, v2}, Lbx;-><init>(ILandroid/view/animation/Interpolator;J)V
+
+    .line 6
+    .line 7
+    .line 8
+    iput-object p1, p0, Lax;->e:Landroid/view/WindowInsetsAnimation;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public afterHookedMethod(Lde/robv/android/xposed/XC_MethodHook$MethodHookParam;)V
-    .locals 4
+.method public final a()J
+    .locals 2
 
-    const-string v0, "[W]ax_fire"
+    .line 1
+    iget-object p0, p0, Lax;->e:Landroid/view/WindowInsetsAnimation;
 
-    invoke-static {v0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    .line 2
+    .line 3
+    invoke-static {p0}, Lb0;->d(Landroid/view/WindowInsetsAnimation;)J
 
-    iget-object v0, p1, Lde/robv/android/xposed/XC_MethodHook$MethodHookParam;->args:[Ljava/lang/Object;
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
 
-    const/4 v1, 0x0
+    .line 7
+    return-wide v0
+.end method
 
-    aget-object v0, v0, v1
+.method public final b()F
+    .locals 0
 
-    if-eqz v0, :cond_end
+    .line 1
+    iget-object p0, p0, Lax;->e:Landroid/view/WindowInsetsAnimation;
 
-    check-cast v0, Landroid/media/MediaMetadata;
+    .line 2
+    .line 3
+    invoke-static {p0}, Lb0;->a(Landroid/view/WindowInsetsAnimation;)F
 
-    const-string v1, "android.media.metadata.MEDIA_ID"
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    invoke-virtual {v0, v1}, Landroid/media/MediaMetadata;->getString(Ljava/lang/String;)Ljava/lang/String;
+    .line 7
+    return p0
+.end method
 
-    move-result-object v1
+.method public final c()I
+    .locals 0
 
-    if-eqz v1, :cond_end
+    .line 1
+    iget-object p0, p0, Lax;->e:Landroid/view/WindowInsetsAnimation;
 
-    const-string v2, "spotify:track:"
+    .line 2
+    .line 3
+    invoke-static {p0}, Lb0;->c(Landroid/view/WindowInsetsAnimation;)I
 
-    invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    move-result v3
+    .line 7
+    return p0
+.end method
 
-    if-eqz v3, :cond_store
+.method public final d(F)V
+    .locals 0
 
-    const/16 v3, 0xe
+    .line 1
+    iget-object p0, p0, Lax;->e:Landroid/view/WindowInsetsAnimation;
 
-    invoke-virtual {v1, v3}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+    .line 2
+    .line 3
+    invoke-static {p0, p1}, Lb0;->q(Landroid/view/WindowInsetsAnimation;F)V
 
-    move-result-object v1
-
-    :cond_store
-    # Compare old vs new track ID; only switch device when track actually changed
-    sget-object v2, Ler;->nativeTrackId:Ljava/lang/String;
-
-    sput-object v1, Ler;->nativeTrackId:Ljava/lang/String;
-
-    const-string v3, "[W]nat:"
-
-    invoke-virtual {v3, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-static {v3}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-
-    if-eqz v2, :do_switch
-
-    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_end
-
-    :do_switch
-    invoke-static {}, Ler;->switchToWebPlayer()V
-
-    :cond_end
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

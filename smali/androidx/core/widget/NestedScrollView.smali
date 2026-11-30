@@ -1,16 +1,16 @@
 .class public Landroidx/core/widget/NestedScrollView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lij;
-.implements Lfj;
+.implements Ltj;
+.implements Lqj;
 
 
 # static fields
 .field public static final C:F
 
-.field public static final D:Lbj;
+.field public static final D:Lmj;
 
 .field public static final E:[I
 
@@ -18,7 +18,7 @@
 # instance fields
 .field public A:F
 
-.field public final B:Ld8;
+.field public final B:Li8;
 
 .field public final a:F
 
@@ -32,7 +32,7 @@
 
 .field public final f:Landroid/widget/EdgeEffect;
 
-.field public g:Ljo;
+.field public g:Lwo;
 
 .field public h:I
 
@@ -66,11 +66,11 @@
 
 .field public w:I
 
-.field public x:Lej;
+.field public x:Lpj;
 
-.field public final y:Lte;
+.field public final y:Lze;
 
-.field public final z:Lgj;
+.field public final z:Lrj;
 
 
 # direct methods
@@ -118,7 +118,7 @@
 
     .line 22
     .line 23
-    new-instance v0, Lbj;
+    new-instance v0, Lmj;
 
     .line 24
     .line 25
@@ -127,7 +127,7 @@
     .line 26
     .line 27
     .line 28
-    sput-object v0, Landroidx/core/widget/NestedScrollView;->D:Lbj;
+    sput-object v0, Landroidx/core/widget/NestedScrollView;->D:Lmj;
 
     .line 29
     .line 30
@@ -263,7 +263,7 @@
     .line 41
     .line 42
     .line 43
-    new-instance v3, Ld8;
+    new-instance v3, Li8;
 
     .line 44
     .line 45
@@ -275,12 +275,12 @@
     move-result-object v4
 
     .line 49
-    invoke-direct {v3, v4, v2}, Ld8;-><init>(Landroid/content/Context;Lh0;)V
+    invoke-direct {v3, v4, v2}, Li8;-><init>(Landroid/content/Context;Lh0;)V
 
     .line 50
     .line 51
     .line 52
-    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->B:Ld8;
+    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->B:Li8;
 
     .line 53
     .line 54
@@ -296,7 +296,7 @@
 
     .line 59
     .line 60
-    invoke-static {p1, p2}, Lw8;->a(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
+    invoke-static {p1, p2}, Lb9;->a(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
 
     .line 61
     .line 62
@@ -326,7 +326,7 @@
 
     .line 73
     .line 74
-    invoke-static {p1, p2}, Lw8;->a(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
+    invoke-static {p1, p2}, Lb9;->a(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
 
     .line 75
     .line 76
@@ -521,29 +521,29 @@
     .line 171
     .line 172
     .line 173
-    new-instance p1, Lte;
+    new-instance p1, Lze;
 
     .line 174
     .line 175
-    invoke-direct {p1}, Lte;-><init>()V
+    invoke-direct {p1}, Lze;-><init>()V
 
     .line 176
     .line 177
     .line 178
-    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->y:Lte;
+    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->y:Lze;
 
     .line 179
     .line 180
-    new-instance p1, Lgj;
+    new-instance p1, Lrj;
 
     .line 181
     .line 182
-    invoke-direct {p1, p0}, Lgj;-><init>(Landroid/view/ViewGroup;)V
+    invoke-direct {p1, p0}, Lrj;-><init>(Landroid/view/ViewGroup;)V
 
     .line 183
     .line 184
     .line 185
-    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 186
     .line 187
@@ -552,11 +552,11 @@
     .line 188
     .line 189
     .line 190
-    sget-object p1, Landroidx/core/widget/NestedScrollView;->D:Lbj;
+    sget-object p1, Landroidx/core/widget/NestedScrollView;->D:Lmj;
 
     .line 191
     .line 192
-    invoke-static {p0, p1}, Lev;->k(Landroid/view/View;Lw;)V
+    invoke-static {p0, p1}, Law;->k(Landroid/view/View;Lw;)V
 
     .line 193
     .line 194
@@ -564,11 +564,11 @@
     return-void
 .end method
 
-.method private getScrollFeedbackProvider()Ljo;
+.method private getScrollFeedbackProvider()Lwo;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->g:Ljo;
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->g:Lwo;
 
     .line 2
     .line 3
@@ -576,21 +576,21 @@
 
     .line 4
     .line 5
-    new-instance v0, Ljo;
+    new-instance v0, Lwo;
 
     .line 6
     .line 7
-    invoke-direct {v0, p0}, Ljo;-><init>(Landroidx/core/widget/NestedScrollView;)V
+    invoke-direct {v0, p0}, Lwo;-><init>(Landroidx/core/widget/NestedScrollView;)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->g:Ljo;
+    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->g:Lwo;
 
     .line 11
     .line 12
     :cond_0
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->g:Ljo;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->g:Lwo;
 
     .line 13
     .line 14
@@ -664,7 +664,7 @@
     const/4 p1, 0x1
 
     .line 2
-    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->y:Lte;
+    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->y:Lze;
 
     .line 3
     .line 4
@@ -672,7 +672,7 @@
 
     .line 5
     .line 6
-    iput p3, p2, Lte;->c:I
+    iput p3, p2, Lze;->c:I
 
     .line 7
     .line 8
@@ -680,7 +680,7 @@
 
     .line 9
     :cond_0
-    iput p3, p2, Lte;->b:I
+    iput p3, p2, Lze;->b:I
 
     .line 10
     .line 11
@@ -688,11 +688,11 @@
     const/4 p1, 0x2
 
     .line 12
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 13
     .line 14
-    invoke-virtual {p0, p1, p4}, Lgj;->g(II)Z
+    invoke-virtual {p0, p1, p4}, Lrj;->g(II)Z
 
     .line 15
     .line 16
@@ -729,7 +729,7 @@
 
     .line 12
     .line 13
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    invoke-static {p0}, Lo3;->d(Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -756,7 +756,7 @@
     :cond_0
     const-string p0, "ScrollView can host only one direct child"
 
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    invoke-static {p0}, Lo3;->d(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -780,7 +780,7 @@
     :cond_0
     const-string p0, "ScrollView can host only one direct child"
 
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    invoke-static {p0}, Lo3;->d(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -804,7 +804,7 @@
     :cond_0
     const-string p0, "ScrollView can host only one direct child"
 
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    invoke-static {p0}, Lo3;->d(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -816,7 +816,7 @@
     const/4 p1, 0x1
 
     .line 2
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->y:Lte;
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->y:Lze;
 
     .line 3
     .line 4
@@ -827,7 +827,7 @@
 
     .line 6
     .line 7
-    iput v1, v0, Lte;->c:I
+    iput v1, v0, Lze;->c:I
 
     .line 8
     .line 9
@@ -835,7 +835,7 @@
 
     .line 10
     :cond_0
-    iput v1, v0, Lte;->b:I
+    iput v1, v0, Lze;->b:I
 
     .line 11
     .line 12
@@ -864,11 +864,11 @@
     const/4 p5, 0x0
 
     .line 5
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 6
     .line 7
-    invoke-virtual/range {p0 .. p5}, Lgj;->c(III[I[I)Z
+    invoke-virtual/range {p0 .. p5}, Lrj;->c(III[I[I)Z
 
     .line 8
     .line 9
@@ -1001,7 +1001,7 @@
 
     .line 37
     .line 38
-    invoke-static {v5}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v5}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 39
     .line 40
@@ -1041,7 +1041,7 @@
     div-float/2addr v4, v9
 
     .line 54
-    invoke-static {v5, v8, v7}, Lib;->p(Landroid/widget/EdgeEffect;FF)F
+    invoke-static {v5, v8, v7}, Llb;->h(Landroid/widget/EdgeEffect;FF)F
 
     .line 55
     .line 56
@@ -1086,7 +1086,7 @@
 
     .line 72
     .line 73
-    invoke-static {v6}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v6}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 74
     .line 75
@@ -1117,7 +1117,7 @@
     div-float/2addr v4, v9
 
     .line 86
-    invoke-static {v6, v8, v7}, Lib;->p(Landroid/widget/EdgeEffect;FF)F
+    invoke-static {v6, v8, v7}, Llb;->h(Landroid/widget/EdgeEffect;FF)F
 
     .line 87
     .line 88
@@ -1170,7 +1170,7 @@
     const/4 v12, 0x0
 
     .line 110
-    iget-object v7, v0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v7, v0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 111
     .line 112
@@ -1180,7 +1180,7 @@
     const/4 v10, 0x1
 
     .line 114
-    invoke-virtual/range {v7 .. v12}, Lgj;->c(III[I[I)Z
+    invoke-virtual/range {v7 .. v12}, Lrj;->c(III[I[I)Z
 
     .line 115
     .line 116
@@ -1232,7 +1232,7 @@
     move-result v7
 
     .line 140
-    invoke-static {v0, v7}, Lcj;->a(Landroidx/core/widget/NestedScrollView;F)V
+    invoke-static {v0, v7}, Lnj;->a(Landroidx/core/widget/NestedScrollView;F)V
 
     .line 141
     .line 142
@@ -1286,7 +1286,7 @@
     const/4 v11, 0x0
 
     .line 167
-    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 168
     .line 169
@@ -1301,7 +1301,7 @@
 
     .line 173
     .line 174
-    invoke-virtual/range {v10 .. v17}, Lgj;->d(IIII[II[I)Z
+    invoke-virtual/range {v10 .. v17}, Lrj;->d(IIII[II[I)Z
 
     .line 175
     .line 176
@@ -2090,11 +2090,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2, p3}, Lgj;->a(FFZ)Z
+    invoke-virtual {p0, p1, p2, p3}, Lrj;->a(FFZ)Z
 
     .line 4
     .line 5
@@ -2109,11 +2109,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lgj;->b(FF)Z
+    invoke-virtual {p0, p1, p2}, Lrj;->b(FF)Z
 
     .line 4
     .line 5
@@ -2131,7 +2131,7 @@
     const/4 v3, 0x0
 
     .line 2
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 3
     .line 4
@@ -2147,7 +2147,7 @@
     move-object v5, p4
 
     .line 8
-    invoke-virtual/range {v0 .. v5}, Lgj;->c(III[I[I)Z
+    invoke-virtual/range {v0 .. v5}, Lrj;->c(III[I[I)Z
 
     .line 9
     .line 10
@@ -2168,7 +2168,7 @@
     const/4 v7, 0x0
 
     .line 3
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 4
     .line 5
@@ -2187,7 +2187,7 @@
     move-object v5, p5
 
     .line 10
-    invoke-virtual/range {v0 .. v7}, Lgj;->d(IIII[II[I)Z
+    invoke-virtual/range {v0 .. v7}, Lrj;->d(IIII[II[I)Z
 
     .line 11
     .line 12
@@ -3181,15 +3181,15 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->y:Lte;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->y:Lze;
 
     .line 2
     .line 3
-    iget v0, p0, Lte;->b:I
+    iget v0, p0, Lze;->b:I
 
     .line 4
     .line 5
-    iget p0, p0, Lte;->c:I
+    iget p0, p0, Lze;->c:I
 
     .line 6
     .line 7
@@ -3471,7 +3471,7 @@
 
     .line 47
     .line 48
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    invoke-static {p0}, Lo3;->d(Ljava/lang/String;)V
 
     .line 49
     .line 50
@@ -3772,11 +3772,11 @@
     const/4 v0, 0x0
 
     .line 2
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 3
     .line 4
-    invoke-virtual {p0, v0}, Lgj;->f(I)Z
+    invoke-virtual {p0, v0}, Lrj;->f(I)Z
 
     .line 5
     .line 6
@@ -3858,14 +3858,14 @@
     const/4 p1, 0x2
 
     .line 32
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 33
     .line 34
     const/4 v1, 0x1
 
     .line 35
-    invoke-virtual {v0, p1, v1}, Lgj;->g(II)Z
+    invoke-virtual {v0, p1, v1}, Lrj;->g(II)Z
 
     .line 36
     .line 37
@@ -3919,7 +3919,7 @@
     move-result p1
 
     .line 63
-    invoke-static {p0, p1}, Lcj;->a(Landroidx/core/widget/NestedScrollView;F)V
+    invoke-static {p0, p1}, Lnj;->a(Landroidx/core/widget/NestedScrollView;F)V
 
     .line 64
     .line 65
@@ -3932,11 +3932,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 2
     .line 3
-    iget-boolean p0, p0, Lgj;->d:Z
+    iget-boolean p0, p0, Lrj;->d:Z
 
     .line 4
     .line 5
@@ -4221,7 +4221,7 @@
     const/4 v7, 0x0
 
     .line 27
-    iget-object v2, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v2, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 28
     .line 29
@@ -4234,7 +4234,7 @@
     move-object v9, p3
 
     .line 32
-    invoke-virtual/range {v2 .. v9}, Lgj;->d(IIII[II[I)Z
+    invoke-virtual/range {v2 .. v9}, Lrj;->d(IIII[II[I)Z
 
     .line 33
     .line 34
@@ -4593,11 +4593,11 @@
 
     .line 42
     .line 43
-    iget-object p4, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p4, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 44
     .line 45
-    invoke-virtual {p4, v1}, Lgj;->f(I)Z
+    invoke-virtual {p4, v1}, Lrj;->f(I)Z
 
     .line 46
     .line 47
@@ -4905,11 +4905,11 @@
 
     .line 98
     .line 99
-    iget-object v0, v0, Landroidx/core/widget/NestedScrollView;->B:Ld8;
+    iget-object v0, v0, Landroidx/core/widget/NestedScrollView;->B:Li8;
 
     .line 100
     .line 101
-    iget-object v1, v0, Ld8;->b:Lh0;
+    iget-object v1, v0, Li8;->b:Lh0;
 
     .line 102
     .line 103
@@ -4921,7 +4921,7 @@
 
     .line 106
     .line 107
-    iget-object v4, v0, Ld8;->h:[I
+    iget-object v4, v0, Li8;->h:[I
 
     .line 108
     .line 109
@@ -4941,7 +4941,7 @@
     move-result v6
 
     .line 117
-    iget v13, v0, Ld8;->f:I
+    iget v13, v0, Li8;->f:I
 
     .line 118
     .line 119
@@ -4953,7 +4953,7 @@
 
     .line 122
     .line 123
-    iget v13, v0, Ld8;->g:I
+    iget v13, v0, Li8;->g:I
 
     .line 124
     .line 125
@@ -4961,7 +4961,7 @@
 
     .line 126
     .line 127
-    iget v13, v0, Ld8;->e:I
+    iget v13, v0, Li8;->e:I
 
     .line 128
     .line 129
@@ -4990,7 +4990,7 @@
     .line 139
     :cond_4
     :goto_2
-    iget-object v13, v0, Ld8;->a:Landroid/content/Context;
+    iget-object v13, v0, Li8;->a:Landroid/content/Context;
 
     .line 140
     .line 141
@@ -5337,15 +5337,15 @@
 
     .line 299
     .line 300
-    iput v5, v0, Ld8;->f:I
+    iput v5, v0, Li8;->f:I
 
     .line 301
     .line 302
-    iput v6, v0, Ld8;->g:I
+    iput v6, v0, Li8;->g:I
 
     .line 303
     .line 304
-    iput v2, v0, Ld8;->e:I
+    iput v2, v0, Li8;->e:I
 
     .line 305
     .line 306
@@ -5358,7 +5358,7 @@
 
     .line 309
     .line 310
-    iget-object v6, v0, Ld8;->c:Landroid/view/VelocityTracker;
+    iget-object v6, v0, Li8;->c:Landroid/view/VelocityTracker;
 
     .line 311
     .line 312
@@ -5383,7 +5383,7 @@
     const/4 v1, 0x0
 
     .line 323
-    iput-object v1, v0, Ld8;->c:Landroid/view/VelocityTracker;
+    iput-object v1, v0, Li8;->c:Landroid/view/VelocityTracker;
 
     .line 324
     .line 325
@@ -5403,16 +5403,16 @@
     move-result-object v5
 
     .line 332
-    iput-object v5, v0, Ld8;->c:Landroid/view/VelocityTracker;
+    iput-object v5, v0, Li8;->c:Landroid/view/VelocityTracker;
 
     .line 333
     .line 334
     :cond_10
-    iget-object v5, v0, Ld8;->c:Landroid/view/VelocityTracker;
+    iget-object v5, v0, Li8;->c:Landroid/view/VelocityTracker;
 
     .line 335
     .line 336
-    sget-object v6, Lmu;->a:Ljava/util/Map;
+    sget-object v6, Liv;->a:Ljava/util/Map;
 
     .line 337
     .line 338
@@ -5457,7 +5457,7 @@
 
     .line 357
     .line 358
-    sget-object v6, Lmu;->a:Ljava/util/Map;
+    sget-object v6, Liv;->a:Ljava/util/Map;
 
     .line 359
     .line 360
@@ -5473,11 +5473,11 @@
 
     .line 365
     .line 366
-    new-instance v9, Lnu;
+    new-instance v9, Ljv;
 
     .line 367
     .line 368
-    invoke-direct {v9}, Lnu;-><init>()V
+    invoke-direct {v9}, Ljv;-><init>()V
 
     .line 369
     .line 370
@@ -5496,11 +5496,11 @@
     move-result-object v6
 
     .line 378
-    check-cast v6, Lnu;
+    check-cast v6, Ljv;
 
     .line 379
     .line 380
-    iget-object v9, v6, Lnu;->b:[J
+    iget-object v9, v6, Ljv;->b:[J
 
     .line 381
     .line 382
@@ -5512,7 +5512,7 @@
     move-result-wide v10
 
     .line 386
-    iget v12, v6, Lnu;->d:I
+    iget v12, v6, Ljv;->d:I
 
     .line 387
     .line 388
@@ -5520,7 +5520,7 @@
 
     .line 389
     .line 390
-    iget v12, v6, Lnu;->e:I
+    iget v12, v6, Ljv;->e:I
 
     .line 391
     .line 392
@@ -5548,19 +5548,19 @@
 
     .line 403
     .line 404
-    iput v12, v6, Lnu;->d:I
+    iput v12, v6, Ljv;->d:I
 
     .line 405
     .line 406
     const/4 v12, 0x0
 
     .line 407
-    iput v12, v6, Lnu;->c:F
+    iput v12, v6, Ljv;->c:F
 
     .line 408
     .line 409
     :cond_13
-    iget v12, v6, Lnu;->e:I
+    iget v12, v6, Ljv;->e:I
 
     .line 410
     .line 411
@@ -5571,11 +5571,11 @@
     rem-int/2addr v12, v8
 
     .line 414
-    iput v12, v6, Lnu;->e:I
+    iput v12, v6, Ljv;->e:I
 
     .line 415
     .line 416
-    iget v13, v6, Lnu;->d:I
+    iget v13, v6, Ljv;->d:I
 
     .line 417
     .line 418
@@ -5587,12 +5587,12 @@
 
     .line 421
     .line 422
-    iput v13, v6, Lnu;->d:I
+    iput v13, v6, Ljv;->d:I
 
     .line 423
     .line 424
     :cond_14
-    iget-object v13, v6, Lnu;->a:[F
+    iget-object v13, v6, Ljv;->a:[F
 
     .line 425
     .line 426
@@ -5612,7 +5612,7 @@
 
     .line 433
     .line 434
-    iget v3, v6, Lnu;->e:I
+    iget v3, v6, Ljv;->e:I
 
     .line 435
     .line 436
@@ -5636,7 +5636,7 @@
     .line 444
     .line 445
     .line 446
-    sget-object v3, Lmu;->a:Ljava/util/Map;
+    sget-object v3, Liv;->a:Ljava/util/Map;
 
     .line 447
     .line 448
@@ -5648,7 +5648,7 @@
     move-result-object v3
 
     .line 452
-    check-cast v3, Lnu;
+    check-cast v3, Ljv;
 
     .line 453
     .line 454
@@ -5656,15 +5656,15 @@
 
     .line 455
     .line 456
-    iget-object v9, v3, Lnu;->a:[F
+    iget-object v9, v3, Ljv;->a:[F
 
     .line 457
     .line 458
-    iget-object v10, v3, Lnu;->b:[J
+    iget-object v10, v3, Ljv;->b:[J
 
     .line 459
     .line 460
-    iget v11, v3, Lnu;->d:I
+    iget v11, v3, Ljv;->d:I
 
     .line 461
     .line 462
@@ -5692,7 +5692,7 @@
     .line 471
     .line 472
     :cond_16
-    iget v12, v3, Lnu;->e:I
+    iget v12, v3, Ljv;->e:I
 
     .line 473
     .line 474
@@ -5735,7 +5735,7 @@
 
     .line 491
     .line 492
-    iget v6, v3, Lnu;->d:I
+    iget v6, v3, Ljv;->d:I
 
     .line 493
     .line 494
@@ -5747,7 +5747,7 @@
 
     .line 497
     .line 498
-    iput v6, v3, Lnu;->d:I
+    iput v6, v3, Ljv;->d:I
 
     .line 499
     .line 500
@@ -5842,7 +5842,7 @@
 
     .line 537
     :goto_e
-    iget v12, v3, Lnu;->d:I
+    iget v12, v3, Ljv;->d:I
 
     .line 538
     .line 539
@@ -6099,7 +6099,7 @@
     mul-float/2addr v6, v7
 
     .line 655
-    iput v6, v3, Lnu;->c:F
+    iput v6, v3, Ljv;->c:F
 
     .line 656
     .line 657
@@ -6133,7 +6133,7 @@
     neg-float v6, v6
 
     .line 671
-    iput v6, v3, Lnu;->c:F
+    iput v6, v3, Ljv;->c:F
 
     .line 672
     .line 673
@@ -6141,7 +6141,7 @@
 
     .line 674
     :cond_20
-    iget v6, v3, Lnu;->c:F
+    iget v6, v3, Ljv;->c:F
 
     .line 675
     .line 676
@@ -6169,7 +6169,7 @@
     move-result v6
 
     .line 688
-    iput v6, v3, Lnu;->c:F
+    iput v6, v3, Ljv;->c:F
 
     .line 689
     .line 690
@@ -6242,7 +6242,7 @@
 
     .line 719
     :cond_25
-    sget-object v3, Lmu;->a:Ljava/util/Map;
+    sget-object v3, Liv;->a:Ljava/util/Map;
 
     .line 720
     .line 721
@@ -6254,7 +6254,7 @@
     move-result-object v3
 
     .line 725
-    check-cast v3, Lnu;
+    check-cast v3, Ljv;
 
     .line 726
     .line 727
@@ -6274,7 +6274,7 @@
 
     .line 734
     :cond_26
-    iget v2, v3, Lnu;->c:F
+    iget v2, v3, Ljv;->c:F
 
     .line 735
     .line 736
@@ -6313,7 +6313,7 @@
 
     .line 749
     .line 750
-    iget v5, v0, Ld8;->d:F
+    iget v5, v0, Li8;->d:F
 
     .line 751
     .line 752
@@ -6466,7 +6466,7 @@
 
     .line 821
     :goto_14
-    iput v10, v0, Ld8;->d:F
+    iput v10, v0, Li8;->d:F
 
     .line 822
     .line 823
@@ -7059,11 +7059,11 @@
 
     .line 273
     .line 274
-    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 275
     .line 276
-    invoke-virtual {p1, v2, v4}, Lgj;->g(II)Z
+    invoke-virtual {p1, v2, v4}, Lrj;->g(II)Z
 
     .line 277
     .line 278
@@ -7222,7 +7222,7 @@
 
     .line 42
     .line 43
-    iget-object p4, p0, Landroidx/core/widget/NestedScrollView;->x:Lej;
+    iget-object p4, p0, Landroidx/core/widget/NestedScrollView;->x:Lpj;
 
     .line 44
     .line 45
@@ -7238,11 +7238,11 @@
     move-result p4
 
     .line 51
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->x:Lej;
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->x:Lpj;
 
     .line 52
     .line 53
-    iget v0, v0, Lej;->a:I
+    iget v0, v0, Lpj;->a:I
 
     .line 54
     .line 55
@@ -7251,7 +7251,7 @@
     .line 56
     .line 57
     .line 58
-    iput-object p2, p0, Landroidx/core/widget/NestedScrollView;->x:Lej;
+    iput-object p2, p0, Landroidx/core/widget/NestedScrollView;->x:Lpj;
 
     .line 59
     .line 60
@@ -7669,11 +7669,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p2, p3}, Lgj;->b(FF)Z
+    invoke-virtual {p0, p2, p3}, Lrj;->b(FF)Z
 
     .line 4
     .line 5
@@ -7691,7 +7691,7 @@
     const/4 v5, 0x0
 
     .line 2
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 3
     .line 4
@@ -7707,7 +7707,7 @@
     move-object v4, p4
 
     .line 8
-    invoke-virtual/range {v0 .. v5}, Lgj;->c(III[I[I)Z
+    invoke-virtual/range {v0 .. v5}, Lrj;->c(III[I[I)Z
 
     .line 9
     .line 10
@@ -7887,7 +7887,7 @@
     .locals 1
 
     .line 1
-    instance-of v0, p1, Lej;
+    instance-of v0, p1, Lpj;
 
     .line 2
     .line 3
@@ -7904,7 +7904,7 @@
 
     .line 9
     :cond_0
-    check-cast p1, Lej;
+    check-cast p1, Lpj;
 
     .line 10
     .line 11
@@ -7921,7 +7921,7 @@
     .line 16
     .line 17
     .line 18
-    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->x:Lej;
+    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->x:Lpj;
 
     .line 19
     .line 20
@@ -7945,7 +7945,7 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lej;
+    new-instance v1, Lpj;
 
     .line 6
     .line 7
@@ -7962,7 +7962,7 @@
     move-result p0
 
     .line 14
-    iput p0, v1, Lej;->a:I
+    iput p0, v1, Lpj;->a:I
 
     .line 15
     .line 16
@@ -8187,7 +8187,7 @@
     .line 33
     .line 34
     .line 35
-    iget-object v4, v0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v4, v0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 36
     .line 37
@@ -8576,7 +8576,7 @@
     div-float/2addr v6, v10
 
     .line 223
-    invoke-static {v11}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v11}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 224
     .line 225
@@ -8595,7 +8595,7 @@
     neg-float v6, v6
 
     .line 232
-    invoke-static {v11, v6, v4}, Lib;->p(Landroid/widget/EdgeEffect;FF)F
+    invoke-static {v11, v6, v4}, Llb;->h(Landroid/widget/EdgeEffect;FF)F
 
     .line 233
     .line 234
@@ -8606,7 +8606,7 @@
     neg-float v4, v4
 
     .line 237
-    invoke-static {v11}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v11}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 238
     .line 239
@@ -8636,7 +8636,7 @@
 
     .line 250
     :cond_a
-    invoke-static {v12}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v12}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 251
     .line 252
@@ -8659,7 +8659,7 @@
     sub-float/2addr v10, v4
 
     .line 261
-    invoke-static {v12, v6, v10}, Lib;->p(Landroid/widget/EdgeEffect;FF)F
+    invoke-static {v12, v6, v10}, Llb;->h(Landroid/widget/EdgeEffect;FF)F
 
     .line 262
     .line 263
@@ -8667,7 +8667,7 @@
     move-result v4
 
     .line 265
-    invoke-static {v12}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v12}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 266
     .line 267
@@ -8903,7 +8903,7 @@
 
     .line 372
     .line 373
-    invoke-static {v11}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v11}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 374
     .line 375
@@ -8952,7 +8952,7 @@
 
     .line 396
     :cond_12
-    invoke-static {v12}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v12}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 397
     .line 398
@@ -9007,7 +9007,7 @@
     int-to-float v3, v1
 
     .line 421
-    invoke-virtual {v4, v5, v3}, Lgj;->b(FF)Z
+    invoke-virtual {v4, v5, v3}, Lrj;->b(FF)Z
 
     .line 422
     .line 423
@@ -9233,7 +9233,7 @@
 
     .line 532
     .line 533
-    invoke-virtual {v4, v6, v2}, Lgj;->g(II)Z
+    invoke-virtual {v4, v6, v2}, Lrj;->g(II)Z
 
     .line 534
     .line 535
@@ -9825,7 +9825,7 @@
 
     .line 8
     .line 9
-    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 10
     .line 11
@@ -9839,7 +9839,7 @@
     const/4 v3, 0x2
 
     .line 15
-    invoke-virtual {v10, v3, v9}, Lgj;->g(II)Z
+    invoke-virtual {v10, v3, v9}, Lrj;->g(II)Z
 
     .line 16
     .line 17
@@ -9849,7 +9849,7 @@
 
     .line 19
     .line 20
-    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 21
     .line 22
@@ -9867,7 +9867,7 @@
     move v6, v9
 
     .line 28
-    invoke-virtual/range {v3 .. v8}, Lgj;->c(III[I[I)Z
+    invoke-virtual/range {v3 .. v8}, Lrj;->c(III[I[I)Z
 
     .line 29
     .line 30
@@ -9994,7 +9994,7 @@
 
     .line 85
     .line 86
-    invoke-virtual {v10, v9}, Lgj;->f(I)Z
+    invoke-virtual {v10, v9}, Lrj;->f(I)Z
 
     .line 87
     .line 88
@@ -10038,7 +10038,7 @@
 
     .line 105
     .line 106
-    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Ljo;
+    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Lwo;
 
     .line 107
     .line 108
@@ -10062,11 +10062,11 @@
     move-result v10
 
     .line 118
-    iget-object v7, v7, Ljo;->a:Lio;
+    iget-object v7, v7, Lwo;->a:Lvo;
 
     .line 119
     .line 120
-    invoke-interface {v7, v8, v10, v1, v6}, Lio;->onScrollProgress(IIII)V
+    invoke-interface {v7, v8, v10, v1, v6}, Lvo;->onScrollProgress(IIII)V
 
     .line 121
     .line 122
@@ -10089,7 +10089,7 @@
     move v8, v3
 
     .line 130
-    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 131
     .line 132
@@ -10115,7 +10115,7 @@
 
     .line 141
     .line 142
-    invoke-virtual/range {v3 .. v10}, Lgj;->d(IIII[II[I)Z
+    invoke-virtual/range {v3 .. v10}, Lrj;->d(IIII[II[I)Z
 
     .line 143
     .line 144
@@ -10191,7 +10191,7 @@
     div-float/2addr v2, v6
 
     .line 176
-    invoke-static {v5, v3, v2}, Lib;->p(Landroid/widget/EdgeEffect;FF)F
+    invoke-static {v5, v3, v2}, Llb;->h(Landroid/widget/EdgeEffect;FF)F
 
     .line 177
     .line 178
@@ -10200,7 +10200,7 @@
 
     .line 180
     .line 181
-    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Ljo;
+    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Lwo;
 
     .line 182
     .line 183
@@ -10224,11 +10224,11 @@
     move-result v6
 
     .line 193
-    iget-object v2, v2, Ljo;->a:Lio;
+    iget-object v2, v2, Lwo;->a:Lvo;
 
     .line 194
     .line 195
-    invoke-interface {v2, v3, v6, v1, v11}, Lio;->onScrollLimit(IIIZ)V
+    invoke-interface {v2, v3, v6, v1, v11}, Lvo;->onScrollLimit(IIIZ)V
 
     .line 196
     .line 197
@@ -10308,7 +10308,7 @@
     sub-float/2addr v6, v2
 
     .line 230
-    invoke-static {v4, v3, v6}, Lib;->p(Landroid/widget/EdgeEffect;FF)F
+    invoke-static {v4, v3, v6}, Llb;->h(Landroid/widget/EdgeEffect;FF)F
 
     .line 231
     .line 232
@@ -10317,7 +10317,7 @@
 
     .line 234
     .line 235
-    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Ljo;
+    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Lwo;
 
     .line 236
     .line 237
@@ -10341,14 +10341,14 @@
     move-result v6
 
     .line 247
-    iget-object v2, v2, Ljo;->a:Lio;
+    iget-object v2, v2, Lwo;->a:Lvo;
 
     .line 248
     .line 249
     const/4 v7, 0x0
 
     .line 250
-    invoke-interface {v2, v3, v6, v1, v7}, Lio;->onScrollLimit(IIIZ)V
+    invoke-interface {v2, v3, v6, v1, v7}, Lvo;->onScrollLimit(IIIZ)V
 
     .line 251
     .line 252
@@ -10705,7 +10705,7 @@
 
     .line 5
     :cond_0
-    invoke-static {p1}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {p1}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 6
     .line 7
@@ -11105,11 +11105,11 @@
     .locals 2
 
     .line 1
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 2
     .line 3
-    iget-boolean v0, p0, Lgj;->d:Z
+    iget-boolean v0, p0, Lrj;->d:Z
 
     .line 4
     .line 5
@@ -11117,28 +11117,28 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lgj;->c:Landroid/view/ViewGroup;
+    iget-object v0, p0, Lrj;->c:Landroid/view/ViewGroup;
 
     .line 8
     .line 9
-    sget-object v1, Lev;->a:Ljava/lang/reflect/Field;
+    sget-object v1, Law;->a:Ljava/lang/reflect/Field;
 
     .line 10
     .line 11
-    invoke-static {v0}, Lxu;->h(Landroid/view/View;)V
+    invoke-static {v0}, Ltv;->h(Landroid/view/View;)V
 
     .line 12
     .line 13
     .line 14
     :cond_0
-    iput-boolean p1, p0, Lgj;->d:Z
+    iput-boolean p1, p0, Lrj;->d:Z
 
     .line 15
     .line 16
     return-void
 .end method
 
-.method public setOnScrollChangeListener(Ldj;)V
+.method public setOnScrollChangeListener(Loj;)V
     .locals 0
 
     .line 1
@@ -11173,11 +11173,11 @@
     const/4 v0, 0x0
 
     .line 2
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 3
     .line 4
-    invoke-virtual {p0, p1, v0}, Lgj;->g(II)Z
+    invoke-virtual {p0, p1, v0}, Lrj;->g(II)Z
 
     .line 5
     .line 6
@@ -11401,11 +11401,11 @@
     const/4 p1, 0x2
 
     .line 92
-    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 93
     .line 94
-    invoke-virtual {p2, p1, v1}, Lgj;->g(II)Z
+    invoke-virtual {p2, p1, v1}, Lrj;->g(II)Z
 
     .line 95
     .line 96
@@ -11497,7 +11497,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v0}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 4
     .line 5
@@ -11541,7 +11541,7 @@
     div-float/2addr v1, v4
 
     .line 23
-    invoke-static {v0, v2, v1}, Lib;->p(Landroid/widget/EdgeEffect;FF)F
+    invoke-static {v0, v2, v1}, Llb;->h(Landroid/widget/EdgeEffect;FF)F
 
     .line 24
     .line 25
@@ -11561,7 +11561,7 @@
 
     .line 30
     .line 31
-    invoke-static {v1}, Lib;->l(Landroid/widget/EdgeEffect;)F
+    invoke-static {v1}, Llb;->e(Landroid/widget/EdgeEffect;)F
 
     .line 32
     .line 33
@@ -11606,7 +11606,7 @@
     sub-float/2addr p0, p1
 
     .line 52
-    invoke-static {v1, v2, p0}, Lib;->p(Landroid/widget/EdgeEffect;FF)F
+    invoke-static {v1, v2, p0}, Llb;->h(Landroid/widget/EdgeEffect;FF)F
 
     .line 53
     .line 54
@@ -11622,11 +11622,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lgj;
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->z:Lrj;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lgj;->h(I)V
+    invoke-virtual {p0, p1}, Lrj;->h(I)V
 
     .line 4
     .line 5

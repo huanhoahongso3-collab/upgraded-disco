@@ -1,33 +1,37 @@
 .class public abstract Liv;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # static fields
-.field public static final a:Lf4;
+.field public static final a:Ljava/util/Map;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
     .line 1
-    new-instance v0, Lf4;
+    new-instance v0, Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
-    const/16 v1, 0x14
+    invoke-direct {v0}, Ljava/util/WeakHashMap;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lf4;-><init>(I)V
-
     .line 6
+    invoke-static {v0}, Ljava/util/Collections;->synchronizedMap(Ljava/util/Map;)Ljava/util/Map;
+
     .line 7
     .line 8
-    sput-object v0, Liv;->a:Lf4;
-
     .line 9
+    move-result-object v0
+
     .line 10
+    sput-object v0, Liv;->a:Ljava/util/Map;
+
+    .line 11
+    .line 12
     return-void
 .end method

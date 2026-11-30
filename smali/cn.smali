@@ -1,24 +1,75 @@
-.class public final Lcn;
+.class public abstract Lcn;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 0
+# static fields
+.field public static final a:Ldn;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    new-instance p0, Lbn;
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    invoke-direct {p0, p1}, Lbn;-><init>(Ljava/lang/Runnable;)V
+    :try_start_0
+    const-string v1, "kotlin.reflect.jvm.internal.ReflectionFactoryImpl"
 
+    .line 3
     .line 4
+    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
     .line 5
     .line 6
-    return-object p0
+    .line 7
+    move-result-object v1
+
+    .line 8
+    invoke-virtual {v1}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    check-cast v1, Ldn;
+    :try_end_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    .line 14
+    move-object v0, v1
+
+    .line 15
+    :catch_0
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    new-instance v0, Ldn;
+
+    .line 19
+    .line 20
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 21
+    .line 22
+    .line 23
+    :goto_0
+    sput-object v0, Lcn;->a:Ldn;
+
+    .line 24
+    .line 25
+    return-void
 .end method

@@ -1,120 +1,310 @@
 .class public final Lea;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
+.implements Ljava/util/Set;
+.implements Ljava/io/Serializable;
+.implements Lve;
 
 
-# instance fields
-.field public final synthetic a:Landroid/view/View;
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Lfa;
-
-.field public final synthetic d:Lcom/google/android/material/transformation/ExpandableBehavior;
+# static fields
+.field public static final a:Lea;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/material/transformation/ExpandableBehavior;Landroid/view/View;ILfa;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lea;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lea;->d:Lcom/google/android/material/transformation/ExpandableBehavior;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lea;->a:Landroid/view/View;
+    sput-object v0, Lea;->a:Lea;
 
     .line 7
     .line 8
-    iput p3, p0, Lea;->b:I
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lea;->c:Lfa;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onPreDraw()Z
-    .locals 5
+.method public final bridge synthetic add(Ljava/lang/Object;)Z
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lea;->a:Landroid/view/View;
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    const-string p1, "Operation is not supported for read-only collection"
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v1
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
+    .line 6
     .line 7
-    invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+    .line 8
+    throw p0
+.end method
+
+.method public final addAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final clear()V
+    .locals 1
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge contains(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final containsAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
+
+    .line 8
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    instance-of p0, p1, Ljava/util/Set;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p1, Ljava/util/Set;
+
+    .line 6
+    .line 7
+    invoke-interface {p1}, Ljava/util/Set;->isEmpty()Z
 
     .line 8
     .line 9
     .line 10
-    iget-object v1, p0, Lea;->d:Lcom/google/android/material/transformation/ExpandableBehavior;
+    move-result p0
 
     .line 11
-    .line 12
-    iget v2, v1, Lcom/google/android/material/transformation/ExpandableBehavior;->a:I
+    if-eqz p0, :cond_0
 
+    .line 12
     .line 13
+    const/4 p0, 0x1
+
     .line 14
-    iget v3, p0, Lea;->b:I
+    return p0
 
     .line 15
-    .line 16
-    const/4 v4, 0x0
-
-    .line 17
-    if-ne v2, v3, :cond_0
-
-    .line 18
-    .line 19
-    iget-object p0, p0, Lea;->c:Lfa;
-
-    .line 20
-    .line 21
-    move-object v2, p0
-
-    .line 22
-    check-cast v2, Landroid/view/View;
-
-    .line 23
-    .line 24
-    check-cast p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
-
-    .line 25
-    .line 26
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->o:Lga;
-
-    .line 27
-    .line 28
-    iget-boolean p0, p0, Lga;->b:Z
-
-    .line 29
-    .line 30
-    invoke-virtual {v1, v2, v0, p0, v4}, Lcom/google/android/material/transformation/ExpandableBehavior;->w(Landroid/view/View;Landroid/view/View;ZZ)V
-
-    .line 31
-    .line 32
-    .line 33
     :cond_0
-    return v4
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final isEmpty()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lba;->a:Lba;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final removeAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final retainAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge size()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final toArray()[Ljava/lang/Object;
+    .locals 0
+
+    .line 9
+    invoke-static {p0}, Llb;->k(Ljava/util/Collection;)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p0, p1}, Llb;->l(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    return-object p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "[]"
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

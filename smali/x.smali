@@ -1,6 +1,6 @@
 .class public abstract synthetic Lx;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # direct methods
@@ -196,7 +196,22 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic n(Landroid/text/PrecomputedText$Params$Builder;)V
+.method public static bridge synthetic n()Ljava/lang/ClassLoader;
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroid/webkit/WebView;->getWebViewClassLoader()Ljava/lang/ClassLoader;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method public static bridge synthetic o(Landroid/text/PrecomputedText$Params$Builder;)V
     .locals 0
 
     .line 1
@@ -208,7 +223,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic o(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/CharSequence;)V
+.method public static bridge synthetic p(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/CharSequence;)V
     .locals 0
 
     .line 1
@@ -220,7 +235,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic p(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
+.method public static bridge synthetic q(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
     .locals 0
 
     .line 1
@@ -232,7 +247,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic q(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
+.method public static bridge synthetic r(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
     .locals 1
 
     .line 1
@@ -247,7 +262,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic r(Ljava/lang/CharSequence;)Z
+.method public static bridge synthetic s(Ljava/lang/CharSequence;)Z
     .locals 0
 
     .line 1
@@ -258,7 +273,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic s(Landroid/text/PrecomputedText$Params;)I
+.method public static bridge synthetic t(Landroid/text/PrecomputedText$Params;)I
     .locals 0
 
     .line 1
@@ -273,7 +288,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic t(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
+.method public static bridge synthetic u(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
     .locals 0
 
     .line 1
@@ -288,7 +303,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic u()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+.method public static bridge synthetic v()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
     .locals 1
 
     .line 1
@@ -299,7 +314,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic v(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
+.method public static bridge synthetic w(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
     .locals 0
 
     .line 1
@@ -311,7 +326,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic w(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
+.method public static bridge synthetic x(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
     .locals 1
 
     .line 1

@@ -1,11 +1,11 @@
-.class public Ldh$a;
+.class public Lqh$a;
 .super Landroid/widget/LinearLayout$LayoutParams;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingClass;
-    value = Ldh;
+    value = Lqh;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -30,10 +30,10 @@
     const/4 p1, 0x0
 
     .line 34
-    iput-object p1, p0, Ldh$a;->a:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Lqh$a;->a:Landroid/graphics/drawable/Drawable;
 
     .line 35
-    iput-object p1, p0, Ldh$a;->b:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lqh$a;->b:Ljava/lang/CharSequence;
 
     return-void
 .end method
@@ -50,15 +50,15 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-object v0, p0, Ldh$a;->a:Landroid/graphics/drawable/Drawable;
+    iput-object v0, p0, Lqh$a;->a:Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
-    iput-object v0, p0, Ldh$a;->b:Ljava/lang/CharSequence;
+    iput-object v0, p0, Lqh$a;->b:Ljava/lang/CharSequence;
 
     .line 8
     .line 9
-    sget-object v0, Lxl;->n:[I
+    sget-object v0, Lhm;->n:[I
 
     .line 10
     .line 11
@@ -81,7 +81,7 @@
     move-result-object p2
 
     .line 20
-    iput-object p2, p0, Ldh$a;->a:Landroid/graphics/drawable/Drawable;
+    iput-object p2, p0, Lqh$a;->a:Landroid/graphics/drawable/Drawable;
 
     .line 21
     .line 22
@@ -96,7 +96,7 @@
     move-result-object p2
 
     .line 27
-    iput-object p2, p0, Ldh$a;->b:Ljava/lang/CharSequence;
+    iput-object p2, p0, Lqh$a;->b:Ljava/lang/CharSequence;
 
     .line 28
     .line 29

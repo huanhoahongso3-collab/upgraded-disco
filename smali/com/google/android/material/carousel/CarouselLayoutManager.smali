@@ -1,12 +1,12 @@
 .class public Lcom/google/android/material/carousel/CarouselLayoutManager;
 .super Landroidx/recyclerview/widget/i;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final h:Lwi;
+.field public final h:Ljj;
 
-.field public i:Lw4;
+.field public i:La5;
 
 .field public final j:Landroid/view/View$OnLayoutChangeListener;
 
@@ -16,9 +16,9 @@
     .locals 3
 
     .line 71
-    new-instance v0, Lwi;
+    new-instance v0, Ljj;
 
-    invoke-direct {v0}, Lwi;-><init>()V
+    invoke-direct {v0}, Ljj;-><init>()V
 
     .line 72
     invoke-direct {p0}, Landroidx/recyclerview/widget/i;-><init>()V
@@ -46,14 +46,16 @@
     invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
 
     .line 77
-    new-instance v1, Lt4;
+    new-instance v1, Lx4;
 
-    invoke-direct {v1, p0}, Lt4;-><init>(Lcom/google/android/material/carousel/CarouselLayoutManager;)V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2, p0}, Lx4;-><init>(ILjava/lang/Object;)V
 
     iput-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->j:Landroid/view/View$OnLayoutChangeListener;
 
     .line 78
-    iput-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->h:Lwi;
+    iput-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->h:Ljj;
 
     .line 79
     invoke-virtual {p0}, Landroidx/recyclerview/widget/i;->J()V
@@ -117,57 +119,57 @@
     .line 26
     .line 27
     .line 28
-    new-instance p3, Lt4;
+    new-instance p3, Lx4;
 
     .line 29
     .line 30
-    invoke-direct {p3, p0}, Lt4;-><init>(Lcom/google/android/material/carousel/CarouselLayoutManager;)V
+    const/4 p4, 0x0
 
     .line 31
+    invoke-direct {p3, p4, p0}, Lx4;-><init>(ILjava/lang/Object;)V
+
     .line 32
     .line 33
+    .line 34
     iput-object p3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->j:Landroid/view/View$OnLayoutChangeListener;
 
-    .line 34
     .line 35
-    new-instance p3, Lwi;
-
     .line 36
-    .line 37
-    invoke-direct {p3}, Lwi;-><init>()V
+    new-instance p3, Ljj;
 
+    .line 37
     .line 38
+    invoke-direct {p3}, Ljj;-><init>()V
+
     .line 39
     .line 40
-    iput-object p3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->h:Lwi;
-
     .line 41
+    iput-object p3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->h:Ljj;
+
     .line 42
+    .line 43
     invoke-virtual {p0}, Landroidx/recyclerview/widget/i;->J()V
 
-    .line 43
     .line 44
     .line 45
+    .line 46
     if-eqz p2, :cond_0
 
-    .line 46
     .line 47
-    sget-object p3, Lxl;->e:[I
-
     .line 48
+    sget-object p3, Lhm;->e:[I
+
     .line 49
+    .line 50
     invoke-virtual {p1, p2, p3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
-    .line 50
     .line 51
     .line 52
+    .line 53
     move-result-object p1
 
-    .line 53
-    const/4 p2, 0x0
-
     .line 54
-    invoke-virtual {p1, p2, p2}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p1, p4, p4}, Landroid/content/res/TypedArray;->getInt(II)I
 
     .line 55
     .line 56
@@ -177,7 +179,7 @@
     .line 58
     .line 59
     .line 60
-    invoke-virtual {p1, p2, p2}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p1, p4, p4}, Landroid/content/res/TypedArray;->getInt(II)I
 
     .line 61
     .line 62
@@ -213,11 +215,11 @@
     move-result-object v0
 
     .line 5
-    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->h:Lwi;
+    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->h:Ljj;
 
     .line 6
     .line 7
-    iget v2, v1, Lx4;->a:F
+    iget v2, v1, Lb5;->a:F
 
     .line 8
     .line 9
@@ -258,11 +260,11 @@
 
     .line 26
     :goto_0
-    iput v2, v1, Lx4;->a:F
+    iput v2, v1, Lb5;->a:F
 
     .line 27
     .line 28
-    iget v2, v1, Lx4;->b:F
+    iget v2, v1, Lb5;->b:F
 
     .line 29
     .line 30
@@ -300,7 +302,7 @@
 
     .line 46
     :goto_1
-    iput v2, v1, Lx4;->b:F
+    iput v2, v1, Lb5;->b:F
 
     .line 47
     .line 48
@@ -398,11 +400,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->i:Lw4;
+    iget-object p0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->i:La5;
 
     .line 2
     .line 3
-    iget p0, p0, Lw4;->a:I
+    iget p0, p0, La5;->a:I
 
     .line 4
     .line 5
@@ -446,7 +448,7 @@
 
     .line 8
     .line 9
-    invoke-static {p0, p1}, Lab;->b(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p0, p1}, Lgb;->b(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 10
     .line 11
@@ -454,7 +456,7 @@
     move-result-object p0
 
     .line 13
-    invoke-static {p0}, Ll3;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Lhg;->f(Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -472,7 +474,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->i:Lw4;
+    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->i:La5;
 
     .line 22
     .line 23
@@ -480,7 +482,7 @@
 
     .line 24
     .line 25
-    iget v1, v1, Lw4;->a:I
+    iget v1, v1, La5;->a:I
 
     .line 26
     .line 27
@@ -505,11 +507,11 @@
 
     .line 34
     .line 35
-    new-instance p1, Lu4;
+    new-instance p1, Ly4;
 
     .line 36
     .line 37
-    invoke-direct {p1, v0}, Lw4;-><init>(I)V
+    invoke-direct {p1, v0}, La5;-><init>(I)V
 
     .line 38
     .line 39
@@ -522,7 +524,7 @@
 
     .line 42
     .line 43
-    invoke-static {p0}, Ll3;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Lhg;->f(Ljava/lang/String;)V
 
     .line 44
     .line 45
@@ -531,20 +533,20 @@
 
     .line 47
     :cond_5
-    new-instance p1, Lv4;
+    new-instance p1, Lz4;
 
     .line 48
     .line 49
     const/4 v0, 0x0
 
     .line 50
-    invoke-direct {p1, v0}, Lw4;-><init>(I)V
+    invoke-direct {p1, v0}, La5;-><init>(I)V
 
     .line 51
     .line 52
     .line 53
     :goto_2
-    iput-object p1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->i:Lw4;
+    iput-object p1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->i:La5;
 
     .line 54
     .line 55
@@ -590,7 +592,7 @@
     return p0
 .end method
 
-.method public final f(Llm;)I
+.method public final f(Lvm;)I
     .locals 0
 
     .line 1
@@ -605,7 +607,7 @@
     return p0
 .end method
 
-.method public final g(Llm;)I
+.method public final g(Lvm;)I
     .locals 0
 
     .line 1
@@ -615,7 +617,7 @@
     return p0
 .end method
 
-.method public final h(Llm;)I
+.method public final h(Lvm;)I
     .locals 0
 
     .line 1
@@ -625,7 +627,7 @@
     return p0
 .end method
 
-.method public final i(Llm;)I
+.method public final i(Lvm;)I
     .locals 0
 
     .line 1
@@ -640,7 +642,7 @@
     return p0
 .end method
 
-.method public final j(Llm;)I
+.method public final j(Lvm;)I
     .locals 0
 
     .line 1
@@ -650,7 +652,7 @@
     return p0
 .end method
 
-.method public final k(Llm;)I
+.method public final k(Lvm;)I
     .locals 0
 
     .line 1

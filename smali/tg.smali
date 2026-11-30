@@ -1,97 +1,101 @@
-.class public final synthetic Ltg;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Ltg;
+.super Lxl;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Lcom/google/android/material/button/MaterialButton;
-
-.field public final synthetic c:Landroid/graphics/drawable/Drawable;
+.field public final k:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/android/material/button/MaterialButton;Landroid/graphics/drawable/Drawable;I)V
+.method public constructor <init>(Lpl;Lam;JLdq;)V
     .locals 0
 
     .line 1
-    iput p3, p0, Ltg;->a:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ltg;->b:Lcom/google/android/material/button/MaterialButton;
-
     .line 4
-    .line 5
-    iput-object p2, p0, Ltg;->c:Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 5
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2, p5}, Lxl;-><init>(Lpl;Lam;Ldq;)V
 
     .line 8
     .line 9
     .line 10
+    iput-wide p3, p0, Ltg;->k:J
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
+.method public final l(Ldq;I)J
     .locals 2
 
     .line 1
-    iget v0, p0, Ltg;->a:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iget-object v1, p0, Ltg;->c:Landroid/graphics/drawable/Drawable;
-
     .line 4
+    rem-int/lit8 p2, p2, 0x2
+
     .line 5
-    iget-object p0, p0, Ltg;->b:Lcom/google/android/material/button/MaterialButton;
-
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    iget-wide p0, p0, Ltg;->k:J
 
+    .line 7
     .line 8
+    if-nez p2, :cond_0
+
     .line 9
     .line 10
-    sget-object v0, Lcom/google/android/material/button/MaterialButton;->N:[I
+    invoke-static {p0, p1}, Lse;->m(J)Lql;
 
     .line 11
     .line 12
-    invoke-virtual {p0, v1}, Lcom/google/android/material/button/MaterialButton;->setIcon(Landroid/graphics/drawable/Drawable;)V
-
     .line 13
-    .line 14
-    .line 15
-    return-void
+    move-result-object p0
 
+    .line 14
+    iget-wide p0, p0, Lql;->a:J
+
+    .line 15
     .line 16
-    :pswitch_0
-    sget-object v0, Lcom/google/android/material/button/MaterialButton;->N:[I
+    const-wide/16 v0, 0x1
 
     .line 17
     .line 18
-    invoke-virtual {p0, v1}, Lcom/google/android/material/button/MaterialButton;->setIcon(Landroid/graphics/drawable/Drawable;)V
+    :goto_0
+    or-long/2addr p0, v0
 
     .line 19
+    return-wide p0
+
     .line 20
+    :cond_0
+    invoke-static {p0, p1}, Lse;->m(J)Lql;
+
     .line 21
-    return-void
-
     .line 22
-    nop
-
     .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    move-result-object p0
+
+    .line 24
+    iget-wide p0, p0, Lql;->a:J
+
+    .line 25
+    .line 26
+    const-wide/16 v0, 0x2
+
+    .line 27
+    .line 28
+    goto :goto_0
 .end method

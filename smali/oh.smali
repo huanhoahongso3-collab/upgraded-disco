@@ -1,24 +1,27 @@
-.class public final Loh;
+.class public final synthetic Loh;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+# interfaces
+.implements Landroid/view/MenuItem$OnMenuItemClickListener;
 
 
 # instance fields
-.field public final synthetic a:Lrh;
+.field public final synthetic a:Landroid/widget/Button;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lrh;)V
+.method public synthetic constructor <init>(Landroid/widget/Button;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Loh;->a:Lrh;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Loh;->a:Landroid/widget/Button;
+
     .line 5
     .line 6
     return-void
@@ -26,45 +29,25 @@
 
 
 # virtual methods
-.method public a(Lc7;)Lc7;
-    .locals 1
+.method public final onMenuItemClick(Landroid/view/MenuItem;)Z
+    .locals 0
 
     .line 1
-    instance-of v0, p1, Lvm;
+    sget-object p1, Lqh;->t:Ljava/lang/Object;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    iget-object p0, p0, Loh;->a:Landroid/widget/Button;
 
     .line 4
     .line 5
-    return-object p1
+    invoke-virtual {p0}, Landroid/view/View;->performClick()Z
 
     .line 6
-    :cond_0
-    new-instance v0, Le1;
-
     .line 7
     .line 8
-    iget-object p0, p0, Loh;->a:Lrh;
+    const/4 p0, 0x1
 
     .line 9
-    .line 10
-    invoke-virtual {p0}, Lrh;->h()F
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p0
-
-    .line 14
-    neg-float p0, p0
-
-    .line 15
-    invoke-direct {v0, p0, p1}, Le1;-><init>(FLc7;)V
-
-    .line 16
-    .line 17
-    .line 18
-    return-object v0
+    return p0
 .end method

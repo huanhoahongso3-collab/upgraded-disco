@@ -1,131 +1,91 @@
 .class public final Lm4;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Lqe;
+.super Lbl;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# static fields
-.field public static final a:Lm4;
+# instance fields
+.field public a:[B
 
-.field public static final b:Lvk;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
-
-    .line 1
-    new-instance v0, Lm4;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lm4;->a:Lm4;
-
-    .line 7
-    .line 8
-    new-instance v0, Lvk;
-
-    .line 9
-    .line 10
-    const-string v1, "kotlin.Byte"
-
-    .line 11
-    .line 12
-    sget-object v2, Luk;->i:Luk;
-
-    .line 13
-    .line 14
-    invoke-direct {v0, v1, v2}, Lvk;-><init>(Ljava/lang/String;Luk;)V
-
-    .line 15
-    .line 16
-    .line 17
-    sput-object v0, Lm4;->b:Lvk;
-
-    .line 18
-    .line 19
-    return-void
-.end method
+.field public b:I
 
 
 # virtual methods
-.method public final a(Lnl;)Ljava/lang/Object;
-    .locals 2
+.method public final a()Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Lrl;->b()J
+    iget-object v0, p0, Lm4;->a:[B
 
     .line 2
     .line 3
-    .line 4
-    move-result-wide v0
+    iget p0, p0, Lm4;->b:I
 
+    .line 4
     .line 5
-    invoke-virtual {p1, v0, v1}, Lnl;->h(J)B
+    invoke-static {v0, p0}, Ljava/util/Arrays;->copyOf([BI)[B
 
     .line 6
     .line 7
     .line 8
-    move-result p0
-
-    .line 9
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 10
-    .line 11
-    .line 12
     move-result-object p0
 
-    .line 13
+    .line 9
     return-object p0
 .end method
 
-.method public final b(Lpl;Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    check-cast p2, Ljava/lang/Number;
-
-    .line 2
-    .line 3
-    invoke-virtual {p2}, Ljava/lang/Number;->byteValue()B
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    invoke-virtual {p1}, Lrl;->b()J
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-wide v0
-
-    .line 11
-    invoke-virtual {p1, v0, v1, p0}, Lpl;->i(JB)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public final d()Lrp;
+.method public final b()I
     .locals 0
 
     .line 1
-    sget-object p0, Lm4;->b:Lvk;
+    iget p0, p0, Lm4;->b:I
 
     .line 2
     .line 3
-    return-object p0
+    return p0
+.end method
+
+.method public final c(I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lm4;->a:[B
+
+    .line 2
+    .line 3
+    array-length v1, v0
+
+    .line 4
+    if-ge v1, p1, :cond_1
+
+    .line 5
+    .line 6
+    array-length v1, v0
+
+    .line 7
+    mul-int/lit8 v1, v1, 0x2
+
+    .line 8
+    .line 9
+    if-ge p1, v1, :cond_0
+
+    .line 10
+    .line 11
+    move p1, v1
+
+    .line 12
+    :cond_0
+    invoke-static {v0, p1}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    iput-object p1, p0, Lm4;->a:[B
+
+    .line 17
+    .line 18
+    :cond_1
+    return-void
 .end method

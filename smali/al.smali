@@ -1,11 +1,6 @@
-.class public interface abstract Lal;
+.class public abstract Lal;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
-
-# virtual methods
-.method public abstract f()V
-.end method
-
-.method public abstract h(ILjava/lang/Object;)V
-.end method
+# interfaces
+.implements Landroid/text/Spannable;

@@ -1,71 +1,89 @@
-.class public final Lzv;
+.class public abstract Lzv;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-
-# instance fields
-.field public a:Lyv;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # direct methods
-.method public constructor <init>(ILandroid/view/animation/Interpolator;J)V
-    .locals 2
+.method public static a(Landroid/view/View;)[Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, Landroid/view/View;->getReceiveContentMimeTypes()[Ljava/lang/String;
 
     .line 2
     .line 3
     .line 4
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    move-result-object p0
 
     .line 5
+    return-object p0
+.end method
+
+.method public static b(Landroid/view/View;Lw6;)Lw6;
+    .locals 1
+
+    .line 1
+    iget-object v0, p1, Lw6;->a:Lv6;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lv6;->k()Landroid/view/ContentInfo;
+
+    .line 4
+    .line 5
     .line 6
-    const/16 v1, 0x1e
+    move-result-object v0
 
     .line 7
-    .line 8
-    if-lt v0, v1, :cond_0
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 8
     .line 9
     .line 10
-    new-instance v0, Lxv;
+    invoke-virtual {p0, v0}, Landroid/view/View;->performReceiveContent(Landroid/view/ContentInfo;)Landroid/view/ContentInfo;
 
     .line 11
     .line 12
-    invoke-static {p1, p2, p3, p4}, Lb0;->i(ILandroid/view/animation/Interpolator;J)Landroid/view/WindowInsetsAnimation;
-
     .line 13
-    .line 14
-    .line 15
-    move-result-object p1
+    move-result-object p0
 
+    .line 14
+    if-nez p0, :cond_0
+
+    .line 15
     .line 16
-    invoke-direct {v0, p1}, Lxv;-><init>(Landroid/view/WindowInsetsAnimation;)V
+    const/4 p0, 0x0
 
     .line 17
-    .line 18
-    .line 19
-    iput-object v0, p0, Lzv;->a:Lyv;
+    return-object p0
 
+    .line 18
+    :cond_0
+    if-ne p0, v0, :cond_1
+
+    .line 19
     .line 20
+    return-object p1
+
     .line 21
-    return-void
+    :cond_1
+    new-instance p1, Lw6;
 
     .line 22
-    :cond_0
-    new-instance v0, Lvv;
-
     .line 23
-    .line 24
-    invoke-direct {v0, p1, p2, p3, p4}, Lyv;-><init>(ILandroid/view/animation/Interpolator;J)V
+    new-instance v0, Lh0;
 
+    .line 24
     .line 25
+    invoke-direct {v0, p0}, Lh0;-><init>(Landroid/view/ContentInfo;)V
+
     .line 26
     .line 27
-    iput-object v0, p0, Lzv;->a:Lyv;
-
     .line 28
+    invoke-direct {p1, v0}, Lw6;-><init>(Lv6;)V
+
     .line 29
-    return-void
+    .line 30
+    .line 31
+    return-object p1
 .end method

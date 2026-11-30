@@ -1,6 +1,6 @@
 .class public final Lorg/luckypray/dexkit/DexKitBridge;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
 .implements Ljava/io/Closeable;
@@ -253,11 +253,11 @@
     throw v0
 .end method
 
-.method public final e(Lcb;)Lqi;
+.method public final e(Lib;)Ldj;
     .locals 7
 
     .line 1
-    invoke-virtual {p1}, Lk3;->t()[B
+    invoke-virtual {p1}, Ln3;->x()[B
 
     .line 2
     .line 3
@@ -344,7 +344,7 @@
     .line 44
     .line 45
     .line 46
-    new-instance p1, Lqi;
+    new-instance p1, Ldj;
 
     .line 47
     .line 48
@@ -462,7 +462,7 @@
     .line 100
     .line 101
     .line 102
-    invoke-static {p0, v4}, Lfb;->l(Lorg/luckypray/dexkit/DexKitBridge;La;)Lpi;
+    invoke-static {p0, v4}, Llb;->d(Lorg/luckypray/dexkit/DexKitBridge;La;)Lcj;
 
     .line 103
     .line 104
@@ -498,14 +498,14 @@
 
     .line 118
     .line 119
-    new-instance p0, Lb7;
+    new-instance p0, Lf7;
 
     .line 120
     .line 121
     const/4 v1, 0x2
 
     .line 122
-    invoke-direct {p0, v1}, Lb7;-><init>(I)V
+    invoke-direct {p0, v1}, Lf7;-><init>(I)V
 
     .line 123
     .line 124
@@ -559,7 +559,7 @@
 
     .line 11
     .line 12
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    invoke-static {p0}, Lo3;->d(Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -583,7 +583,7 @@
     return-void
 .end method
 
-.method public final g([J)Lv5;
+.method public final g([J)Lz5;
     .locals 4
 
     .line 1
@@ -666,7 +666,7 @@
     .line 40
     .line 41
     .line 42
-    new-instance p1, Lv5;
+    new-instance p1, Lz5;
 
     .line 43
     .line 44
@@ -726,7 +726,7 @@
     .line 68
     .line 69
     .line 70
-    invoke-static {p0, v3}, Lfb;->k(Lorg/luckypray/dexkit/DexKitBridge;La;)Lu5;
+    invoke-static {p0, v3}, Lmb;->e(Lorg/luckypray/dexkit/DexKitBridge;La;)Ly5;
 
     .line 71
     .line 72

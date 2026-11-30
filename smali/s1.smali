@@ -1,25 +1,24 @@
-.class public final Ls1;
+.class public final synthetic Ls1;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final a:Landroid/view/View;
+.field public final synthetic a:Lcom/google/android/material/appbar/AppBarLayout;
 
-.field public final b:Lv1;
+.field public final synthetic b:Landroid/content/res/ColorStateList;
 
-.field public c:I
+.field public final synthetic c:Lei;
 
-.field public d:Lss;
-
-.field public e:Lss;
-
-.field public f:Lss;
+.field public final synthetic d:Ljava/lang/Integer;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 1
+.method public synthetic constructor <init>(Lcom/google/android/material/appbar/AppBarLayout;Landroid/content/res/ColorStateList;Lei;Ljava/lang/Integer;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -27,887 +26,381 @@
     .line 2
     .line 3
     .line 4
-    const/4 v0, -0x1
+    iput-object p1, p0, Ls1;->a:Lcom/google/android/material/appbar/AppBarLayout;
 
     .line 5
-    iput v0, p0, Ls1;->c:I
-
     .line 6
+    iput-object p2, p0, Ls1;->b:Landroid/content/res/ColorStateList;
+
     .line 7
-    iput-object p1, p0, Ls1;->a:Landroid/view/View;
-
     .line 8
+    iput-object p3, p0, Ls1;->c:Lei;
+
     .line 9
-    sget-object p1, Lv1;->b:Landroid/graphics/PorterDuff$Mode;
-
     .line 10
+    iput-object p4, p0, Ls1;->d:Ljava/lang/Integer;
+
     .line 11
-    const-class p1, Lv1;
-
     .line 12
-    .line 13
-    monitor-enter p1
-
-    .line 14
-    :try_start_0
-    sget-object v0, Lv1;->c:Lv1;
-
-    .line 15
-    .line 16
-    if-nez v0, :cond_0
-
-    .line 17
-    .line 18
-    invoke-static {}, Lv1;->b()V
-
-    .line 19
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :catchall_0
-    move-exception p0
-
-    .line 23
-    goto :goto_1
-
-    .line 24
-    :cond_0
-    :goto_0
-    sget-object v0, Lv1;->c:Lv1;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 25
-    .line 26
-    monitor-exit p1
-
-    .line 27
-    iput-object v0, p0, Ls1;->b:Lv1;
-
-    .line 28
-    .line 29
     return-void
-
-    .line 30
-    :goto_1
-    :try_start_1
-    monitor-exit p1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 31
-    throw p0
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 5
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 6
 
     .line 1
-    iget-object v0, p0, Ls1;->a:Landroid/view/View;
+    iget-object v0, p0, Ls1;->a:Lcom/google/android/material/appbar/AppBarLayout;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
+    iget-object v1, v0, Lcom/google/android/material/appbar/AppBarLayout;->r:Ljava/util/LinkedHashSet;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v1
+    iget-object v2, v0, Lcom/google/android/material/appbar/AppBarLayout;->q:Ljava/util/ArrayList;
 
+    .line 6
     .line 7
-    if-eqz v1, :cond_6
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 8
     .line 9
-    iget-object v2, p0, Ls1;->d:Lss;
-
     .line 10
+    move-result-object p1
+
     .line 11
-    if-eqz v2, :cond_4
+    check-cast p1, Ljava/lang/Float;
 
     .line 12
     .line 13
-    iget-object v2, p0, Ls1;->f:Lss;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 14
     .line 15
-    if-nez v2, :cond_0
-
     .line 16
+    move-result p1
+
     .line 17
-    new-instance v2, Lss;
+    iget v3, v0, Lcom/google/android/material/appbar/AppBarLayout;->v:I
 
     .line 18
     .line 19
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+    iget-object v4, p0, Ls1;->b:Landroid/content/res/ColorStateList;
 
     .line 20
     .line 21
-    .line 22
-    iput-object v2, p0, Ls1;->f:Lss;
-
-    .line 23
-    .line 24
-    :cond_0
-    iget-object v2, p0, Ls1;->f:Lss;
-
-    .line 25
-    .line 26
-    const/4 v3, 0x0
-
-    .line 27
-    iput-object v3, v2, Lss;->a:Landroid/content/res/ColorStateList;
-
-    .line 28
-    .line 29
-    const/4 v4, 0x0
-
-    .line 30
-    iput-boolean v4, v2, Lss;->d:Z
-
-    .line 31
-    .line 32
-    iput-object v3, v2, Lss;->b:Landroid/graphics/PorterDuff$Mode;
-
-    .line 33
-    .line 34
-    iput-boolean v4, v2, Lss;->c:Z
-
-    .line 35
-    .line 36
-    sget-object v3, Lev;->a:Ljava/lang/reflect/Field;
-
-    .line 37
-    .line 38
-    invoke-static {v0}, Lxu;->b(Landroid/view/View;)Landroid/content/res/ColorStateList;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v3
-
-    .line 42
-    const/4 v4, 0x1
-
-    .line 43
-    if-eqz v3, :cond_1
-
-    .line 44
-    .line 45
-    iput-boolean v4, v2, Lss;->d:Z
-
-    .line 46
-    .line 47
-    iput-object v3, v2, Lss;->a:Landroid/content/res/ColorStateList;
-
-    .line 48
-    .line 49
-    :cond_1
-    invoke-static {v0}, Lxu;->c(Landroid/view/View;)Landroid/graphics/PorterDuff$Mode;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object v3
-
-    .line 53
-    if-eqz v3, :cond_2
-
-    .line 54
-    .line 55
-    iput-boolean v4, v2, Lss;->c:Z
-
-    .line 56
-    .line 57
-    iput-object v3, v2, Lss;->b:Landroid/graphics/PorterDuff$Mode;
-
-    .line 58
-    .line 59
-    :cond_2
-    iget-boolean v3, v2, Lss;->d:Z
-
-    .line 60
-    .line 61
-    if-nez v3, :cond_3
-
-    .line 62
-    .line 63
-    iget-boolean v3, v2, Lss;->c:Z
-
-    .line 64
-    .line 65
-    if-eqz v3, :cond_4
-
-    .line 66
-    .line 67
-    :cond_3
-    invoke-virtual {v0}, Landroid/view/View;->getDrawableState()[I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result-object p0
-
-    .line 71
-    invoke-static {v1, v2, p0}, Lv1;->c(Landroid/graphics/drawable/Drawable;Lss;[I)V
-
-    .line 72
-    .line 73
-    .line 74
-    return-void
-
-    .line 75
-    :cond_4
-    iget-object v2, p0, Ls1;->e:Lss;
-
-    .line 76
-    .line 77
-    if-eqz v2, :cond_5
-
-    .line 78
-    .line 79
-    invoke-virtual {v0}, Landroid/view/View;->getDrawableState()[I
-
-    .line 80
-    .line 81
-    .line 82
-    move-result-object p0
-
-    .line 83
-    invoke-static {v1, v2, p0}, Lv1;->c(Landroid/graphics/drawable/Drawable;Lss;[I)V
-
-    .line 84
-    .line 85
-    .line 86
-    return-void
-
-    .line 87
-    :cond_5
-    iget-object p0, p0, Ls1;->d:Lss;
-
-    .line 88
-    .line 89
-    if-eqz p0, :cond_6
-
-    .line 90
-    .line 91
-    invoke-virtual {v0}, Landroid/view/View;->getDrawableState()[I
-
-    .line 92
-    .line 93
-    .line 94
-    move-result-object v0
-
-    .line 95
-    invoke-static {v1, p0, v0}, Lv1;->c(Landroid/graphics/drawable/Drawable;Lss;[I)V
-
-    .line 96
-    .line 97
-    .line 98
-    :cond_6
-    return-void
-.end method
-
-.method public final b()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ls1;->e:Lss;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lss;->a:Landroid/content/res/ColorStateList;
-
-    .line 6
-    .line 7
-    return-object p0
-
-    .line 8
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final c()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ls1;->e:Lss;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lss;->b:Landroid/graphics/PorterDuff$Mode;
-
-    .line 6
-    .line 7
-    return-object p0
-
-    .line 8
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final d(Landroid/util/AttributeSet;I)V
-    .locals 10
-
-    .line 1
-    iget-object v0, p0, Ls1;->a:Landroid/view/View;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    sget-object v4, Lyl;->t:[I
-
-    .line 8
-    .line 9
-    const/4 v8, 0x0
-
-    .line 10
-    invoke-static {p2, v8, v1, p1, v4}, Lt2;->q(IILandroid/content/Context;Landroid/util/AttributeSet;[I)Lt2;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v1
-
-    .line 14
-    iget-object v2, v1, Lt2;->b:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    move-object v9, v2
-
-    .line 17
-    check-cast v9, Landroid/content/res/TypedArray;
-
-    .line 18
-    .line 19
-    iget-object v2, p0, Ls1;->a:Landroid/view/View;
-
-    .line 20
-    .line 21
-    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v4}, Landroid/content/res/ColorStateList;->getDefaultColor()I
 
     .line 22
     .line 23
     .line 24
-    move-result-object v3
+    move-result v4
 
     .line 25
-    iget-object v5, v1, Lt2;->b:Ljava/lang/Object;
+    invoke-static {v4}, Landroid/graphics/Color;->alpha(I)I
 
     .line 26
     .line 27
-    move-object v6, v5
-
     .line 28
-    check-cast v6, Landroid/content/res/TypedArray;
+    move-result v5
 
     .line 29
+    int-to-float v5, v5
+
     .line 30
-    move-object v5, p1
+    mul-float/2addr v5, p1
 
     .line 31
-    move v7, p2
+    invoke-static {v5}, Ljava/lang/Math;->round(F)I
 
     .line 32
-    invoke-static/range {v2 .. v7}, Lev;->j(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
-
     .line 33
     .line 34
+    move-result v5
+
     .line 35
-    :try_start_0
-    invoke-virtual {v9, v8}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-static {v4, v5}, Lp6;->d(II)I
 
     .line 36
     .line 37
     .line 38
-    move-result p1
+    move-result v4
 
     .line 39
-    const/4 p2, -0x1
+    invoke-static {v4, v3}, Lp6;->b(II)I
 
     .line 40
-    if-eqz p1, :cond_0
-
     .line 41
     .line 42
-    invoke-virtual {v9, v8, p2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    move-result v3
 
     .line 43
+    invoke-static {v3}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
     .line 44
     .line 45
-    move-result p1
-
     .line 46
-    iput p1, p0, Ls1;->c:I
+    move-result-object v4
 
     .line 47
+    iget-object v5, p0, Ls1;->c:Lei;
+
     .line 48
-    iget-object p1, p0, Ls1;->b:Lv1;
-
     .line 49
-    .line 50
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v5, v4}, Lei;->p(Landroid/content/res/ColorStateList;)V
 
+    .line 50
     .line 51
     .line 52
-    .line 53
-    move-result-object v2
+    iget-object v4, v0, Lcom/google/android/material/appbar/AppBarLayout;->w:Landroid/graphics/drawable/Drawable;
 
+    .line 53
     .line 54
-    iget v3, p0, Ls1;->c:I
+    if-eqz v4, :cond_0
 
     .line 55
     .line 56
-    monitor-enter p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iget-object v4, v0, Lcom/google/android/material/appbar/AppBarLayout;->x:Ljava/lang/Integer;
 
     .line 57
-    :try_start_1
-    iget-object v4, p1, Lv1;->a:Lgn;
-
     .line 58
-    .line 59
-    invoke-virtual {v4, v2, v3}, Lgn;->g(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    if-eqz v4, :cond_0
 
+    .line 59
     .line 60
+    iget-object p0, p0, Ls1;->d:Ljava/lang/Integer;
+
     .line 61
     .line 62
-    move-result-object v2
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    invoke-virtual {v4, p0}, Ljava/lang/Integer;->equals(Ljava/lang/Object;)Z
 
     .line 63
-    :try_start_2
-    monitor-exit p1
-
     .line 64
-    if-eqz v2, :cond_0
-
     .line 65
-    .line 66
-    invoke-virtual {p0, v2}, Ls1;->g(Landroid/content/res/ColorStateList;)V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 67
-    .line 68
-    .line 69
-    goto :goto_0
-
-    .line 70
-    :catchall_0
-    move-exception v0
-
-    .line 71
-    move-object p0, v0
-
-    .line 72
-    goto :goto_1
-
-    .line 73
-    :catchall_1
-    move-exception v0
-
-    .line 74
-    move-object p0, v0
-
-    .line 75
-    :try_start_3
-    monitor-exit p1
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    .line 76
-    :try_start_4
-    throw p0
-
-    .line 77
-    :cond_0
-    :goto_0
-    const/4 p0, 0x1
-
-    .line 78
-    invoke-virtual {v9, p0}, Landroid/content/res/TypedArray;->hasValue(I)Z
-
-    .line 79
-    .line 80
-    .line 81
-    move-result p1
-
-    .line 82
-    if-eqz p1, :cond_1
-
-    .line 83
-    .line 84
-    invoke-virtual {v1, p0}, Lt2;->j(I)Landroid/content/res/ColorStateList;
-
-    .line 85
-    .line 86
-    .line 87
-    move-result-object p0
-
-    .line 88
-    invoke-static {v0, p0}, Lxu;->e(Landroid/view/View;Landroid/content/res/ColorStateList;)V
-
-    .line 89
-    .line 90
-    .line 91
-    :cond_1
-    const/4 p0, 0x2
-
-    .line 92
-    invoke-virtual {v9, p0}, Landroid/content/res/TypedArray;->hasValue(I)Z
-
-    .line 93
-    .line 94
-    .line 95
-    move-result p1
-
-    .line 96
-    if-eqz p1, :cond_2
-
-    .line 97
-    .line 98
-    invoke-virtual {v9, p0, p2}, Landroid/content/res/TypedArray;->getInt(II)I
-
-    .line 99
-    .line 100
-    .line 101
     move-result p0
 
-    .line 102
-    const/4 p1, 0x0
+    .line 66
+    if-eqz p0, :cond_0
 
-    .line 103
-    invoke-static {p0, p1}, Lk8;->b(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+    .line 67
+    .line 68
+    iget-object p0, v0, Lcom/google/android/material/appbar/AppBarLayout;->w:Landroid/graphics/drawable/Drawable;
 
-    .line 104
-    .line 105
-    .line 106
+    .line 69
+    .line 70
+    invoke-virtual {p0, v3}, Landroid/graphics/drawable/Drawable;->setTint(I)V
+
+    .line 71
+    .line 72
+    .line 73
+    :cond_0
+    invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 74
+    .line 75
+    .line 76
+    move-result p0
+
+    .line 77
+    if-nez p0, :cond_3
+
+    .line 78
+    .line 79
+    invoke-virtual {v2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 80
+    .line 81
+    .line 82
     move-result-object p0
 
-    .line 107
-    invoke-static {v0, p0}, Lxu;->f(Landroid/view/View;Landroid/graphics/PorterDuff$Mode;)V
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+    .line 83
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 108
-    .line 109
-    .line 110
+    .line 84
+    .line 85
+    .line 86
+    move-result v0
+
+    .line 87
+    if-eqz v0, :cond_3
+
+    .line 88
+    .line 89
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    if-nez v0, :cond_2
+
+    .line 94
+    .line 95
+    iget-object v0, v5, Lei;->b:Lci;
+
+    .line 96
+    .line 97
+    iget-object v0, v0, Lci;->c:Landroid/content/res/ColorStateList;
+
+    .line 98
+    .line 99
+    if-nez v0, :cond_1
+
+    .line 100
+    .line 101
+    goto :goto_0
+
+    .line 102
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 103
+    throw p0
+
+    .line 104
     :cond_2
-    invoke-virtual {v1}, Lt2;->t()V
+    invoke-static {}, Lhg;->a()V
 
-    .line 111
-    .line 112
-    .line 113
+    .line 105
+    .line 106
+    .line 107
     return-void
 
+    .line 108
+    :cond_3
+    invoke-virtual {v1}, Ljava/util/AbstractCollection;->isEmpty()Z
+
+    .line 109
+    .line 110
+    .line 111
+    move-result p0
+
+    .line 112
+    if-nez p0, :cond_5
+
+    .line 113
     .line 114
-    :goto_1
-    invoke-virtual {v1}, Lt2;->t()V
+    invoke-virtual {v1}, Ljava/util/AbstractCollection;->iterator()Ljava/util/Iterator;
 
     .line 115
     .line 116
     .line 117
-    throw p0
-.end method
+    move-result-object p0
 
-.method public final e()V
-    .locals 1
+    .line 118
+    :cond_4
+    :goto_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 1
-    const/4 v0, -0x1
+    .line 119
+    .line 120
+    .line 121
+    move-result v0
 
-    .line 2
-    iput v0, p0, Ls1;->c:I
+    .line 122
+    if-eqz v0, :cond_5
 
-    .line 3
-    .line 4
-    const/4 v0, 0x0
+    .line 123
+    .line 124
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    .line 5
-    invoke-virtual {p0, v0}, Ls1;->g(Landroid/content/res/ColorStateList;)V
+    .line 125
+    .line 126
+    .line 127
+    move-result-object v0
 
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Ls1;->a()V
+    .line 128
+    check-cast v0, Lyo;
 
-    .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
+    .line 129
+    .line 130
+    iget-object v0, v0, Lyo;->a:Lcom/google/android/material/search/SearchBar;
 
-.method public final f(I)V
-    .locals 3
+    .line 131
+    .line 132
+    iget-object v1, v0, Lcom/google/android/material/search/SearchBar;->U:Landroid/content/res/ColorStateList;
 
-    .line 1
-    iput p1, p0, Ls1;->c:I
+    .line 133
+    .line 134
+    if-eqz v1, :cond_4
 
-    .line 2
-    .line 3
-    iget-object v0, p0, Ls1;->b:Lv1;
+    .line 135
+    .line 136
+    iget v2, v0, Lcom/google/android/material/search/SearchBar;->S:I
 
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
+    .line 137
+    .line 138
+    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
 
-    .line 6
-    .line 7
-    iget-object v1, p0, Ls1;->a:Landroid/view/View;
+    .line 139
+    .line 140
+    .line 141
+    move-result v1
 
-    .line 8
-    .line 9
-    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    .line 142
+    invoke-static {v1}, Landroid/graphics/Color;->alpha(I)I
 
-    .line 10
-    .line 11
-    .line 12
+    .line 143
+    .line 144
+    .line 145
+    move-result v3
+
+    .line 146
+    int-to-float v3, v3
+
+    .line 147
+    mul-float/2addr v3, p1
+
+    .line 148
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
+
+    .line 149
+    .line 150
+    .line 151
+    move-result v3
+
+    .line 152
+    invoke-static {v1, v3}, Lp6;->d(II)I
+
+    .line 153
+    .line 154
+    .line 155
+    move-result v1
+
+    .line 156
+    invoke-static {v1, v2}, Lp6;->b(II)I
+
+    .line 157
+    .line 158
+    .line 159
+    move-result v1
+
+    .line 160
+    iget-object v0, v0, Lcom/google/android/material/search/SearchBar;->j0:Lei;
+
+    .line 161
+    .line 162
+    invoke-static {v1}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    .line 163
+    .line 164
+    .line 165
     move-result-object v1
 
-    .line 13
-    monitor-enter v0
+    .line 166
+    invoke-virtual {v0, v1}, Lei;->p(Landroid/content/res/ColorStateList;)V
 
-    .line 14
-    :try_start_0
-    iget-object v2, v0, Lv1;->a:Lgn;
+    .line 167
+    .line 168
+    .line 169
+    goto :goto_1
 
-    .line 15
-    .line 16
-    invoke-virtual {v2, v1, p1}, Lgn;->g(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 20
-    monitor-exit v0
-
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :catchall_0
-    move-exception p0
-
-    .line 23
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 24
-    throw p0
-
-    .line 25
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 26
-    :goto_0
-    invoke-virtual {p0, p1}, Ls1;->g(Landroid/content/res/ColorStateList;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {p0}, Ls1;->a()V
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
-.end method
-
-.method public final g(Landroid/content/res/ColorStateList;)V
-    .locals 1
-
-    .line 1
-    if-eqz p1, :cond_1
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Ls1;->d:Lss;
-
-    .line 4
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    new-instance v0, Lss;
-
-    .line 8
-    .line 9
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    iput-object v0, p0, Ls1;->d:Lss;
-
-    .line 13
-    .line 14
-    :cond_0
-    iget-object v0, p0, Ls1;->d:Lss;
-
-    .line 15
-    .line 16
-    iput-object p1, v0, Lss;->a:Landroid/content/res/ColorStateList;
-
-    .line 17
-    .line 18
-    const/4 p1, 0x1
-
-    .line 19
-    iput-boolean p1, v0, Lss;->d:Z
-
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_1
-    const/4 p1, 0x0
-
-    .line 23
-    iput-object p1, p0, Ls1;->d:Lss;
-
-    .line 24
-    .line 25
-    :goto_0
-    invoke-virtual {p0}, Ls1;->a()V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-.end method
-
-.method public final h(Landroid/content/res/ColorStateList;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Ls1;->e:Lss;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lss;
-
-    .line 6
-    .line 7
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Ls1;->e:Lss;
-
-    .line 11
-    .line 12
-    :cond_0
-    iget-object v0, p0, Ls1;->e:Lss;
-
-    .line 13
-    .line 14
-    iput-object p1, v0, Lss;->a:Landroid/content/res/ColorStateList;
-
-    .line 15
-    .line 16
-    const/4 p1, 0x1
-
-    .line 17
-    iput-boolean p1, v0, Lss;->d:Z
-
-    .line 18
-    .line 19
-    invoke-virtual {p0}, Ls1;->a()V
-
-    .line 20
-    .line 21
-    .line 22
-    return-void
-.end method
-
-.method public final i(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Ls1;->e:Lss;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lss;
-
-    .line 6
-    .line 7
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Ls1;->e:Lss;
-
-    .line 11
-    .line 12
-    :cond_0
-    iget-object v0, p0, Ls1;->e:Lss;
-
-    .line 13
-    .line 14
-    iput-object p1, v0, Lss;->b:Landroid/graphics/PorterDuff$Mode;
-
-    .line 15
-    .line 16
-    const/4 p1, 0x1
-
-    .line 17
-    iput-boolean p1, v0, Lss;->c:Z
-
-    .line 18
-    .line 19
-    invoke-virtual {p0}, Ls1;->a()V
-
-    .line 20
-    .line 21
-    .line 22
+    .line 170
+    :cond_5
     return-void
 .end method

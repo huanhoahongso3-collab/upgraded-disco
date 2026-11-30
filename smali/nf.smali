@@ -1,16 +1,68 @@
 .class public final Lnf;
-.super Lpf;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+
+# instance fields
+.field public a:Lgf;
+
+.field public b:Lkf;
 
 
 # virtual methods
-.method public final c()Ljava/lang/String;
-    .locals 0
+.method public final a(Lmf;Lff;)V
+    .locals 3
 
     .line 1
-    const-string p0, "kotlin.collections.LinkedHashSet"
+    invoke-virtual {p2}, Lff;->a()Lgf;
 
     .line 2
     .line 3
-    return-object p0
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v1, p0, Lnf;->a:Lgf;
+
+    .line 6
+    .line 7
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v2
+
+    .line 14
+    if-gez v2, :cond_0
+
+    .line 15
+    .line 16
+    move-object v1, v0
+
+    .line 17
+    :cond_0
+    iput-object v1, p0, Lnf;->a:Lgf;
+
+    .line 18
+    .line 19
+    iget-object v1, p0, Lnf;->b:Lkf;
+
+    .line 20
+    .line 21
+    invoke-interface {v1, p1, p2}, Lkf;->b(Lmf;Lff;)V
+
+    .line 22
+    .line 23
+    .line 24
+    iput-object v0, p0, Lnf;->a:Lgf;
+
+    .line 25
+    .line 26
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/material/bottomappbar/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
 .implements Landroid/view/View$OnLayoutChangeListener;
@@ -126,7 +126,7 @@
     .line 45
     .line 46
     .line 47
-    invoke-virtual {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getShapeAppearanceModel()Ldq;
+    invoke-virtual {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getShapeAppearanceModel()Ltq;
 
     .line 48
     .line 49
@@ -134,7 +134,7 @@
     move-result-object p0
 
     .line 51
-    iget-object p0, p0, Ldq;->e:Lc7;
+    iget-object p0, p0, Ltq;->e:Lg7;
 
     .line 52
     .line 53
@@ -147,7 +147,7 @@
     .line 56
     .line 57
     .line 58
-    invoke-interface {p0, p7}, Lc7;->a(Landroid/graphics/RectF;)F
+    invoke-interface {p0, p7}, Lg7;->a(Landroid/graphics/RectF;)F
 
     .line 59
     .line 60
@@ -172,7 +172,7 @@
     move-result-object p3
 
     .line 70
-    check-cast p3, Ly6;
+    check-cast p3, Lc7;
 
     .line 71
     .line 72

@@ -1,16 +1,16 @@
 .class public final Landroidx/lifecycle/ProcessLifecycleInitializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lce;
+.implements Lje;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lce;"
+        "Lje;"
     }
 .end annotation
 
@@ -34,7 +34,7 @@
     .locals 0
 
     .line 1
-    sget-object p0, Lw9;->a:Lw9;
+    sget-object p0, Lca;->a:Lca;
 
     .line 2
     .line 3
@@ -50,7 +50,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p1}, Lt2;->m(Landroid/content/Context;)Lt2;
+    invoke-static {p1}, Lw2;->m(Landroid/content/Context;)Lw2;
 
     .line 5
     .line 6
@@ -63,7 +63,7 @@
     .line 9
     .line 10
     .line 11
-    iget-object p0, p0, Lt2;->c:Ljava/lang/Object;
+    iget-object p0, p0, Lw2;->c:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -87,7 +87,7 @@
 
     .line 22
     .line 23
-    sget-object p0, Lcf;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
+    sget-object p0, Ljf;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 24
     .line 25
@@ -127,11 +127,11 @@
 
     .line 41
     .line 42
-    new-instance v0, Lbf;
+    new-instance v0, Lhf;
 
     .line 43
     .line 44
-    invoke-direct {v0}, Lbf;-><init>()V
+    invoke-direct {v0}, Lhf;-><init>()V
 
     .line 45
     .line 46
@@ -142,7 +142,7 @@
     .line 49
     .line 50
     :goto_0
-    sget-object p0, Lyk;->i:Lyk;
+    sget-object p0, Lil;->i:Lil;
 
     .line 51
     .line 52
@@ -160,19 +160,19 @@
     .line 58
     .line 59
     .line 60
-    iput-object v0, p0, Lyk;->e:Landroid/os/Handler;
+    iput-object v0, p0, Lil;->e:Landroid/os/Handler;
 
     .line 61
     .line 62
-    iget-object v0, p0, Lyk;->f:Landroidx/lifecycle/a;
+    iget-object v0, p0, Lil;->f:Landroidx/lifecycle/a;
 
     .line 63
     .line 64
-    sget-object v1, Lze;->ON_CREATE:Lze;
+    sget-object v1, Lff;->ON_CREATE:Lff;
 
     .line 65
     .line 66
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/a;->d(Lze;)V
+    invoke-virtual {v0, v1}, Landroidx/lifecycle/a;->d(Lff;)V
 
     .line 67
     .line 68
@@ -194,11 +194,11 @@
 
     .line 77
     .line 78
-    new-instance v0, Lxk;
+    new-instance v0, Lhl;
 
     .line 79
     .line 80
-    invoke-direct {v0, p0}, Lxk;-><init>(Lyk;)V
+    invoke-direct {v0, p0}, Lhl;-><init>(Lil;)V
 
     .line 81
     .line 82
@@ -216,7 +216,7 @@
 
     .line 88
     .line 89
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    invoke-static {p0}, Lo3;->d(Ljava/lang/String;)V
 
     .line 90
     .line 91

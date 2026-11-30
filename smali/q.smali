@@ -1,6 +1,6 @@
 .class public final Lq;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # static fields
@@ -43,7 +43,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lr;->f:Lib;
+    sget-object v0, Lr;->f:Lto;
 
     .line 5
     .line 6
@@ -55,7 +55,7 @@
     move-result-object v1
 
     .line 10
-    invoke-virtual {v0, p0, v1}, Lib;->s(Lq;Ljava/lang/Thread;)V
+    invoke-virtual {v0, p0, v1}, Lto;->q(Lq;Ljava/lang/Thread;)V
 
     .line 11
     .line 12

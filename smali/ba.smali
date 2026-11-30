@@ -1,103 +1,167 @@
 .class public final Lba;
-.super Lz9;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lxd;
+.implements Ljava/util/ListIterator;
+.implements Lve;
 
 
-# instance fields
-.field public final c:I
+# static fields
+.field public static final a:Lba;
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lba;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lba;->c:I
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
+    sput-object v0, Lba;->a:Lba;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final n(Ljb;)I
-    .locals 4
+.method public final bridge synthetic add(Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 2
-    invoke-virtual {p1, v0}, Ljb;->m(I)V
-
     .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
     .line 4
     .line 5
-    iget p0, p0, Lba;->c:I
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    if-eqz p0, :cond_0
-
     .line 8
-    .line 9
-    const/4 v0, 0x4
+    throw p0
+.end method
 
-    .line 10
-    const/4 v1, 0x0
+.method public final hasNext()Z
+    .locals 0
 
-    .line 11
-    invoke-virtual {p1, v0, v1}, Ljb;->k(II)V
+    .line 1
+    const/4 p0, 0x0
 
-    .line 12
-    .line 13
-    .line 14
-    iget-object v2, p1, Ljb;->a:Ljava/nio/ByteBuffer;
-
-    .line 15
-    .line 16
-    iget v3, p1, Ljb;->b:I
-
-    .line 17
-    .line 18
-    sub-int/2addr v3, v0
-
-    .line 19
-    iput v3, p1, Ljb;->b:I
-
-    .line 20
-    .line 21
-    invoke-virtual {v2, v3, p0}, Ljava/nio/ByteBuffer;->putInt(II)Ljava/nio/ByteBuffer;
-
-    .line 22
-    .line 23
-    .line 24
-    invoke-virtual {p1, v1}, Ljb;->l(I)V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_0
-    invoke-virtual {p1}, Ljb;->g()I
-
-    .line 28
-    .line 29
-    .line 30
-    move-result p0
-
-    .line 31
-    invoke-virtual {p1, p0}, Ljb;->i(I)V
-
-    .line 32
-    .line 33
-    .line 34
+    .line 2
     return p0
+.end method
+
+.method public final hasPrevious()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/util/NoSuchElementException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final nextIndex()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/util/NoSuchElementException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final previousIndex()I
+    .locals 0
+
+    .line 1
+    const/4 p0, -0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final remove()V
+    .locals 1
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge synthetic set(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
 .end method

@@ -1,6 +1,6 @@
 .class public abstract Lr;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
 .implements Ljava/util/concurrent/Future;
@@ -11,7 +11,7 @@
 
 .field public static final e:Ljava/util/logging/Logger;
 
-.field public static final f:Lib;
+.field public static final f:Lto;
 
 .field public static final g:Ljava/lang/Object;
 
@@ -175,54 +175,51 @@
 
     .line 70
     .line 71
-    const/4 v1, 0x3
+    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
     .line 72
-    invoke-direct {v5, v1}, Lib;-><init>(I)V
-
     .line 73
     .line 74
-    .line 75
     :goto_0
-    sput-object v5, Lr;->f:Lib;
+    sput-object v5, Lr;->f:Lto;
 
+    .line 75
     .line 76
-    .line 77
     if-eqz v0, :cond_0
 
+    .line 77
     .line 78
-    .line 79
     sget-object v1, Lr;->e:Ljava/util/logging/Logger;
 
+    .line 79
     .line 80
-    .line 81
     sget-object v2, Ljava/util/logging/Level;->SEVERE:Ljava/util/logging/Level;
 
+    .line 81
     .line 82
-    .line 83
     const-string v3, "SafeAtomicHelper is broken!"
 
+    .line 83
     .line 84
-    .line 85
     invoke-virtual {v1, v2, v3, v0}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    .line 85
     .line 86
     .line 87
-    .line 88
     :cond_0
     new-instance v0, Ljava/lang/Object;
 
+    .line 88
     .line 89
-    .line 90
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 90
     .line 91
     .line 92
-    .line 93
     sput-object v0, Lr;->g:Ljava/lang/Object;
 
+    .line 93
     .line 94
-    .line 95
     return-void
 .end method
 
@@ -235,7 +232,7 @@
 
     .line 2
     .line 3
-    sget-object v1, Lr;->f:Lib;
+    sget-object v1, Lr;->f:Lto;
 
     .line 4
     .line 5
@@ -243,7 +240,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {v1, p0, v0, v2}, Lib;->h(Lr;Lq;Lq;)Z
+    invoke-virtual {v1, p0, v0, v2}, Lto;->e(Lr;Lq;Lq;)Z
 
     .line 8
     .line 9
@@ -293,11 +290,11 @@
 
     .line 29
     .line 30
-    sget-object v2, Lr;->f:Lib;
+    sget-object v2, Lr;->f:Lto;
 
     .line 31
     .line 32
-    invoke-virtual {v2, p0, v0}, Lib;->f(Lr;Ln;)Z
+    invoke-virtual {v2, p0, v0}, Lto;->c(Lr;Ln;)Z
 
     .line 33
     .line 34
@@ -755,11 +752,11 @@
     .line 28
     .line 29
     :goto_0
-    sget-object p1, Lr;->f:Lib;
+    sget-object p1, Lr;->f:Lto;
 
     .line 30
     .line 31
-    invoke-virtual {p1, p0, v0, v1}, Lib;->g(Lr;Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {p1, p0, v0, v1}, Lto;->d(Lr;Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 32
     .line 33
@@ -864,11 +861,11 @@
 
     .line 31
     :cond_2
-    sget-object v3, Lr;->f:Lib;
+    sget-object v3, Lr;->f:Lto;
 
     .line 32
     .line 33
-    invoke-virtual {v3, p0, p1, v2}, Lib;->h(Lr;Lq;Lq;)Z
+    invoke-virtual {v3, p0, p1, v2}, Lto;->e(Lr;Lq;Lq;)Z
 
     .line 34
     .line 35
@@ -933,12 +930,12 @@
 
     .line 349
     :cond_1
-    sget-object v3, Lr;->f:Lib;
+    sget-object v3, Lr;->f:Lto;
 
-    invoke-virtual {v3, v2, v1}, Lib;->r(Lq;Lq;)V
+    invoke-virtual {v3, v2, v1}, Lto;->p(Lq;Lq;)V
 
     .line 350
-    invoke-virtual {v3, p0, v1, v2}, Lib;->h(Lr;Lq;Lq;)Z
+    invoke-virtual {v3, p0, v1, v2}, Lto;->e(Lr;Lq;Lq;)Z
 
     move-result v1
 
@@ -1124,16 +1121,16 @@
     .line 55
     .line 56
     :cond_2
-    sget-object v15, Lr;->f:Lib;
+    sget-object v15, Lr;->f:Lto;
 
     .line 57
     .line 58
-    invoke-virtual {v15, v14, v13}, Lib;->r(Lq;Lq;)V
+    invoke-virtual {v15, v14, v13}, Lto;->p(Lq;Lq;)V
 
     .line 59
     .line 60
     .line 61
-    invoke-virtual {v15, v0, v13, v14}, Lib;->h(Lr;Lq;Lq;)Z
+    invoke-virtual {v15, v0, v13, v14}, Lto;->e(Lr;Lq;Lq;)Z
 
     .line 62
     .line 63

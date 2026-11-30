@@ -1,146 +1,132 @@
 .class public final Lk4;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-
-# static fields
-.field public static final c:[I
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public a:[B
+.field public final synthetic a:I
 
 .field public b:I
 
+.field public c:Z
+
+.field public final d:Ljava/lang/Runnable;
+
+.field public final synthetic e:Lz6$a;
+
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;)V
+    .locals 1
 
-    .line 1
-    const/16 v0, 0x41
+    const/4 v0, 0x0
 
-    .line 2
-    .line 3
-    new-array v1, v0, [I
+    iput v0, p0, Lk4;->a:I
 
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    :goto_0
-    if-ge v2, v0, :cond_0
-
-    .line 7
-    .line 8
-    rsub-int/lit8 v3, v2, 0x3f
-
-    .line 9
-    .line 10
-    div-int/lit8 v3, v3, 0x7
-
-    .line 11
-    .line 12
-    aput v3, v1, v2
-
-    .line 13
-    .line 14
-    add-int/lit8 v2, v2, 0x1
-
-    .line 15
-    .line 16
-    goto :goto_0
-
-    .line 17
-    :cond_0
-    sput-object v1, Lk4;->c:[I
-
-    .line 18
     .line 19
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lk4;->e:Lz6$a;
+
+    .line 20
+    new-instance p1, Lj3;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p1, v0, p0}, Lj3;-><init>(ILjava/lang/Object;)V
+
+    iput-object p1, p0, Lk4;->d:Ljava/lang/Runnable;
+
     return-void
 .end method
 
-.method public constructor <init>()V
+.method public constructor <init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;)V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x1
 
     .line 2
+    iput v0, p0, Lk4;->a:I
+
     .line 3
     .line 4
-    const/16 v0, 0x20
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    new-array v0, v0, [B
-
     .line 7
-    .line 8
-    iput-object v0, p0, Lk4;->a:[B
+    iput-object p1, p0, Lk4;->e:Lz6$a;
 
+    .line 8
     .line 9
+    new-instance p1, Li1;
+
     .line 10
+    .line 11
+    const/16 v0, 0xa
+
+    .line 12
+    .line 13
+    invoke-direct {p1, v0, p0}, Li1;-><init>(ILjava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object p1, p0, Lk4;->d:Ljava/lang/Runnable;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(JI)V
-    .locals 7
+.method public final a(I)V
+    .locals 4
 
     .line 1
-    const/4 v0, 0x0
+    iget v0, p0, Lk4;->a:I
 
     .line 2
-    :goto_0
-    iget-object v1, p0, Lk4;->a:[B
-
     .line 3
+    const/4 v1, 0x1
+
     .line 4
-    iget v2, p0, Lk4;->b:I
+    iget-object v2, p0, Lk4;->d:Ljava/lang/Runnable;
 
     .line 5
     .line 6
-    if-ge v0, p3, :cond_0
+    iget-object v3, p0, Lk4;->e:Lz6$a;
 
     .line 7
     .line 8
-    add-int/2addr v2, v0
+    packed-switch v0, :pswitch_data_0
 
     .line 9
-    const-wide/16 v3, 0x7f
-
     .line 10
     .line 11
-    and-long/2addr v3, p1
+    check-cast v3, Lcom/google/android/material/sidesheet/SideSheetBehavior;
 
     .line 12
-    const-wide/16 v5, 0x80
-
     .line 13
-    .line 14
-    or-long/2addr v3, v5
+    iget-object v0, v3, Lcom/google/android/material/sidesheet/SideSheetBehavior;->p:Ljava/lang/ref/WeakReference;
 
+    .line 14
     .line 15
-    long-to-int v3, v3
+    if-eqz v0, :cond_1
 
     .line 16
-    int-to-byte v3, v3
-
     .line 17
-    aput-byte v3, v1, v2
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 18
     .line 19
-    const/4 v1, 0x7
-
     .line 20
-    ushr-long/2addr p1, v1
+    move-result-object v0
 
     .line 21
-    add-int/lit8 v0, v0, 0x1
+    if-nez v0, :cond_0
 
     .line 22
     .line 23
@@ -148,94 +134,129 @@
 
     .line 24
     :cond_0
-    add-int v0, v2, p3
+    iput p1, p0, Lk4;->b:I
 
     .line 25
     .line 26
-    long-to-int p1, p1
+    iget-boolean p1, p0, Lk4;->c:Z
 
     .line 27
-    int-to-byte p1, p1
-
     .line 28
-    aput-byte p1, v1, v0
+    if-nez p1, :cond_1
 
     .line 29
     .line 30
-    add-int/lit8 p3, p3, 0x1
+    iget-object p1, v3, Lcom/google/android/material/sidesheet/SideSheetBehavior;->p:Ljava/lang/ref/WeakReference;
 
     .line 31
     .line 32
-    add-int/2addr p3, v2
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 33
-    iput p3, p0, Lk4;->b:I
-
     .line 34
     .line 35
-    return-void
-.end method
+    move-result-object p1
 
-.method public final b(I)V
-    .locals 3
+    .line 36
+    check-cast p1, Landroid/view/View;
 
-    .line 1
-    iget v0, p0, Lk4;->b:I
+    .line 37
+    .line 38
+    check-cast v2, Li1;
 
-    .line 2
-    .line 3
-    add-int/2addr v0, p1
+    .line 39
+    .line 40
+    invoke-virtual {p1, v2}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
 
-    .line 4
-    iget-object p1, p0, Lk4;->a:[B
+    .line 41
+    .line 42
+    .line 43
+    iput-boolean v1, p0, Lk4;->c:Z
 
-    .line 5
-    .line 6
-    array-length p1, p1
-
-    .line 7
-    if-gt v0, p1, :cond_0
-
-    .line 8
-    .line 9
+    .line 44
+    .line 45
+    :cond_1
+    :goto_0
     return-void
 
-    .line 10
-    :cond_0
-    invoke-static {v0}, Ljava/lang/Integer;->highestOneBit(I)I
+    .line 46
+    :pswitch_0
+    check-cast v3, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
 
-    .line 11
-    .line 12
-    .line 13
-    move-result p1
+    .line 47
+    .line 48
+    iget-object v0, v3, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->Y:Ljava/lang/ref/WeakReference;
 
-    .line 14
-    shl-int/lit8 p1, p1, 0x1
+    .line 49
+    .line 50
+    if-eqz v0, :cond_3
 
-    .line 15
-    .line 16
-    new-array p1, p1, [B
+    .line 51
+    .line 52
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
-    .line 17
-    .line 18
-    iget-object v0, p0, Lk4;->a:[B
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v0
 
-    .line 19
-    .line 20
-    const/4 v1, 0x0
+    .line 56
+    if-nez v0, :cond_2
 
-    .line 21
-    array-length v2, v0
+    .line 57
+    .line 58
+    goto :goto_1
 
-    .line 22
-    invoke-static {v0, v1, p1, v1, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    .line 59
+    :cond_2
+    iput p1, p0, Lk4;->b:I
 
-    .line 23
-    .line 24
-    .line 25
-    iput-object p1, p0, Lk4;->a:[B
+    .line 60
+    .line 61
+    iget-boolean p1, p0, Lk4;->c:Z
 
-    .line 26
-    .line 27
+    .line 62
+    .line 63
+    if-nez p1, :cond_3
+
+    .line 64
+    .line 65
+    iget-object p1, v3, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->Y:Ljava/lang/ref/WeakReference;
+
+    .line 66
+    .line 67
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object p1
+
+    .line 71
+    check-cast p1, Landroid/view/View;
+
+    .line 72
+    .line 73
+    check-cast v2, Lj3;
+
+    .line 74
+    .line 75
+    invoke-virtual {p1, v2}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
+
+    .line 76
+    .line 77
+    .line 78
+    iput-boolean v1, p0, Lk4;->c:Z
+
+    .line 79
+    .line 80
+    :cond_3
+    :goto_1
     return-void
+
+    .line 81
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

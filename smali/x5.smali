@@ -1,263 +1,126 @@
 .class public final Lx5;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lye;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lq5;
+.implements Lad;
+
+
+# static fields
+.field public static final b:Lx5;
+
+.field public static final c:Lx5;
+
+.field public static final d:Lx5;
+
+.field public static final e:Lx5;
+
+.field public static final f:Lx5;
 
 
 # instance fields
-.field public final a:Ljava/lang/Class;
+.field public final synthetic a:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 24
+.method static synthetic constructor <clinit>()V
+    .locals 2
 
     .line 1
-    const-class v22, Lvc;
+    new-instance v0, Lx5;
 
     .line 2
     .line 3
-    const-class v23, Lwc;
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    const-class v1, Lic;
+    invoke-direct {v0, v1}, Lx5;-><init>(I)V
 
+    .line 5
     .line 6
     .line 7
-    const-class v2, Ltc;
+    sput-object v0, Lx5;->b:Lx5;
 
     .line 8
     .line 9
-    const-class v3, Lxc;
+    new-instance v0, Lx5;
 
     .line 10
     .line 11
-    const-class v4, Lyc;
+    const/4 v1, 0x1
 
     .line 12
-    .line 13
-    const-class v5, Lzc;
+    invoke-direct {v0, v1}, Lx5;-><init>(I)V
 
+    .line 13
     .line 14
     .line 15
-    const-class v6, Lad;
+    sput-object v0, Lx5;->c:Lx5;
 
     .line 16
     .line 17
-    const-class v7, Lbd;
+    new-instance v0, Lx5;
 
     .line 18
     .line 19
-    const-class v8, Lcd;
+    const/4 v1, 0x2
 
     .line 20
-    .line 21
-    const-class v9, Ldd;
+    invoke-direct {v0, v1}, Lx5;-><init>(I)V
 
+    .line 21
     .line 22
     .line 23
-    const-class v10, Led;
+    sput-object v0, Lx5;->d:Lx5;
 
     .line 24
     .line 25
-    const-class v11, Ljc;
+    new-instance v0, Lx5;
 
     .line 26
     .line 27
-    const-class v12, Lkc;
+    const/4 v1, 0x3
 
     .line 28
-    .line 29
-    const-class v13, Llc;
+    invoke-direct {v0, v1}, Lx5;-><init>(I)V
 
+    .line 29
     .line 30
     .line 31
-    const-class v14, Lmc;
+    sput-object v0, Lx5;->e:Lx5;
 
     .line 32
     .line 33
-    const-class v15, Lnc;
+    new-instance v0, Lx5;
 
     .line 34
     .line 35
-    const-class v16, Loc;
+    const/4 v1, 0x4
 
     .line 36
-    .line 37
-    const-class v17, Lpc;
+    invoke-direct {v0, v1}, Lx5;-><init>(I)V
 
+    .line 37
     .line 38
     .line 39
-    const-class v18, Lqc;
+    sput-object v0, Lx5;->f:Lx5;
 
     .line 40
     .line 41
-    const-class v19, Lrc;
-
-    .line 42
-    .line 43
-    const-class v20, Lsc;
-
-    .line 44
-    .line 45
-    const-class v21, Luc;
-
-    .line 46
-    .line 47
-    filled-new-array/range {v1 .. v23}, [Ljava/lang/Class;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object v0
-
-    .line 51
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v0
-
-    .line 55
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 56
-    .line 57
-    .line 58
-    new-instance v1, Ljava/util/ArrayList;
-
-    .line 59
-    .line 60
-    const/16 v2, 0xa
-
-    .line 61
-    .line 62
-    invoke-static {v0, v2}, Lf6;->w(Ljava/lang/Iterable;I)I
-
-    .line 63
-    .line 64
-    .line 65
-    move-result v2
-
-    .line 66
-    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 67
-    .line 68
-    .line 69
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object v0
-
-    .line 73
-    const/4 v2, 0x0
-
-    .line 74
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 75
-    .line 76
-    .line 77
-    move-result v3
-
-    .line 78
-    if-eqz v3, :cond_1
-
-    .line 79
-    .line 80
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object v3
-
-    .line 84
-    add-int/lit8 v4, v2, 0x1
-
-    .line 85
-    .line 86
-    if-ltz v2, :cond_0
-
-    .line 87
-    .line 88
-    check-cast v3, Ljava/lang/Class;
-
-    .line 89
-    .line 90
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 91
-    .line 92
-    .line 93
-    move-result-object v2
-
-    .line 94
-    new-instance v5, Lck;
-
-    .line 95
-    .line 96
-    invoke-direct {v5, v3, v2}, Lck;-><init>(Ljava/lang/Object;Ljava/io/Serializable;)V
-
-    .line 97
-    .line 98
-    .line 99
-    invoke-virtual {v1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 100
-    .line 101
-    .line 102
-    move v2, v4
-
-    .line 103
-    goto :goto_0
-
-    .line 104
-    :cond_0
-    new-instance v0, Ljava/lang/ArithmeticException;
-
-    .line 105
-    .line 106
-    const-string v1, "Index overflow has happened."
-
-    .line 107
-    .line 108
-    invoke-direct {v0, v1}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    .line 109
-    .line 110
-    .line 111
-    throw v0
-
-    .line 112
-    :cond_1
-    invoke-static {v1}, Ljg;->H(Ljava/util/ArrayList;)V
-
-    .line 113
-    .line 114
-    .line 115
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/Class;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lx5;->a:I
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lx5;->a:Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -265,143 +128,135 @@
 
 
 # virtual methods
-.method public final a()Ljava/lang/Class;
+.method public final c(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lx5;->a:Ljava/lang/Class;
+    iget p0, p0, Lx5;->a:I
 
     .line 2
     .line 3
-    return-object p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    instance-of v0, p1, Lx5;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lzf;->h(Lx5;)Ljava/lang/Class;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    check-cast p1, Lx5;
-
-    .line 10
-    .line 11
-    invoke-static {p1}, Lzf;->h(Lx5;)Ljava/lang/Class;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
-
-    .line 15
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p0
-
-    .line 19
-    if-eqz p0, :cond_0
-
-    .line 20
-    .line 21
-    const/4 p0, 0x1
-
-    .line 22
-    return p0
-
-    .line 23
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 24
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Lzf;->h(Lx5;)Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lx5;->a:Ljava/lang/Class;
+    check-cast p1, Ljava/lang/String;
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Ljava/lang/Class;->toString()Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 9
     .line 10
     .line 11
-    move-result-object p0
+    invoke-static {p1}, Lh8;->b(Ljava/lang/String;)Ljava/lang/String;
 
     .line 12
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 13
     .line 14
-    .line 15
-    const-string p0, " (Kotlin reflection is not available)"
-
-    .line 16
-    .line 17
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 21
-    .line 22
-    .line 23
     move-result-object p0
 
-    .line 24
+    .line 15
     return-object p0
+
+    .line 16
+    :pswitch_0
+    check-cast p1, Lcj;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {p1}, Lcj;->b()Lf8;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    return-object p0
+
+    .line 26
+    :pswitch_1
+    check-cast p1, Leb;
+
+    .line 27
+    .line 28
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {p1}, Leb;->b()Ly7;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p0
+
+    .line 35
+    return-object p0
+
+    .line 36
+    :pswitch_2
+    check-cast p1, Ly5;
+
+    .line 37
+    .line 38
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p1}, Ly5;->b()Lx7;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p0
+
+    .line 45
+    return-object p0
+
+    .line 46
+    :pswitch_3
+    check-cast p1, Ly5;
+
+    .line 47
+    .line 48
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p1}, Ly5;->b()Lx7;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p0
+
+    .line 55
+    iget-object p0, p0, Lx7;->a:Ljava/lang/String;
+
+    .line 56
+    .line 57
+    return-object p0
+
+    .line 58
+    nop
+
+    .line 59
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

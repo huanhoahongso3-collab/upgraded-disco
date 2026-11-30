@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/transformation/FabTransformationScrimBehavior;
 .super Lcom/google/android/material/transformation/ExpandableTransformationBehavior;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
@@ -9,9 +9,9 @@
 
 
 # instance fields
-.field public final c:Lvi;
+.field public final c:Lij;
 
-.field public final d:Lvi;
+.field public final d:Lij;
 
 
 # direct methods
@@ -24,7 +24,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lvi;
+    new-instance v0, Lij;
 
     .line 5
     .line 6
@@ -32,16 +32,16 @@
 
     .line 7
     .line 8
-    invoke-direct {v0, v1, v2}, Lvi;-><init>(J)V
+    invoke-direct {v0, v1, v2}, Lij;-><init>(J)V
 
     .line 9
     .line 10
     .line 11
-    iput-object v0, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->c:Lvi;
+    iput-object v0, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->c:Lij;
 
     .line 12
     .line 13
-    new-instance v0, Lvi;
+    new-instance v0, Lij;
 
     .line 14
     .line 15
@@ -49,12 +49,12 @@
 
     .line 16
     .line 17
-    invoke-direct {v0, v1, v2}, Lvi;-><init>(J)V
+    invoke-direct {v0, v1, v2}, Lij;-><init>(J)V
 
     .line 18
     .line 19
     .line 20
-    iput-object v0, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->d:Lvi;
+    iput-object v0, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->d:Lij;
 
     .line 21
     .line 22
@@ -68,22 +68,22 @@
     invoke-direct {p0, p1, p2}, Lcom/google/android/material/transformation/ExpandableTransformationBehavior;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 24
-    new-instance p1, Lvi;
+    new-instance p1, Lij;
 
     const-wide/16 v0, 0x4b
 
-    invoke-direct {p1, v0, v1}, Lvi;-><init>(J)V
+    invoke-direct {p1, v0, v1}, Lij;-><init>(J)V
 
-    iput-object p1, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->c:Lvi;
+    iput-object p1, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->c:Lij;
 
     .line 25
-    new-instance p1, Lvi;
+    new-instance p1, Lij;
 
     const-wide/16 v0, 0x0
 
-    invoke-direct {p1, v0, v1}, Lvi;-><init>(J)V
+    invoke-direct {p1, v0, v1}, Lij;-><init>(J)V
 
-    iput-object p1, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->d:Lvi;
+    iput-object p1, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->d:Lij;
 
     return-void
 .end method
@@ -101,7 +101,7 @@
     return p0
 .end method
 
-.method public final v(Lv6;Landroid/view/View;Landroid/view/MotionEvent;)Z
+.method public final v(Lz6;Landroid/view/View;Landroid/view/MotionEvent;)Z
     .locals 0
 
     .line 1
@@ -137,7 +137,7 @@
 
     .line 12
     .line 13
-    iget-object p0, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->c:Lvi;
+    iget-object p0, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->c:Lij;
 
     .line 14
     .line 15
@@ -145,7 +145,7 @@
 
     .line 16
     :cond_0
-    iget-object p0, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->d:Lvi;
+    iget-object p0, p0, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->d:Lij;
 
     .line 17
     .line 18
@@ -222,7 +222,7 @@
 
     .line 51
     :goto_1
-    invoke-virtual {p0, p4}, Lvi;->a(Landroid/animation/Animator;)V
+    invoke-virtual {p0, p4}, Lij;->a(Landroid/animation/Animator;)V
 
     .line 52
     .line 53
@@ -241,16 +241,16 @@
     .line 60
     .line 61
     .line 62
-    invoke-static {p0, p1}, Lzf;->q(Landroid/animation/AnimatorSet;Ljava/util/ArrayList;)V
+    invoke-static {p0, p1}, Lkb;->k(Landroid/animation/AnimatorSet;Ljava/util/ArrayList;)V
 
     .line 63
     .line 64
     .line 65
-    new-instance p1, Lqa;
+    new-instance p1, Lwa;
 
     .line 66
     .line 67
-    invoke-direct {p1, p2, p3}, Lqa;-><init>(Landroid/view/View;Z)V
+    invoke-direct {p1, p2, p3}, Lwa;-><init>(Landroid/view/View;Z)V
 
     .line 68
     .line 69

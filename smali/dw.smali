@@ -1,60 +1,175 @@
-.class public final Ldw;
-.super Lcw;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public abstract Ldw;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+
+# static fields
+.field public static final a:Ljava/lang/ThreadLocal;
+
+.field public static final b:Ljava/lang/ThreadLocal;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Lcw;-><init>()V
+    new-instance v0, Ljava/lang/ThreadLocal;
 
     .line 2
     .line 3
-    .line 4
-    return-void
-.end method
-
-.method public constructor <init>(Lpw;)V
-    .locals 0
-
-    .line 5
-    invoke-direct {p0, p1}, Lcw;-><init>(Lpw;)V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public c(ILhe;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lbw;->c:Landroid/view/WindowInsets$Builder;
-
-    .line 2
-    .line 3
-    invoke-static {p1}, Low;->a(I)I
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    move-result p1
+    sput-object v0, Ldw;->a:Ljava/lang/ThreadLocal;
 
     .line 7
-    invoke-virtual {p2}, Lhe;->d()Landroid/graphics/Insets;
+    .line 8
+    new-instance v0, Ljava/lang/ThreadLocal;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    sput-object v0, Ldw;->b:Ljava/lang/ThreadLocal;
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public static a(Lz6;Landroid/view/View;Landroid/graphics/Matrix;)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    instance-of v1, v0, Landroid/view/View;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
 
     .line 8
     .line 9
-    .line 10
-    move-result-object p2
+    if-eq v0, p0, :cond_0
 
+    .line 10
     .line 11
-    invoke-static {p0, p1, p2}, Lb0;->p(Landroid/view/WindowInsets$Builder;ILandroid/graphics/Insets;)V
+    check-cast v0, Landroid/view/View;
 
     .line 12
     .line 13
+    invoke-static {p0, v0, p2}, Ldw;->a(Lz6;Landroid/view/View;Landroid/graphics/Matrix;)V
+
     .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p0
+
+    .line 20
+    neg-int p0, p0
+
+    .line 21
+    int-to-float p0, p0
+
+    .line 22
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    neg-int v0, v0
+
+    .line 27
+    int-to-float v0, v0
+
+    .line 28
+    invoke-virtual {p2, p0, v0}, Landroid/graphics/Matrix;->preTranslate(FF)Z
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_0
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    int-to-float p0, p0
+
+    .line 36
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v0
+
+    .line 40
+    int-to-float v0, v0
+
+    .line 41
+    invoke-virtual {p2, p0, v0}, Landroid/graphics/Matrix;->preTranslate(FF)Z
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {p1}, Landroid/view/View;->getMatrix()Landroid/graphics/Matrix;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p0
+
+    .line 48
+    invoke-virtual {p0}, Landroid/graphics/Matrix;->isIdentity()Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result p0
+
+    .line 52
+    if-nez p0, :cond_1
+
+    .line 53
+    .line 54
+    invoke-virtual {p1}, Landroid/view/View;->getMatrix()Landroid/graphics/Matrix;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p0
+
+    .line 58
+    invoke-virtual {p2, p0}, Landroid/graphics/Matrix;->preConcat(Landroid/graphics/Matrix;)Z
+
+    .line 59
+    .line 60
+    .line 61
+    :cond_1
     return-void
 .end method

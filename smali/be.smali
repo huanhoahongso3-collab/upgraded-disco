@@ -1,126 +1,234 @@
 .class public final Lbe;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
-# interfaces
-.implements Ljava/lang/Iterable;
-.implements Lpe;
+
+# static fields
+.field public static final d:Lbe;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:Z
 
-.field public final b:Ljava/lang/Object;
+.field public final b:Lzd;
+
+.field public final c:Lae;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iput p1, p0, Lbe;->a:I
+    new-instance v0, Lbe;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lbe;->b:Ljava/lang/Object;
+    sget-object v1, Lzd;->c:Lzd;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v2, Lae;->a:Lae;
 
     .line 6
     .line 7
+    const/4 v3, 0x0
+
     .line 8
+    invoke-direct {v0, v3, v1, v2}, Lbe;-><init>(ZLzd;Lae;)V
+
+    .line 9
+    .line 10
+    .line 11
+    sput-object v0, Lbe;->d:Lbe;
+
+    .line 12
+    .line 13
+    new-instance v0, Lbe;
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v0, v3, v1, v2}, Lbe;-><init>(ZLzd;Lae;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public constructor <init>(ZLzd;Lae;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-boolean p1, p0, Lbe;->a:Z
+
+    .line 11
+    .line 12
+    iput-object p2, p0, Lbe;->b:Lzd;
+
+    .line 13
+    .line 14
+    iput-object p3, p0, Lbe;->c:Lae;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final iterator()Ljava/util/Iterator;
-    .locals 1
+.method public final toString()Ljava/lang/String;
+    .locals 4
 
     .line 1
-    iget v0, p0, Lbe;->a:I
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lbe;->b:Ljava/lang/Object;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    const-string v1, "HexFormat(\n    upperCase = "
+
     .line 7
     .line 8
-    new-instance v0, Lh;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 9
     .line 10
-    check-cast p0, Lrp;
-
     .line 11
-    .line 12
-    invoke-direct {v0, p0}, Lh;-><init>(Lrp;)V
+    iget-boolean v1, p0, Lbe;->a:Z
 
+    .line 12
     .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
     .line 14
     .line 15
-    return-object v0
-
     .line 16
-    :pswitch_0
-    check-cast p0, Lk1;
+    const-string v1, ",\n    bytes = BytesHexFormat(\n"
 
     .line 17
     .line 18
-    new-instance v0, Lp7;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 19
     .line 20
-    invoke-direct {v0, p0}, Lp7;-><init>(Lk1;)V
-
     .line 21
+    iget-object v1, p0, Lbe;->b:Lzd;
+
     .line 22
     .line 23
-    return-object v0
+    const-string v2, "        "
 
     .line 24
-    :pswitch_1
-    new-instance v0, Lh;
-
     .line 25
-    .line 26
-    check-cast p0, Le3;
+    invoke-virtual {v1, v0, v2}, Lzd;->a(Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
+    .line 26
     .line 27
     .line 28
-    invoke-virtual {p0}, Le3;->a()Ljava/lang/Object;
+    const/16 v1, 0xa
 
     .line 29
     .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
     .line 31
-    move-result-object p0
-
     .line 32
-    check-cast p0, Ljava/util/Iterator;
-
     .line 33
-    .line 34
-    invoke-direct {v0, p0}, Lh;-><init>(Ljava/util/Iterator;)V
+    const-string v3, "    ),"
 
+    .line 34
     .line 35
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 36
     .line 37
-    return-object v0
-
     .line 38
-    nop
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 39
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 40
+    .line 41
+    const-string v3, "    number = NumberHexFormat("
+
+    .line 42
+    .line 43
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 47
+    .line 48
+    .line 49
+    iget-object p0, p0, Lbe;->c:Lae;
+
+    .line 50
+    .line 51
+    invoke-virtual {p0, v0, v2}, Lae;->a(Ljava/lang/StringBuilder;Ljava/lang/String;)V
+
+    .line 52
+    .line 53
+    .line 54
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 55
+    .line 56
+    .line 57
+    const-string p0, "    )"
+
+    .line 58
+    .line 59
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 63
+    .line 64
+    .line 65
+    const-string p0, ")"
+
+    .line 66
+    .line 67
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 68
+    .line 69
+    .line 70
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object p0
+
+    .line 74
+    return-object p0
 .end method

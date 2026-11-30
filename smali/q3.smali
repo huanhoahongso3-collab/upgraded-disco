@@ -1,32 +1,29 @@
-.class public final Lq3;
-.super Landroid/graphics/drawable/Drawable$ConstantState;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public abstract Lq3;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+# interfaces
+.implements Lvi;
 
 
 # instance fields
-.field public final synthetic a:Lr3;
+.field public a:Landroid/content/Context;
 
+.field public b:Landroid/content/Context;
 
-# direct methods
-.method public constructor <init>(Lr3;)V
-    .locals 0
+.field public c:Lki;
 
-    .line 1
-    iput-object p1, p0, Lq3;->a:Lr3;
+.field public d:Landroid/view/LayoutInflater;
 
-    .line 2
-    .line 3
-    invoke-direct {p0}, Landroid/graphics/drawable/Drawable$ConstantState;-><init>()V
+.field public e:Lui;
 
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public f:I
+
+.field public g:Landroidx/appcompat/widget/b;
 
 
 # virtual methods
-.method public final getChangingConfigurations()I
+.method public final c(Lmi;)Z
     .locals 0
 
     .line 1
@@ -36,13 +33,12 @@
     return p0
 .end method
 
-.method public final newDrawable()Landroid/graphics/drawable/Drawable;
+.method public final e(Lmi;)Z
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lq3;->a:Lr3;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    return-object p0
+    return p0
 .end method

@@ -1,138 +1,171 @@
 .class public final Lsv;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Ljava/lang/Iterable;
-.implements Lpe;
+.implements Landroid/view/View$OnApplyWindowInsetsListener;
 
 
 # instance fields
-.field public final a:Ljava/util/WeakHashMap;
+.field public a:Lsx;
 
-.field public final b:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Lyj;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Landroid/view/View;Lyj;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lsv;->b:Landroid/view/View;
 
     .line 2
     .line 3
+    iput-object p2, p0, Lsv;->c:Lyj;
+
     .line 4
-    new-instance v0, Ljava/util/WeakHashMap;
-
     .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/util/WeakHashMap;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
+    const/4 p1, 0x0
+
     .line 9
-    iput-object v0, p0, Lsv;->a:Ljava/util/WeakHashMap;
+    iput-object p1, p0, Lsv;->a:Lsx;
 
     .line 10
     .line 11
-    new-instance v0, Ljava/util/concurrent/locks/ReentrantReadWriteLock;
-
-    .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/util/concurrent/locks/ReentrantReadWriteLock;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object v0, p0, Lsv;->b:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final iterator()Ljava/util/Iterator;
-    .locals 2
+.method public onApplyWindowInsets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Lsv;->b:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
+    invoke-static {p2, p1}, Lsx;->f(Landroid/view/WindowInsets;Landroid/view/View;)Lsx;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantReadWriteLock;->readLock()Ljava/util/concurrent/locks/ReentrantReadWriteLock$ReadLock;
-
     .line 4
-    .line 5
-    .line 6
     move-result-object v0
 
+    .line 5
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 6
     .line 7
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v2, p0, Lsv;->c:Lyj;
 
     .line 8
     .line 9
-    .line 10
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->lock()V
+    const/16 v3, 0x1e
 
+    .line 10
     .line 11
+    if-ge v1, v3, :cond_0
+
     .line 12
     .line 13
-    :try_start_0
-    new-instance v1, Ljava/util/ArrayList;
+    iget-object v4, p0, Lsv;->b:Landroid/view/View;
 
     .line 14
     .line 15
-    iget-object p0, p0, Lsv;->a:Ljava/util/WeakHashMap;
+    invoke-static {p2, v4}, Ltv;->a(Landroid/view/WindowInsets;Landroid/view/View;)V
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Ljava/util/WeakHashMap;->entrySet()Ljava/util/Set;
-
     .line 18
+    iget-object p2, p0, Lsv;->a:Lsx;
+
     .line 19
     .line 20
-    move-result-object p0
+    invoke-virtual {v0, p2}, Lsx;->equals(Ljava/lang/Object;)Z
 
     .line 21
-    invoke-direct {v1, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 22
     .line 23
+    move-result p2
+
     .line 24
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    if-eqz p2, :cond_0
 
     .line 25
     .line 26
-    .line 27
-    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-interface {v2, p1, v0}, Lyj;->g(Landroid/view/View;Lsx;)Lsx;
 
+    .line 27
     .line 28
     .line 29
-    .line 30
     move-result-object p0
 
-    .line 31
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 30
+    invoke-virtual {p0}, Lsx;->e()Landroid/view/WindowInsets;
 
+    .line 31
     .line 32
     .line 33
+    move-result-object p0
+
     .line 34
     return-object p0
 
     .line 35
-    :catchall_0
-    move-exception p0
+    :cond_0
+    iput-object v0, p0, Lsv;->a:Lsx;
 
     .line 36
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
-
     .line 37
+    invoke-interface {v2, p1, v0}, Lyj;->g(Landroid/view/View;Lsx;)Lsx;
+
     .line 38
     .line 39
-    throw p0
+    .line 40
+    move-result-object p0
+
+    .line 41
+    if-lt v1, v3, :cond_1
+
+    .line 42
+    .line 43
+    invoke-virtual {p0}, Lsx;->e()Landroid/view/WindowInsets;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p0
+
+    .line 47
+    return-object p0
+
+    .line 48
+    :cond_1
+    sget-object p2, Law;->a:Ljava/lang/reflect/Field;
+
+    .line 49
+    .line 50
+    invoke-static {p1}, Lrv;->a(Landroid/view/View;)V
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-virtual {p0}, Lsx;->e()Landroid/view/WindowInsets;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p0
+
+    .line 57
+    return-object p0
 .end method

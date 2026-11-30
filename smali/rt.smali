@@ -1,100 +1,89 @@
-.class public final Lrt;
-.super Lrk;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public abstract Lrt;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# instance fields
-.field public a:[B
-
-.field public b:I
-
-
-# virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lrt;->a:[B
-
-    .line 2
-    .line 3
-    iget p0, p0, Lrt;->b:I
-
-    .line 4
-    .line 5
-    invoke-static {v0, p0}, Ljava/util/Arrays;->copyOf([BI)[B
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    new-instance v0, Lqt;
-
-    .line 10
-    .line 11
-    invoke-direct {v0, p0}, Lqt;-><init>([B)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-object v0
-.end method
-
-.method public final b()I
+# direct methods
+.method public static a(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
     .locals 0
 
     .line 1
-    iget p0, p0, Lrt;->b:I
+    invoke-virtual {p0}, Landroid/view/View;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
 
     .line 2
     .line 3
-    return p0
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method
 
-.method public final c(I)V
+.method public static b(Ljava/lang/Runnable;)Landroid/window/OnBackInvokedCallback;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lrt;->a:[B
+    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 2
     .line 3
-    array-length v1, v0
-
     .line 4
-    if-ge v1, p1, :cond_1
+    new-instance v0, Lch;
 
     .line 5
     .line 6
-    array-length v1, v0
+    const/4 v1, 0x1
 
     .line 7
-    mul-int/lit8 v1, v1, 0x2
+    invoke-direct {v0, v1, p0}, Lch;-><init>(ILjava/lang/Object;)V
 
     .line 8
     .line 9
-    if-ge p1, v1, :cond_0
+    .line 10
+    return-object v0
+.end method
 
+.method public static c(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
+
+    .line 2
+    .line 3
+    const v0, 0xf4240
+
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Landroid/window/OnBackInvokedCallback;
+
+    .line 7
+    .line 8
+    invoke-interface {p0, v0, p1}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
+
+    .line 9
     .line 10
     .line 11
-    move p1, v1
+    return-void
+.end method
 
-    .line 12
-    :cond_0
-    invoke-static {v0, p1}, Ljava/util/Arrays;->copyOf([BI)[B
+.method public static d(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
 
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
+    .line 1
+    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
 
-    .line 16
-    iput-object p1, p0, Lrt;->a:[B
+    .line 2
+    .line 3
+    check-cast p1, Landroid/window/OnBackInvokedCallback;
 
-    .line 17
-    .line 18
-    :cond_1
+    .line 4
+    .line 5
+    invoke-interface {p0, p1}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
+
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method

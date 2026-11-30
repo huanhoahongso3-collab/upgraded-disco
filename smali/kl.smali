@@ -1,17 +1,11 @@
-.class public interface abstract annotation Lkl;
+.class public interface abstract Lkl;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Ljava/lang/annotation/Annotation;
-
-
-# annotations
-.annotation runtime Ljava/lang/annotation/Retention;
-    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
-.end annotation
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # virtual methods
-.method public abstract type()Lgl;
+.method public abstract j()V
+.end method
+
+.method public abstract l(ILjava/lang/Object;)V
 .end method

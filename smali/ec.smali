@@ -1,25 +1,47 @@
 .class public final Lec;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+
+# static fields
+.field public static final d:Lc9;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final a:Lj9;
 
-.field public final b:I
+.field public b:I
 
-.field public final c:Z
-
-.field public final d:Ljava/lang/String;
-
-.field public final e:I
-
-.field public final f:I
+.field public final c:Lo7;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;IZLjava/lang/String;II)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lc9;
+
+    .line 2
+    .line 3
+    const/16 v1, 0xb
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lc9;-><init>(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lec;->d:Lc9;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Lj9;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -27,27 +49,27 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lec;->a:Ljava/lang/String;
+    const/4 v0, 0x0
 
     .line 5
+    iput v0, p0, Lec;->b:I
+
     .line 6
-    iput p2, p0, Lec;->b:I
-
     .line 7
+    new-instance v0, Lo7;
+
     .line 8
-    iput-boolean p3, p0, Lec;->c:Z
-
     .line 9
-    .line 10
-    iput-object p4, p0, Lec;->d:Ljava/lang/String;
+    invoke-direct {v0}, Lo7;-><init>()V
 
+    .line 10
     .line 11
     .line 12
-    iput p5, p0, Lec;->e:I
+    iput-object v0, p0, Lec;->c:Lo7;
 
     .line 13
     .line 14
-    iput p6, p0, Lec;->f:I
+    iput-object p1, p0, Lec;->a:Lj9;
 
     .line 15
     .line 16

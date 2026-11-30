@@ -1,20 +1,209 @@
-.class public final synthetic Lcg;
+.class public Lcg;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Ltc;
+.implements Lfr;
+
+
+# static fields
+.field public static final A:Ljava/lang/reflect/Method;
+
+.field public static final z:Ljava/lang/reflect/Method;
 
 
 # instance fields
-.field public final synthetic a:Le/va;
+.field public final a:Landroid/content/Context;
 
-.field public final synthetic b:Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;
+.field public b:Landroid/widget/ListAdapter;
+
+.field public c:Lw8;
+
+.field public final d:I
+
+.field public e:I
+
+.field public f:I
+
+.field public g:I
+
+.field public final h:I
+
+.field public i:Z
+
+.field public j:Z
+
+.field public k:Z
+
+.field public l:I
+
+.field public final m:I
+
+.field public n:Li7;
+
+.field public o:Landroid/view/View;
+
+.field public p:Lni;
+
+.field public final q:Lzf;
+
+.field public final r:Lbg;
+
+.field public final s:Lag;
+
+.field public final t:Lzf;
+
+.field public final u:Landroid/os/Handler;
+
+.field public final v:Landroid/graphics/Rect;
+
+.field public w:Landroid/graphics/Rect;
+
+.field public x:Z
+
+.field public final y:Lf2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Le/va;Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 7
+
+    .line 1
+    const-string v0, "ListPopupWindow"
+
+    .line 2
+    .line 3
+    const-class v1, Landroid/widget/PopupWindow;
+
+    .line 4
+    .line 5
+    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 6
+    .line 7
+    const/16 v3, 0x1c
+
+    .line 8
+    .line 9
+    if-gt v2, v3, :cond_0
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    const/4 v3, 0x1
+
+    .line 13
+    :try_start_0
+    const-string v4, "setClipToScreenEnabled"
+
+    .line 14
+    .line 15
+    new-array v5, v3, [Ljava/lang/Class;
+
+    .line 16
+    .line 17
+    sget-object v6, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    .line 18
+    .line 19
+    aput-object v6, v5, v2
+
+    .line 20
+    .line 21
+    invoke-virtual {v1, v4, v5}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v4
+
+    .line 25
+    sput-object v4, Lcg;->z:Ljava/lang/reflect/Method;
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 26
+    .line 27
+    goto :goto_0
+
+    .line 28
+    :catch_0
+    const-string v4, "Could not find method setClipToScreenEnabled() on PopupWindow. Oh well."
+
+    .line 29
+    .line 30
+    invoke-static {v0, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 31
+    .line 32
+    .line 33
+    :goto_0
+    :try_start_1
+    const-string v4, "setEpicenterBounds"
+
+    .line 34
+    .line 35
+    new-array v3, v3, [Ljava/lang/Class;
+
+    .line 36
+    .line 37
+    const-class v5, Landroid/graphics/Rect;
+
+    .line 38
+    .line 39
+    aput-object v5, v3, v2
+
+    .line 40
+    .line 41
+    invoke-virtual {v1, v4, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v1
+
+    .line 45
+    sput-object v1, Lcg;->A:Ljava/lang/reflect/Method;
+    :try_end_1
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 46
+    .line 47
+    goto :goto_1
+
+    .line 48
+    :catch_1
+    const-string v1, "Could not find method setEpicenterBounds(Rect) on PopupWindow. Oh well."
+
+    .line 49
+    .line 50
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 51
+    .line 52
+    .line 53
+    :cond_0
+    :goto_1
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 2
+
+    const v0, 0x7f04032f
+
+    const/4 v1, 0x0
+
+    .line 153
+    invoke-direct {p0, p1, p2, v0, v1}, Lcg;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 4
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -22,999 +211,1484 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcg;->a:Le/va;
+    const/4 v0, -0x2
 
     .line 5
-    .line 6
-    iput-object p2, p0, Lcg;->b:Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;
+    iput v0, p0, Lcg;->d:I
 
+    .line 6
     .line 7
+    iput v0, p0, Lcg;->e:I
+
     .line 8
+    .line 9
+    const/16 v0, 0x3ea
+
+    .line 10
+    .line 11
+    iput v0, p0, Lcg;->h:I
+
+    .line 12
+    .line 13
+    const/4 v0, 0x0
+
+    .line 14
+    iput v0, p0, Lcg;->l:I
+
+    .line 15
+    .line 16
+    const v1, 0x7fffffff
+
+    .line 17
+    .line 18
+    .line 19
+    iput v1, p0, Lcg;->m:I
+
+    .line 20
+    .line 21
+    new-instance v1, Lzf;
+
+    .line 22
+    .line 23
+    const/4 v2, 0x1
+
+    .line 24
+    invoke-direct {v1, p0, v2}, Lzf;-><init>(Lcg;I)V
+
+    .line 25
+    .line 26
+    .line 27
+    iput-object v1, p0, Lcg;->q:Lzf;
+
+    .line 28
+    .line 29
+    new-instance v1, Lbg;
+
+    .line 30
+    .line 31
+    invoke-direct {v1, p0}, Lbg;-><init>(Lcg;)V
+
+    .line 32
+    .line 33
+    .line 34
+    iput-object v1, p0, Lcg;->r:Lbg;
+
+    .line 35
+    .line 36
+    new-instance v1, Lag;
+
+    .line 37
+    .line 38
+    invoke-direct {v1, p0}, Lag;-><init>(Lcg;)V
+
+    .line 39
+    .line 40
+    .line 41
+    iput-object v1, p0, Lcg;->s:Lag;
+
+    .line 42
+    .line 43
+    new-instance v1, Lzf;
+
+    .line 44
+    .line 45
+    invoke-direct {v1, p0, v0}, Lzf;-><init>(Lcg;I)V
+
+    .line 46
+    .line 47
+    .line 48
+    iput-object v1, p0, Lcg;->t:Lzf;
+
+    .line 49
+    .line 50
+    new-instance v1, Landroid/graphics/Rect;
+
+    .line 51
+    .line 52
+    invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
+
+    .line 53
+    .line 54
+    .line 55
+    iput-object v1, p0, Lcg;->v:Landroid/graphics/Rect;
+
+    .line 56
+    .line 57
+    iput-object p1, p0, Lcg;->a:Landroid/content/Context;
+
+    .line 58
+    .line 59
+    new-instance v1, Landroid/os/Handler;
+
+    .line 60
+    .line 61
+    invoke-virtual {p1}, Landroid/content/Context;->getMainLooper()Landroid/os/Looper;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v3
+
+    .line 65
+    invoke-direct {v1, v3}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 66
+    .line 67
+    .line 68
+    iput-object v1, p0, Lcg;->u:Landroid/os/Handler;
+
+    .line 69
+    .line 70
+    sget-object v1, Lim;->k:[I
+
+    .line 71
+    .line 72
+    invoke-virtual {p1, p2, v1, p3, p4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object v1
+
+    .line 76
+    invoke-virtual {v1, v0, v0}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+
+    .line 77
+    .line 78
+    .line 79
+    move-result v3
+
+    .line 80
+    iput v3, p0, Lcg;->f:I
+
+    .line 81
+    .line 82
+    invoke-virtual {v1, v2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+
+    .line 83
+    .line 84
+    .line 85
+    move-result v3
+
+    .line 86
+    iput v3, p0, Lcg;->g:I
+
+    .line 87
+    .line 88
+    if-eqz v3, :cond_0
+
+    .line 89
+    .line 90
+    iput-boolean v2, p0, Lcg;->i:Z
+
+    .line 91
+    .line 92
+    :cond_0
+    invoke-virtual {v1}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 93
+    .line 94
+    .line 95
+    new-instance v1, Lf2;
+
+    .line 96
+    .line 97
+    invoke-direct {v1, p1, p2, p3, p4}, Landroid/widget/PopupWindow;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    .line 98
+    .line 99
+    .line 100
+    sget-object v3, Lim;->o:[I
+
+    .line 101
+    .line 102
+    invoke-virtual {p1, p2, v3, p3, p4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-object p2
+
+    .line 106
+    const/4 p3, 0x2
+
+    .line 107
+    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    .line 108
+    .line 109
+    .line 110
+    move-result p4
+
+    .line 111
+    if-eqz p4, :cond_1
+
+    .line 112
+    .line 113
+    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    .line 114
+    .line 115
+    .line 116
+    move-result p3
+
+    .line 117
+    invoke-virtual {v1, p3}, Landroid/widget/PopupWindow;->setOverlapAnchor(Z)V
+
+    .line 118
+    .line 119
+    .line 120
+    :cond_1
+    invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    .line 121
+    .line 122
+    .line 123
+    move-result p3
+
+    .line 124
+    if-eqz p3, :cond_2
+
+    .line 125
+    .line 126
+    invoke-virtual {p2, v0, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    .line 127
+    .line 128
+    .line 129
+    move-result p3
+
+    .line 130
+    if-eqz p3, :cond_2
+
+    .line 131
+    .line 132
+    invoke-static {p1, p3}, Lmb;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    .line 133
+    .line 134
+    .line 135
+    move-result-object p1
+
+    .line 136
+    goto :goto_0
+
+    .line 137
+    :cond_2
+    invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    .line 138
+    .line 139
+    .line 140
+    move-result-object p1
+
+    .line 141
+    :goto_0
+    invoke-virtual {v1, p1}, Landroid/widget/PopupWindow;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 142
+    .line 143
+    .line 144
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 145
+    .line 146
+    .line 147
+    iput-object v1, p0, Lcg;->y:Lf2;
+
+    .line 148
+    .line 149
+    invoke-virtual {v1, v2}, Landroid/widget/PopupWindow;->setInputMethodMode(I)V
+
+    .line 150
+    .line 151
+    .line 152
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 10
+.method public a(Landroid/content/Context;Z)Lw8;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lcg;->b:Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;
+    new-instance p0, Lw8;
 
     .line 2
     .line 3
-    check-cast p1, Landroid/app/Application;
+    invoke-direct {p0, p1, p2}, Lw8;-><init>(Landroid/content/Context;Z)V
 
     .line 4
     .line 5
-    const-string v1, "enable_web_playback"
+    .line 6
+    return-object p0
+.end method
+
+.method public final b()V
+    .locals 13
+
+    .line 1
+    iget-object v0, p0, Lcg;->c:Lw8;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcg;->a:Landroid/content/Context;
+
+    .line 4
+    .line 5
+    const/4 v2, 0x1
 
     .line 6
-    .line 7
-    iget-object p0, p0, Lcg;->a:Le/va;
+    iget-object v3, p0, Lcg;->y:Lf2;
 
+    .line 7
     .line 8
+    const/4 v4, 0x0
+
     .line 9
-    iput-object p1, p0, Le/va;->b:Landroid/app/Application;
+    if-nez v0, :cond_0
 
     .line 10
     .line 11
-    const-string v2, "spotify_prefs"
+    iget-boolean v0, p0, Lcg;->x:Z
 
     .line 12
     .line 13
-    const/4 v3, 0x0
+    xor-int/2addr v0, v2
 
     .line 14
-    invoke-virtual {p1, v2, v3}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    invoke-virtual {p0, v1, v0}, Lcg;->a(Landroid/content/Context;Z)Lw8;
 
     .line 15
     .line 16
     .line 17
-    move-result-object v2
+    move-result-object v0
 
     .line 18
-    :try_start_0
-    iget-object v4, v0, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->classLoader:Ljava/lang/ClassLoader;
+    iput-object v0, p0, Lcg;->c:Lw8;
 
     .line 19
     .line 20
-    const-string v5, "app.revanced.extension.shared.Utils"
+    iget-object v5, p0, Lcg;->b:Landroid/widget/ListAdapter;
 
     .line 21
     .line 22
-    invoke-virtual {v4, v5}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-virtual {v0, v5}, Landroid/widget/AbsListView;->setAdapter(Landroid/widget/ListAdapter;)V
 
     .line 23
     .line 24
     .line 25
-    move-result-object v4
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iget-object v0, p0, Lcg;->c:Lw8;
 
     .line 26
-    goto :goto_0
-
     .line 27
-    :catchall_0
-    move-exception v4
+    iget-object v5, p0, Lcg;->p:Lni;
 
     .line 28
-    new-instance v5, Lmn;
-
     .line 29
-    .line 30
-    invoke-direct {v5, v4}, Lmn;-><init>(Ljava/lang/Throwable;)V
+    invoke-virtual {v0, v5}, Landroid/widget/AdapterView;->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V
 
+    .line 30
     .line 31
     .line 32
-    .line 33
-    move-object v4, v5
+    iget-object v0, p0, Lcg;->c:Lw8;
 
+    .line 33
     .line 34
-    :goto_0
-    instance-of v4, v4, Lmn;
+    invoke-virtual {v0, v2}, Landroid/view/View;->setFocusable(Z)V
 
     .line 35
     .line 36
-    if-eqz v4, :cond_8
-
     .line 37
+    iget-object v0, p0, Lcg;->c:Lw8;
+
     .line 38
-    :try_start_1
-    iget-object v4, v0, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->classLoader:Ljava/lang/ClassLoader;
-
     .line 39
-    .line 40
-    const-string v5, "app.revanced.extension.shared.utils.Utils"
+    invoke-virtual {v0, v2}, Landroid/view/View;->setFocusableInTouchMode(Z)V
 
+    .line 40
     .line 41
     .line 42
-    invoke-virtual {v4, v5}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+    iget-object v0, p0, Lcg;->c:Lw8;
 
     .line 43
     .line 44
-    .line 45
-    move-result-object v4
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    new-instance v5, Lwf;
 
+    .line 45
     .line 46
-    goto :goto_1
+    invoke-direct {v5, v4, p0}, Lwf;-><init>(ILjava/lang/Object;)V
 
     .line 47
-    :catchall_1
-    move-exception v4
-
     .line 48
-    new-instance v5, Lmn;
-
     .line 49
-    .line 50
-    invoke-direct {v5, v4}, Lmn;-><init>(Ljava/lang/Throwable;)V
+    invoke-virtual {v0, v5}, Landroid/widget/AdapterView;->setOnItemSelectedListener(Landroid/widget/AdapterView$OnItemSelectedListener;)V
 
+    .line 50
     .line 51
     .line 52
-    .line 53
-    move-object v4, v5
+    iget-object v0, p0, Lcg;->c:Lw8;
 
+    .line 53
     .line 54
-    :goto_1
-    instance-of v4, v4, Lmn;
+    iget-object v5, p0, Lcg;->s:Lag;
 
     .line 55
     .line 56
-    if-eqz v4, :cond_8
+    invoke-virtual {v0, v5}, Landroid/widget/AbsListView;->setOnScrollListener(Landroid/widget/AbsListView$OnScrollListener;)V
 
     .line 57
     .line 58
-    :try_start_2
-    iget-object v4, v0, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->classLoader:Ljava/lang/ClassLoader;
-
     .line 59
+    iget-object v0, p0, Lcg;->c:Lw8;
+
     .line 60
-    const-string v5, "app.revanced.integrations.shared.Utils"
-
     .line 61
-    .line 62
-    invoke-virtual {v4, v5}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-virtual {v3, v0}, Landroid/widget/PopupWindow;->setContentView(Landroid/view/View;)V
 
+    .line 62
     .line 63
     .line 64
+    goto :goto_0
+
     .line 65
-    move-result-object v4
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+    :cond_0
+    invoke-virtual {v3}, Landroid/widget/PopupWindow;->getContentView()Landroid/view/View;
 
     .line 66
-    goto :goto_2
-
     .line 67
-    :catchall_2
-    move-exception v4
-
     .line 68
-    new-instance v5, Lmn;
+    move-result-object v0
 
     .line 69
-    .line 70
-    invoke-direct {v5, v4}, Lmn;-><init>(Ljava/lang/Throwable;)V
+    check-cast v0, Landroid/view/ViewGroup;
 
+    .line 70
     .line 71
+    :goto_0
+    invoke-virtual {v3}, Landroid/widget/PopupWindow;->getBackground()Landroid/graphics/drawable/Drawable;
+
     .line 72
     .line 73
-    move-object v4, v5
-
     .line 74
-    :goto_2
-    instance-of v4, v4, Lmn;
+    move-result-object v0
 
     .line 75
+    iget-object v5, p0, Lcg;->v:Landroid/graphics/Rect;
+
     .line 76
-    if-eqz v4, :cond_8
-
     .line 77
+    if-eqz v0, :cond_1
+
     .line 78
-    :try_start_3
-    iget-object v4, v0, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->classLoader:Ljava/lang/ClassLoader;
-
     .line 79
-    .line 80
-    const-string v5, "app.revanced.integrations.shared.utils.Utils"
+    invoke-virtual {v0, v5}, Landroid/graphics/drawable/Drawable;->getPadding(Landroid/graphics/Rect;)Z
 
+    .line 80
     .line 81
     .line 82
-    invoke-virtual {v4, v5}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+    iget v0, v5, Landroid/graphics/Rect;->top:I
 
     .line 83
     .line 84
-    .line 85
-    move-result-object v4
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_3
+    iget v6, v5, Landroid/graphics/Rect;->bottom:I
 
+    .line 85
     .line 86
-    goto :goto_3
+    add-int/2addr v6, v0
 
     .line 87
-    :catchall_3
-    move-exception v4
+    iget-boolean v7, p0, Lcg;->i:Z
 
     .line 88
-    new-instance v5, Lmn;
-
     .line 89
+    if-nez v7, :cond_2
+
     .line 90
-    invoke-direct {v5, v4}, Lmn;-><init>(Ljava/lang/Throwable;)V
-
     .line 91
-    .line 92
-    .line 93
-    move-object v4, v5
+    neg-int v0, v0
 
+    .line 92
+    iput v0, p0, Lcg;->g:I
+
+    .line 93
     .line 94
-    :goto_3
-    instance-of v4, v4, Lmn;
+    goto :goto_1
 
     .line 95
-    .line 96
-    if-nez v4, :cond_0
+    :cond_1
+    invoke-virtual {v5}, Landroid/graphics/Rect;->setEmpty()V
 
+    .line 96
     .line 97
     .line 98
-    goto/16 :goto_b
+    move v6, v4
 
     .line 99
-    .line 100
-    :cond_0
-    const-string v4, "dhpOS Sportify Web Revanced is initializing, please wait..."
+    :cond_2
+    :goto_1
+    invoke-virtual {v3}, Landroid/widget/PopupWindow;->getInputMethodMode()I
 
+    .line 100
     .line 101
     .line 102
-    invoke-static {v4}, Leb;->w(Ljava/lang/String;)V
+    move-result v0
 
     .line 103
-    .line 104
-    .line 105
-    :try_start_4
-    invoke-interface {v2, v1, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    const/4 v7, 0x2
 
+    .line 104
+    if-ne v0, v7, :cond_3
+
+    .line 105
     .line 106
+    move v0, v2
+
     .line 107
+    goto :goto_2
+
     .line 108
-    move-result v4
+    :cond_3
+    move v0, v4
 
     .line 109
-    if-eqz v4, :cond_1
+    :goto_2
+    iget-object v8, p0, Lcg;->o:Landroid/view/View;
 
     .line 110
     .line 111
-    const-string v4, "android.media.session.MediaSession"
+    iget v9, p0, Lcg;->g:I
 
     .line 112
     .line 113
-    iget-object v5, v0, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->classLoader:Ljava/lang/ClassLoader;
+    invoke-static {v3, v8, v9, v0}, Lxf;->a(Landroid/widget/PopupWindow;Landroid/view/View;IZ)I
 
     .line 114
     .line 115
-    const-string v6, "setPlaybackToRemote"
-
     .line 116
+    move-result v0
+
     .line 117
-    const-string v7, "android.media.VolumeProvider"
+    iget v8, p0, Lcg;->d:I
 
     .line 118
     .line 119
-    new-instance v8, La1;
+    const/4 v9, -0x2
 
     .line 120
+    const/4 v10, -0x1
+
     .line 121
-    const/4 v9, 0x5
+    if-ne v8, v10, :cond_4
 
     .line 122
-    invoke-direct {v8, v9}, La1;-><init>(I)V
-
     .line 123
+    add-int/2addr v0, v6
+
     .line 124
+    goto :goto_5
+
     .line 125
-    filled-new-array {v7, v8}, [Ljava/lang/Object;
+    :cond_4
+    iget v11, p0, Lcg;->e:I
 
     .line 126
     .line 127
-    .line 128
-    move-result-object v7
+    if-eq v11, v9, :cond_6
 
+    .line 128
     .line 129
-    invoke-static {v4, v5, v6, v7}, Lde/robv/android/xposed/XposedHelpers;->findAndHookMethod(Ljava/lang/String;Ljava/lang/ClassLoader;Ljava/lang/String;[Ljava/lang/Object;)Lde/robv/android/xposed/XC_MethodHook$Unhook;
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_4
+    const/high16 v12, 0x40000000    # 2.0f
 
     .line 130
     .line 131
-    .line 132
-    goto :goto_4
+    if-eq v11, v10, :cond_5
 
+    .line 132
     .line 133
-    :catchall_4
-    move-exception v4
+    invoke-static {v11, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     .line 134
-    invoke-virtual {v4}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
     .line 135
     .line 136
+    move-result v1
+
     .line 137
-    move-result-object v4
+    goto :goto_3
 
     .line 138
-    new-instance v5, Ljava/lang/StringBuilder;
+    :cond_5
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     .line 139
     .line 140
-    const-string v6, "SpotifyVolume: Background hook failed: "
-
     .line 141
+    move-result-object v1
+
     .line 142
-    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
     .line 143
     .line 144
     .line 145
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v1
 
     .line 146
+    iget v1, v1, Landroid/util/DisplayMetrics;->widthPixels:I
+
     .line 147
     .line 148
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget v11, v5, Landroid/graphics/Rect;->left:I
 
     .line 149
     .line 150
-    .line 151
-    move-result-object v4
+    iget v5, v5, Landroid/graphics/Rect;->right:I
 
+    .line 151
     .line 152
-    invoke-static {v4}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    add-int/2addr v11, v5
 
     .line 153
+    sub-int/2addr v1, v11
+
     .line 154
+    invoke-static {v1, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
     .line 155
-    :cond_1
-    :goto_4
-    const/4 v4, 0x1
-
     .line 156
-    :try_start_5
-    const-string v5, "enable_premium"
-
     .line 157
+    move-result v1
+
     .line 158
-    invoke-interface {v2, v5, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    goto :goto_3
 
     .line 159
+    :cond_6
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
     .line 160
     .line 161
-    move-result v5
-
     .line 162
-    if-eqz v5, :cond_2
+    move-result-object v1
 
     .line 163
-    .line 164
-    iget-object p0, p0, Le/va;->d:Ljava/util/Map;
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
+    .line 164
     .line 165
     .line 166
-    iget-object v5, v0, Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;->packageName:Ljava/lang/String;
+    move-result-object v1
 
     .line 167
-    .line 168
-    invoke-interface {p0, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    iget v1, v1, Landroid/util/DisplayMetrics;->widthPixels:I
 
+    .line 168
     .line 169
+    iget v11, v5, Landroid/graphics/Rect;->left:I
+
     .line 170
     .line 171
-    move-result-object p0
+    iget v5, v5, Landroid/graphics/Rect;->right:I
 
     .line 172
-    check-cast p0, Lic;
-
     .line 173
+    add-int/2addr v11, v5
+
     .line 174
-    if-eqz p0, :cond_2
+    sub-int/2addr v1, v11
 
     .line 175
-    .line 176
-    invoke-interface {p0}, Lic;->a()Ljava/lang/Object;
+    const/high16 v5, -0x80000000
 
+    .line 176
     .line 177
+    invoke-static {v1, v5}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
     .line 178
     .line 179
-    move-result-object p0
-
     .line 180
-    check-cast p0, Lcr;
+    move-result v1
 
     .line 181
+    :goto_3
+    iget-object v5, p0, Lcg;->c:Lw8;
+
     .line 182
-    if-eqz p0, :cond_2
-
     .line 183
-    .line 184
-    invoke-virtual {p0}, Lcr;->a()V
-    :try_end_5
-    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_0
+    invoke-virtual {v5, v1, v0}, Lw8;->a(II)I
 
+    .line 184
     .line 185
     .line 186
+    move-result v0
+
     .line 187
-    goto :goto_5
+    if-lez v0, :cond_7
 
     .line 188
-    :catch_0
-    move-exception p0
-
     .line 189
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    iget-object v1, p0, Lcg;->c:Lw8;
 
     .line 190
     .line 191
+    invoke-virtual {v1}, Landroid/view/View;->getPaddingTop()I
+
     .line 192
-    move-result-object p0
-
     .line 193
-    new-instance v5, Ljava/lang/StringBuilder;
-
     .line 194
+    move-result v1
+
     .line 195
-    const-string v6, "Mod Premium fallita: "
+    iget-object v5, p0, Lcg;->c:Lw8;
 
     .line 196
     .line 197
-    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v5}, Landroid/view/View;->getPaddingBottom()I
 
     .line 198
     .line 199
     .line 200
-    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result v5
 
     .line 201
+    add-int/2addr v5, v1
+
     .line 202
+    add-int/2addr v5, v6
+
     .line 203
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    goto :goto_4
 
     .line 204
+    :cond_7
+    move v5, v4
+
     .line 205
+    :goto_4
+    add-int/2addr v0, v5
+
     .line 206
-    move-result-object p0
+    :goto_5
+    invoke-virtual {v3}, Landroid/widget/PopupWindow;->getInputMethodMode()I
 
     .line 207
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-
     .line 208
     .line 209
+    move-result v1
+
     .line 210
-    :cond_2
-    :goto_5
-    :try_start_6
-    const-string p0, "enable_adblock"
+    if-ne v1, v7, :cond_8
 
     .line 211
     .line 212
-    invoke-interface {v2, p0, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    move v1, v2
 
     .line 213
+    goto :goto_6
+
     .line 214
+    :cond_8
+    move v1, v4
+
     .line 215
-    move-result p0
+    :goto_6
+    iget v5, p0, Lcg;->h:I
 
     .line 216
-    if-eqz p0, :cond_3
-
     .line 217
-    .line 218
-    new-instance p0, Lc1;
+    invoke-virtual {v3, v5}, Landroid/widget/PopupWindow;->setWindowLayoutType(I)V
 
+    .line 218
     .line 219
     .line 220
-    invoke-direct {p0, p1, v0, v3}, Lc1;-><init>(Landroid/app/Application;Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;I)V
+    invoke-virtual {v3}, Landroid/widget/PopupWindow;->isShowing()Z
 
     .line 221
     .line 222
     .line 223
-    invoke-virtual {p0}, Lc1;->a()V
+    move-result v5
 
     .line 224
+    if-eqz v5, :cond_14
+
     .line 225
     .line 226
-    const-string p0, "AdBlocker: Modulo attivato"
+    iget-object v5, p0, Lcg;->o:Landroid/view/View;
 
     .line 227
     .line 228
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-    :try_end_6
-    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_1
+    invoke-virtual {v5}, Landroid/view/View;->isAttachedToWindow()Z
 
     .line 229
     .line 230
     .line 231
-    goto :goto_6
+    move-result v5
 
     .line 232
-    :catch_1
-    move-exception p0
+    if-nez v5, :cond_9
 
     .line 233
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
     .line 234
+    goto/16 :goto_10
+
     .line 235
     .line 236
-    move-result-object p0
+    :cond_9
+    iget v5, p0, Lcg;->e:I
 
     .line 237
-    new-instance v3, Ljava/lang/StringBuilder;
-
     .line 238
-    .line 239
-    const-string v5, "AdBlocker fallito: "
+    if-ne v5, v10, :cond_a
 
+    .line 239
     .line 240
+    move v5, v10
+
     .line 241
-    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    goto :goto_7
 
     .line 242
+    :cond_a
+    if-ne v5, v9, :cond_b
+
     .line 243
     .line 244
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v5, p0, Lcg;->o:Landroid/view/View;
 
     .line 245
     .line 246
-    .line 247
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Landroid/view/View;->getWidth()I
 
+    .line 247
     .line 248
     .line 249
+    move-result v5
+
     .line 250
-    move-result-object p0
+    :cond_b
+    :goto_7
+    if-ne v8, v10, :cond_10
 
     .line 251
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-
     .line 252
+    if-eqz v1, :cond_c
+
     .line 253
     .line 254
-    :cond_3
-    :goto_6
-    :try_start_7
-    const-string p0, "enable_monet"
+    move v8, v0
 
     .line 255
+    goto :goto_8
+
     .line 256
-    invoke-interface {v2, p0, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    :cond_c
+    move v8, v10
 
     .line 257
+    :goto_8
+    iget v0, p0, Lcg;->e:I
+
     .line 258
     .line 259
-    move-result p0
+    if-eqz v1, :cond_e
 
     .line 260
-    if-eqz p0, :cond_4
-
     .line 261
-    .line 262
-    new-instance p0, Lps;
+    if-ne v0, v10, :cond_d
 
+    .line 262
     .line 263
+    move v0, v10
+
     .line 264
-    invoke-direct {p0, p1, v0}, Lps;-><init>(Landroid/app/Application;Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;)V
+    goto :goto_9
 
     .line 265
-    .line 266
-    .line 267
-    invoke-virtual {p0}, Lps;->b()V
-    :try_end_7
-    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_2
+    :cond_d
+    move v0, v4
 
+    .line 266
+    :goto_9
+    invoke-virtual {v3, v0}, Landroid/widget/PopupWindow;->setWidth(I)V
+
+    .line 267
     .line 268
     .line 269
+    invoke-virtual {v3, v4}, Landroid/widget/PopupWindow;->setHeight(I)V
+
     .line 270
-    goto :goto_7
-
     .line 271
-    :catch_2
-    move-exception p0
-
     .line 272
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    goto :goto_a
 
     .line 273
+    :cond_e
+    if-ne v0, v10, :cond_f
+
     .line 274
     .line 275
-    move-result-object p0
+    move v4, v10
 
     .line 276
-    new-instance v3, Ljava/lang/StringBuilder;
+    :cond_f
+    invoke-virtual {v3, v4}, Landroid/widget/PopupWindow;->setWidth(I)V
 
     .line 277
     .line 278
-    const-string v5, "Mod Monet fallita: "
-
     .line 279
-    .line 280
-    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v3, v10}, Landroid/widget/PopupWindow;->setHeight(I)V
 
+    .line 280
     .line 281
     .line 282
+    goto :goto_a
+
     .line 283
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_10
+    if-ne v8, v9, :cond_11
 
     .line 284
     .line 285
+    move v8, v0
+
     .line 286
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_11
+    :goto_a
+    invoke-virtual {v3, v2}, Landroid/widget/PopupWindow;->setOutsideTouchable(Z)V
 
     .line 287
     .line 288
     .line 289
-    move-result-object p0
+    iget-object v4, p0, Lcg;->o:Landroid/view/View;
 
     .line 290
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-
     .line 291
+    move v0, v5
+
     .line 292
+    iget v5, p0, Lcg;->f:I
+
     .line 293
-    :cond_4
-    :goto_7
-    :try_start_8
-    const-string p0, "enable_round_ui"
-
     .line 294
-    .line 295
-    invoke-interface {v2, p0, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    iget v6, p0, Lcg;->g:I
 
+    .line 295
     .line 296
+    if-gez v0, :cond_12
+
     .line 297
     .line 298
-    move-result p0
+    move v7, v10
 
     .line 299
-    if-eqz p0, :cond_5
+    goto :goto_b
 
     .line 300
+    :cond_12
+    move v7, v0
+
     .line 301
-    new-instance p0, Lwn;
+    :goto_b
+    if-gez v8, :cond_13
 
     .line 302
     .line 303
-    invoke-direct {p0, v0}, Lwn;-><init>(Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;)V
+    move v8, v10
 
     .line 304
+    :cond_13
+    invoke-virtual/range {v3 .. v8}, Landroid/widget/PopupWindow;->update(Landroid/view/View;IIII)V
+
     .line 305
     .line 306
-    invoke-virtual {p0}, Lwn;->b()V
-    :try_end_8
-    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_3
-
     .line 307
-    .line 308
-    .line 309
-    goto :goto_8
+    return-void
 
+    .line 308
+    :cond_14
+    iget v1, p0, Lcg;->e:I
+
+    .line 309
     .line 310
-    :catch_3
-    move-exception p0
+    if-ne v1, v10, :cond_15
 
     .line 311
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
     .line 312
+    move v1, v10
+
     .line 313
+    goto :goto_c
+
     .line 314
-    move-result-object p0
+    :cond_15
+    if-ne v1, v9, :cond_16
 
     .line 315
-    new-instance v3, Ljava/lang/StringBuilder;
-
     .line 316
+    iget-object v1, p0, Lcg;->o:Landroid/view/View;
+
     .line 317
-    const-string v5, "Mod Roundy fallita: "
-
     .line 318
-    .line 319
-    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1}, Landroid/view/View;->getWidth()I
 
+    .line 319
     .line 320
     .line 321
+    move-result v1
+
     .line 322
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_16
+    :goto_c
+    if-ne v8, v10, :cond_17
 
     .line 323
     .line 324
+    move v8, v10
+
     .line 325
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    goto :goto_d
 
     .line 326
+    :cond_17
+    if-ne v8, v9, :cond_18
+
     .line 327
     .line 328
-    move-result-object p0
+    move v8, v0
 
     .line 329
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    :cond_18
+    :goto_d
+    invoke-virtual {v3, v1}, Landroid/widget/PopupWindow;->setWidth(I)V
 
     .line 330
     .line 331
     .line 332
-    :cond_5
-    :goto_8
-    :try_start_9
-    const-string p0, "enable_screenshot"
+    invoke-virtual {v3, v8}, Landroid/widget/PopupWindow;->setHeight(I)V
 
     .line 333
     .line 334
-    invoke-interface {v2, p0, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
-
     .line 335
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 336
     .line 337
-    move-result p0
+    const-string v1, "ListPopupWindow"
 
     .line 338
-    if-eqz p0, :cond_6
-
     .line 339
-    .line 340
-    invoke-static {}, Leb;->f()V
-    :try_end_9
-    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_4
+    const/16 v5, 0x1c
 
+    .line 340
     .line 341
+    if-gt v0, v5, :cond_19
+
     .line 342
     .line 343
-    goto :goto_9
+    sget-object v0, Lcg;->z:Ljava/lang/reflect/Method;
 
     .line 344
-    :catch_4
-    move-exception p0
-
     .line 345
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    if-eqz v0, :cond_1a
 
     .line 346
     .line 347
-    .line 348
-    move-result-object p0
+    :try_start_0
+    new-array v6, v2, [Ljava/lang/Object;
 
+    .line 348
     .line 349
-    new-instance v3, Ljava/lang/StringBuilder;
+    sget-object v7, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     .line 350
     .line 351
-    const-string v5, "Mod Screenshot fallita: "
+    aput-object v7, v6, v4
 
     .line 352
     .line 353
-    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v0, v3, v6}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 354
     .line 355
     .line 356
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    goto :goto_e
 
     .line 357
+    :catch_0
+    const-string v0, "Could not call setClipToScreenEnabled() on PopupWindow. Oh well."
+
     .line 358
     .line 359
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 360
     .line 361
     .line 362
-    move-result-object p0
+    goto :goto_e
 
     .line 363
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
+    :cond_19
+    invoke-static {v3, v2}, Lyf;->b(Landroid/widget/PopupWindow;Z)V
 
     .line 364
     .line 365
     .line 366
-    :cond_6
-    :goto_9
-    :try_start_a
-    invoke-interface {v2, v1, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    :cond_1a
+    :goto_e
+    invoke-virtual {v3, v2}, Landroid/widget/PopupWindow;->setOutsideTouchable(Z)V
 
     .line 367
     .line 368
     .line 369
-    move-result p0
+    iget-object v0, p0, Lcg;->r:Lbg;
 
     .line 370
-    if-eqz p0, :cond_7
-
     .line 371
-    .line 372
-    new-instance p0, Lc1;
+    invoke-virtual {v3, v0}, Landroid/widget/PopupWindow;->setTouchInterceptor(Landroid/view/View$OnTouchListener;)V
 
+    .line 372
     .line 373
     .line 374
-    const/4 v1, 0x2
+    iget-boolean v0, p0, Lcg;->k:Z
 
     .line 375
-    invoke-direct {p0, p1, v0, v1}, Lc1;-><init>(Landroid/app/Application;Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;I)V
-
     .line 376
+    if-eqz v0, :cond_1b
+
     .line 377
     .line 378
-    invoke-virtual {p0}, Lc1;->a()V
+    iget-boolean v0, p0, Lcg;->j:Z
 
     .line 379
     .line 380
-    .line 381
-    const-string p0, "dhpOS: Activated"
+    invoke-virtual {v3, v0}, Landroid/widget/PopupWindow;->setOverlapAnchor(Z)V
 
+    .line 381
     .line 382
     .line 383
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-    :try_end_a
-    .catch Ljava/lang/Exception; {:try_start_a .. :try_end_a} :catch_5
+    :cond_1b
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 384
     .line 385
-    .line 386
-    goto :goto_a
+    if-gt v0, v5, :cond_1c
 
+    .line 386
     .line 387
-    :catch_5
-    move-exception p0
+    sget-object v0, Lcg;->A:Ljava/lang/reflect/Method;
 
     .line 388
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
     .line 389
+    if-eqz v0, :cond_1d
+
     .line 390
     .line 391
-    move-result-object p0
+    :try_start_1
+    iget-object v4, p0, Lcg;->w:Landroid/graphics/Rect;
 
     .line 392
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 393
-    .line 394
-    const-string v3, "dhpOS: Failed: "
+    filled-new-array {v4}, [Ljava/lang/Object;
 
+    .line 394
     .line 395
     .line 396
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result-object v4
 
     .line 397
+    invoke-virtual {v0, v3, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
     .line 398
     .line 399
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 400
+    goto :goto_f
+
     .line 401
+    :catch_1
+    move-exception v0
+
     .line 402
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v4, "Could not invoke setEpicenterBounds on PopupWindow"
 
     .line 403
     .line 404
+    invoke-static {v1, v4, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
     .line 405
-    move-result-object p0
-
     .line 406
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-
     .line 407
+    goto :goto_f
+
     .line 408
+    :cond_1c
+    iget-object v0, p0, Lcg;->w:Landroid/graphics/Rect;
+
     .line 409
-    :cond_7
-    :goto_a
-    :try_start_b
-    const-string p0, "enable_network_logger"
-
     .line 410
-    .line 411
-    invoke-interface {v2, p0, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v3, v0}, Lyf;->a(Landroid/widget/PopupWindow;Landroid/graphics/Rect;)V
 
+    .line 411
     .line 412
     .line 413
-    .line 414
-    move-result p0
+    :cond_1d
+    :goto_f
+    iget-object v0, p0, Lcg;->o:Landroid/view/View;
 
+    .line 414
     .line 415
-    if-eqz p0, :cond_9
+    iget v1, p0, Lcg;->f:I
 
     .line 416
     .line 417
-    new-instance p0, Lc1;
+    iget v4, p0, Lcg;->g:I
 
     .line 418
     .line 419
-    invoke-direct {p0, p1, v0, v4}, Lc1;-><init>(Landroid/app/Application;Lde/robv/android/xposed/callbacks/XC_LoadPackage$LoadPackageParam;I)V
+    iget v5, p0, Lcg;->l:I
 
     .line 420
     .line 421
-    .line 422
-    invoke-virtual {p0}, Lc1;->a()V
+    invoke-virtual {v3, v0, v1, v4, v5}, Landroid/widget/PopupWindow;->showAsDropDown(Landroid/view/View;III)V
 
+    .line 422
     .line 423
     .line 424
+    iget-object v0, p0, Lcg;->c:Lw8;
+
     .line 425
-    const-string p0, "NetworkLogger: Modulo attivato"
-
     .line 426
-    .line 427
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-    :try_end_b
-    .catch Ljava/lang/Exception; {:try_start_b .. :try_end_b} :catch_6
+    invoke-virtual {v0, v10}, Landroid/widget/AdapterView;->setSelection(I)V
 
+    .line 427
     .line 428
     .line 429
-    .line 430
-    goto :goto_c
+    iget-boolean v0, p0, Lcg;->x:Z
 
+    .line 430
     .line 431
-    :catch_6
-    move-exception p0
+    if-eqz v0, :cond_1e
 
     .line 432
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
     .line 433
+    iget-object v0, p0, Lcg;->c:Lw8;
+
     .line 434
     .line 435
-    move-result-object p0
+    invoke-virtual {v0}, Lw8;->isInTouchMode()Z
 
     .line 436
-    new-instance p1, Ljava/lang/StringBuilder;
-
     .line 437
     .line 438
-    const-string v0, "NetworkLogger fallito: "
+    move-result v0
 
     .line 439
-    .line 440
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eqz v0, :cond_1f
 
+    .line 440
     .line 441
+    :cond_1e
+    iget-object v0, p0, Lcg;->c:Lw8;
+
     .line 442
     .line 443
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-eqz v0, :cond_1f
 
     .line 444
     .line 445
-    .line 446
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0, v2}, Lw8;->setListSelectionHidden(Z)V
 
+    .line 446
     .line 447
     .line 448
+    invoke-virtual {v0}, Landroid/view/View;->requestLayout()V
+
     .line 449
-    move-result-object p0
-
     .line 450
-    invoke-static {p0}, Lde/robv/android/xposed/XposedBridge;->log(Ljava/lang/String;)V
-
     .line 451
+    :cond_1f
+    iget-boolean v0, p0, Lcg;->x:Z
+
     .line 452
     .line 453
-    goto :goto_c
+    if-nez v0, :cond_20
 
     .line 454
-    :cond_8
-    :goto_b
-    const-string p0, "dhpOS Sportify Web Revanced module does not work with patched app"
-
     .line 455
-    .line 456
-    invoke-static {p0}, Leb;->w(Ljava/lang/String;)V
+    iget-object v0, p0, Lcg;->u:Landroid/os/Handler;
 
+    .line 456
     .line 457
+    iget-object p0, p0, Lcg;->t:Lzf;
+
     .line 458
     .line 459
-    :cond_9
-    :goto_c
-    sget-object p0, Lut;->a:Lut;
+    invoke-virtual {v0, p0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     .line 460
     .line 461
+    .line 462
+    :cond_20
+    :goto_10
+    return-void
+.end method
+
+.method public final c(Landroid/widget/ListAdapter;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcg;->n:Li7;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Li7;
+
+    .line 6
+    .line 7
+    const/4 v1, 0x1
+
+    .line 8
+    invoke-direct {v0, v1, p0}, Li7;-><init>(ILjava/lang/Object;)V
+
+    .line 9
+    .line 10
+    .line 11
+    iput-object v0, p0, Lcg;->n:Li7;
+
+    .line 12
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    iget-object v1, p0, Lcg;->b:Landroid/widget/ListAdapter;
+
+    .line 15
+    .line 16
+    if-eqz v1, :cond_1
+
+    .line 17
+    .line 18
+    invoke-interface {v1, v0}, Landroid/widget/Adapter;->unregisterDataSetObserver(Landroid/database/DataSetObserver;)V
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_1
+    :goto_0
+    iput-object p1, p0, Lcg;->b:Landroid/widget/ListAdapter;
+
+    .line 22
+    .line 23
+    if-eqz p1, :cond_2
+
+    .line 24
+    .line 25
+    iget-object v0, p0, Lcg;->n:Li7;
+
+    .line 26
+    .line 27
+    invoke-interface {p1, v0}, Landroid/widget/Adapter;->registerDataSetObserver(Landroid/database/DataSetObserver;)V
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_2
+    iget-object p1, p0, Lcg;->c:Lw8;
+
+    .line 31
+    .line 32
+    if-eqz p1, :cond_3
+
+    .line 33
+    .line 34
+    iget-object p0, p0, Lcg;->b:Landroid/widget/ListAdapter;
+
+    .line 35
+    .line 36
+    invoke-virtual {p1, p0}, Landroid/widget/AbsListView;->setAdapter(Landroid/widget/ListAdapter;)V
+
+    .line 37
+    .line 38
+    .line 39
+    :cond_3
+    return-void
+.end method
+
+.method public final dismiss()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcg;->y:Lf2;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/PopupWindow;->dismiss()V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    invoke-virtual {v0, v1}, Landroid/widget/PopupWindow;->setContentView(Landroid/view/View;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v1, p0, Lcg;->c:Lw8;
+
+    .line 11
+    .line 12
+    iget-object v0, p0, Lcg;->u:Landroid/os/Handler;
+
+    .line 13
+    .line 14
+    iget-object p0, p0, Lcg;->q:Lzf;
+
+    .line 15
+    .line 16
+    invoke-virtual {v0, p0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public final g()Lw8;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcg;->c:Lw8;
+
+    .line 2
+    .line 3
     return-object p0
+.end method
+
+.method public final k()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcg;->y:Lf2;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/widget/PopupWindow;->isShowing()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
 .end method

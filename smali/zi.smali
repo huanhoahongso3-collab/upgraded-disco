@@ -1,20 +1,17 @@
 .class public final Lzi;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final a:Lyi;
+.field public final a:Landroid/util/SparseArray;
 
-.field public final b:[Landroid/view/View;
+.field public b:Lhu;
 
 
 # direct methods
-.method public varargs constructor <init>(Lyi;[Landroid/view/View;)V
-    .locals 0
+.method public constructor <init>(I)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -22,115 +19,113 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lzi;->a:Lyi;
+    new-instance v0, Landroid/util/SparseArray;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lzi;->b:[Landroid/view/View;
+    invoke-direct {v0, p1}, Landroid/util/SparseArray;-><init>(I)V
 
     .line 7
     .line 8
+    .line 9
+    iput-object v0, p0, Lzi;->a:Landroid/util/SparseArray;
+
+    .line 10
+    .line 11
     return-void
-.end method
-
-.method public static varargs a([Landroid/view/View;)Lzi;
-    .locals 3
-
-    .line 1
-    new-instance v0, Lzi;
-
-    .line 2
-    .line 3
-    new-instance v1, Lxi;
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-direct {v1, v2}, Lxi;-><init>(I)V
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-direct {v0, v1, p0}, Lzi;-><init>(Lyi;[Landroid/view/View;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-object v0
-.end method
-
-.method public static varargs b([Landroid/view/View;)Lzi;
-    .locals 3
-
-    .line 1
-    new-instance v0, Lzi;
-
-    .line 2
-    .line 3
-    new-instance v1, Ll3;
-
-    .line 4
-    .line 5
-    const/16 v2, 0x1c
-
-    .line 6
-    .line 7
-    invoke-direct {v1, v2}, Ll3;-><init>(I)V
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-direct {v0, v1, p0}, Lzi;-><init>(Lyi;[Landroid/view/View;)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-object v0
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 5
+.method public final a(Lhu;II)V
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lzi;->b:[Landroid/view/View;
+    invoke-virtual {p1, p2}, Lhu;->a(I)I
 
     .line 2
     .line 3
-    array-length v1, v0
-
     .line 4
-    const/4 v2, 0x0
+    move-result v0
 
     .line 5
-    :goto_0
-    if-ge v2, v1, :cond_0
+    iget-object p0, p0, Lzi;->a:Landroid/util/SparseArray;
 
     .line 6
     .line 7
-    aget-object v3, v0, v2
+    if-nez p0, :cond_0
 
     .line 8
     .line 9
-    iget-object v4, p0, Lzi;->a:Lyi;
+    const/4 v0, 0x0
 
     .line 10
+    goto :goto_0
+
     .line 11
-    invoke-interface {v4, p1, v3}, Lyi;->a(Landroid/animation/ValueAnimator;Landroid/view/View;)V
+    :cond_0
+    invoke-virtual {p0, v0}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
 
     .line 12
     .line 13
     .line 14
-    add-int/lit8 v2, v2, 0x1
+    move-result-object v0
 
     .line 15
-    .line 16
-    goto :goto_0
+    check-cast v0, Lzi;
 
+    .line 16
     .line 17
-    :cond_0
+    :goto_0
+    const/4 v1, 0x1
+
+    .line 18
+    if-nez v0, :cond_1
+
+    .line 19
+    .line 20
+    new-instance v0, Lzi;
+
+    .line 21
+    .line 22
+    invoke-direct {v0, v1}, Lzi;-><init>(I)V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {p1, p2}, Lhu;->a(I)I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v2
+
+    .line 29
+    invoke-virtual {p0, v2, v0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+
+    .line 30
+    .line 31
+    .line 32
+    :cond_1
+    if-le p3, p2, :cond_2
+
+    .line 33
+    .line 34
+    add-int/2addr p2, v1
+
+    .line 35
+    invoke-virtual {v0, p1, p2, p3}, Lzi;->a(Lhu;II)V
+
+    .line 36
+    .line 37
+    .line 38
+    return-void
+
+    .line 39
+    :cond_2
+    iput-object p1, v0, Lzi;->b:Lhu;
+
+    .line 40
+    .line 41
     return-void
 .end method

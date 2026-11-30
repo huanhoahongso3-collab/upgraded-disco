@@ -1,243 +1,116 @@
 .class public final Lxk;
-.super Lu9;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Li4;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field final synthetic this$0:Lyk;
+.field public final c:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lyk;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lxk;->this$0:Lyk;
+    const/16 v0, 0xc
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, v0}, Li4;-><init>(I)V
 
     .line 4
     .line 5
     .line 6
+    new-instance v0, Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    iput-object v0, p0, Lxk;->c:Ljava/lang/Object;
+
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+.method public final b()Ljava/lang/Object;
     .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lxk;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
+    monitor-enter v0
+
     .line 4
-    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+    :try_start_0
+    invoke-super {p0}, Li4;->b()Ljava/lang/Object;
 
     .line 5
     .line 6
-    const/16 v0, 0x1d
-
     .line 7
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 8
-    if-ge p2, v0, :cond_0
+    monitor-exit v0
 
     .line 9
+    return-object p0
+
     .line 10
-    sget p2, Lan;->b:I
+    :catchall_0
+    move-exception p0
 
     .line 11
-    .line 12
-    invoke-virtual {p1}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
-
-    .line 16
-    const-string p2, "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag"
-
-    .line 17
-    .line 18
-    invoke-virtual {p1, p2}, Landroid/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroid/app/Fragment;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p1
-
-    .line 22
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 23
-    .line 24
-    .line 25
-    check-cast p1, Lan;
-
-    .line 26
-    .line 27
-    iget-object p0, p0, Lxk;->this$0:Lyk;
-
-    .line 28
-    .line 29
-    iget-object p0, p0, Lyk;->h:Lh0;
-
-    .line 30
-    .line 31
-    iput-object p0, p1, Lan;->a:Lh0;
-
-    .line 32
-    .line 33
-    :cond_0
-    return-void
-.end method
-
-.method public onActivityPaused(Landroid/app/Activity;)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lxk;->this$0:Lyk;
-
-    .line 5
-    .line 6
-    iget p1, p0, Lyk;->b:I
-
-    .line 7
-    .line 8
-    add-int/lit8 p1, p1, -0x1
-
-    .line 9
-    .line 10
-    iput p1, p0, Lyk;->b:I
-
-    .line 11
-    .line 12
-    if-nez p1, :cond_0
-
-    .line 13
-    .line 14
-    iget-object p1, p0, Lyk;->e:Landroid/os/Handler;
-
-    .line 15
-    .line 16
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 17
-    .line 18
-    .line 19
-    iget-object p0, p0, Lyk;->g:Li1;
-
-    .line 20
-    .line 21
-    const-wide/16 v0, 0x2bc
-
-    .line 22
-    .line 23
-    invoke-virtual {p1, p0, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_0
-    return-void
-.end method
-
-.method public onActivityPreCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance p2, Lxk$a;
-
-    .line 5
-    .line 6
-    iget-object p0, p0, Lxk;->this$0:Lyk;
-
-    .line 7
-    .line 8
-    invoke-direct {p2, p0}, Lxk$a;-><init>(Lyk;)V
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-static {p1, p2}, Lwk;->a(Landroid/app/Activity;Landroid/app/Application$ActivityLifecycleCallbacks;)V
+    monitor-exit v0
 
     .line 12
-    .line 13
-    .line 14
-    return-void
+    throw p0
 .end method
 
-.method public onActivityStopped(Landroid/app/Activity;)V
+.method public final c(Ljava/lang/Object;)Z
     .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lxk;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
+    monitor-enter v0
+
     .line 4
-    iget-object p0, p0, Lxk;->this$0:Lyk;
+    :try_start_0
+    invoke-super {p0, p1}, Li4;->c(Ljava/lang/Object;)Z
 
     .line 5
     .line 6
-    iget p1, p0, Lyk;->a:I
-
     .line 7
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 8
-    add-int/lit8 p1, p1, -0x1
+    monitor-exit v0
 
     .line 9
+    return p0
+
     .line 10
-    iput p1, p0, Lyk;->a:I
+    :catchall_0
+    move-exception p0
 
     .line 11
+    monitor-exit v0
+
     .line 12
-    if-nez p1, :cond_0
-
-    .line 13
-    .line 14
-    iget-boolean p1, p0, Lyk;->c:Z
-
-    .line 15
-    .line 16
-    if-eqz p1, :cond_0
-
-    .line 17
-    .line 18
-    iget-object p1, p0, Lyk;->f:Landroidx/lifecycle/a;
-
-    .line 19
-    .line 20
-    sget-object v0, Lze;->ON_STOP:Lze;
-
-    .line 21
-    .line 22
-    invoke-virtual {p1, v0}, Landroidx/lifecycle/a;->d(Lze;)V
-
-    .line 23
-    .line 24
-    .line 25
-    const/4 p1, 0x1
-
-    .line 26
-    iput-boolean p1, p0, Lyk;->d:Z
-
-    .line 27
-    .line 28
-    :cond_0
-    return-void
+    throw p0
 .end method

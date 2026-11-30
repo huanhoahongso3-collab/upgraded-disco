@@ -1,19 +1,19 @@
 .class public final Le1;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lc7;
+.implements Lg7;
 
 
 # instance fields
-.field public final a:Lc7;
+.field public final a:Lg7;
 
 .field public final b:F
 
 
 # direct methods
-.method public constructor <init>(FLc7;)V
+.method public constructor <init>(FLg7;)V
     .locals 1
 
     .line 1
@@ -35,7 +35,7 @@
 
     .line 9
     .line 10
-    iget-object p2, p2, Le1;->a:Lc7;
+    iget-object p2, p2, Le1;->a:Lg7;
 
     .line 11
     .line 12
@@ -57,7 +57,7 @@
 
     .line 19
     :cond_0
-    iput-object p2, p0, Le1;->a:Lc7;
+    iput-object p2, p0, Le1;->a:Lg7;
 
     .line 20
     .line 21
@@ -74,11 +74,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Le1;->a:Lc7;
+    iget-object v0, p0, Le1;->a:Lg7;
 
     .line 2
     .line 3
-    invoke-interface {v0, p1}, Lc7;->a(Landroid/graphics/RectF;)F
+    invoke-interface {v0, p1}, Lg7;->a(Landroid/graphics/RectF;)F
 
     .line 4
     .line 5
@@ -141,11 +141,11 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Le1;->a:Lc7;
+    iget-object v1, p0, Le1;->a:Lg7;
 
     .line 14
     .line 15
-    iget-object v3, p1, Le1;->a:Lc7;
+    iget-object v3, p1, Le1;->a:Lg7;
 
     .line 16
     .line 17
@@ -200,7 +200,7 @@
     move-result-object v0
 
     .line 7
-    iget-object p0, p0, Le1;->a:Lc7;
+    iget-object p0, p0, Le1;->a:Lg7;
 
     .line 8
     .line 9

@@ -1,20 +1,20 @@
 .class public abstract Lg;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lqe;
+.implements Lwe;
 
 
 # virtual methods
-.method public a(Lnl;)Ljava/lang/Object;
+.method public b(Lxl;)Ljava/lang/Object;
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, p1, v0}, Lg;->i(Lnl;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v0}, Lg;->i(Lxl;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 3
     .line 4
@@ -37,7 +37,7 @@
 .method public abstract h(Ljava/lang/Object;)I
 .end method
 
-.method public final i(Lnl;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final i(Lxl;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
     .line 1
@@ -74,7 +74,7 @@
     move-result v0
 
     .line 16
-    invoke-interface {p0}, Lqe;->d()Lrp;
+    invoke-interface {p0}, Lwe;->d()Ldq;
 
     .line 17
     .line 18
@@ -82,7 +82,7 @@
     move-result-object v1
 
     .line 20
-    invoke-virtual {p1, v1}, Lnl;->d(Lrp;)Lnl;
+    invoke-virtual {p1, v1}, Lxl;->d(Ldq;)Lxl;
 
     .line 21
     .line 22
@@ -96,7 +96,7 @@
     .line 26
     .line 27
     :goto_1
-    invoke-interface {p0}, Lqe;->d()Lrp;
+    invoke-interface {p0}, Lwe;->d()Ldq;
 
     .line 28
     .line 29
@@ -104,7 +104,7 @@
     move-result-object v1
 
     .line 31
-    invoke-virtual {p1, v1}, Lnl;->e(Lrp;)I
+    invoke-virtual {p1, v1}, Lxl;->e(Ldq;)I
 
     .line 32
     .line 33
@@ -122,7 +122,7 @@
     add-int/2addr v1, v0
 
     .line 39
-    invoke-virtual {p0, p1, v1, p2}, Lg;->j(Lnl;ILjava/lang/Object;)V
+    invoke-virtual {p0, p1, v1, p2}, Lg;->j(Lxl;ILjava/lang/Object;)V
 
     .line 40
     .line 41
@@ -131,7 +131,7 @@
 
     .line 43
     :cond_1
-    invoke-interface {p0}, Lqe;->d()Lrp;
+    invoke-interface {p0}, Lwe;->d()Ldq;
 
     .line 44
     .line 45
@@ -155,7 +155,7 @@
     return-object p0
 .end method
 
-.method public abstract j(Lnl;ILjava/lang/Object;)V
+.method public abstract j(Lxl;ILjava/lang/Object;)V
 .end method
 
 .method public abstract k(Ljava/lang/Object;)Ljava/lang/Object;

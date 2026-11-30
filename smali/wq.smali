@@ -1,65 +1,90 @@
-.class public final synthetic Lwq;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;
+.class public final Lwq;
+.super Lcr;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final synthetic a:Ljava/util/concurrent/atomic/AtomicBoolean;
+.field public final synthetic c:Ljava/util/ArrayList;
+
+.field public final synthetic d:Landroid/graphics/Matrix;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/util/concurrent/atomic/AtomicBoolean;)V
+.method public constructor <init>(Ljava/util/ArrayList;Landroid/graphics/Matrix;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lwq;->c:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lwq;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iput-object p2, p0, Lwq;->d:Landroid/graphics/Matrix;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Lcr;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onControllableInsetsChanged(Landroid/view/WindowInsetsController;I)V
-    .locals 0
+.method public final a(Landroid/graphics/Matrix;Lqq;ILandroid/graphics/Canvas;)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lwq;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object p1, p0, Lwq;->c:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    and-int/lit8 p1, p2, 0x8
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     .line 4
     .line 5
-    if-eqz p1, :cond_0
-
     .line 6
+    move-result-object p1
+
     .line 7
-    const/4 p1, 0x1
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 8
-    goto :goto_0
-
     .line 9
-    :cond_0
-    const/4 p1, 0x0
-
     .line 10
-    :goto_0
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+    move-result v0
 
     .line 11
+    if-eqz v0, :cond_0
+
     .line 12
     .line 13
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    check-cast v0, Lcr;
+
+    .line 18
+    .line 19
+    iget-object v1, p0, Lwq;->d:Landroid/graphics/Matrix;
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, v1, p2, p3, p4}, Lcr;->a(Landroid/graphics/Matrix;Lqq;ILandroid/graphics/Canvas;)V
+
+    .line 22
+    .line 23
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
     return-void
 .end method

@@ -1,91 +1,102 @@
 .class public final Lh7;
-.super Lgu;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Landroid/database/ContentObserver;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+
+# instance fields
+.field public final synthetic a:Lzs;
+
+
+# direct methods
+.method public constructor <init>(Lzs;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lh7;->a:Lzs;
+
+    .line 2
+    .line 3
+    new-instance p1, Landroid/os/Handler;
+
+    .line 4
+    .line 5
+    invoke-direct {p1}, Landroid/os/Handler;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-direct {p0, p1}, Landroid/database/ContentObserver;-><init>(Landroid/os/Handler;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
 
 
 # virtual methods
-.method public final h(Lnq;FF)V
-    .locals 2
+.method public final deliverSelfNotifications()Z
+    .locals 0
 
     .line 1
-    mul-float/2addr p3, p2
+    const/4 p0, 0x1
 
     .line 2
-    const/high16 p0, 0x43340000    # 180.0f
+    return p0
+.end method
 
+.method public final onChange(Z)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lh7;->a:Lzs;
+
+    .line 2
     .line 3
+    iget-boolean p1, p0, Lj7;->b:Z
+
     .line 4
-    const/high16 p2, 0x42b40000    # 90.0f
-
     .line 5
-    .line 6
-    invoke-virtual {p1, p3, p0, p2}, Lnq;->e(FFF)V
+    if-eqz p1, :cond_0
 
+    .line 6
     .line 7
+    iget-object p1, p0, Lj7;->c:Landroid/database/Cursor;
+
     .line 8
     .line 9
-    const-wide v0, 0x4056800000000000L    # 90.0
+    if-eqz p1, :cond_0
 
     .line 10
     .line 11
+    invoke-interface {p1}, Landroid/database/Cursor;->isClosed()Z
+
     .line 12
     .line 13
     .line 14
-    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
+    move-result p1
 
     .line 15
+    if-nez p1, :cond_0
+
     .line 16
     .line 17
-    move-result-wide v0
+    iget-object p1, p0, Lj7;->c:Landroid/database/Cursor;
 
     .line 18
-    invoke-static {v0, v1}, Ljava/lang/Math;->sin(D)D
-
     .line 19
+    invoke-interface {p1}, Landroid/database/Cursor;->requery()Z
+
     .line 20
     .line 21
-    move-result-wide v0
-
     .line 22
-    float-to-double p2, p3
+    move-result p1
 
     .line 23
-    mul-double/2addr v0, p2
+    iput-boolean p1, p0, Lj7;->a:Z
 
     .line 24
-    double-to-float p0, v0
-
     .line 25
-    const-wide/16 v0, 0x0
-
-    .line 26
-    .line 27
-    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-wide v0
-
-    .line 31
-    invoke-static {v0, v1}, Ljava/lang/Math;->sin(D)D
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-wide v0
-
-    .line 35
-    mul-double/2addr v0, p2
-
-    .line 36
-    double-to-float p2, v0
-
-    .line 37
-    invoke-virtual {p1, p0, p2}, Lnq;->d(FF)V
-
-    .line 38
-    .line 39
-    .line 40
+    :cond_0
     return-void
 .end method

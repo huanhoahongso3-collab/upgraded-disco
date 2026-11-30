@@ -1,6 +1,6 @@
-.class public final Lan$a;
+.class public final Lkn$a;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
 .implements Landroid/app/Application$ActivityLifecycleCallbacks;
@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lan;
+    value = Lkn;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # static fields
-.field public static final Companion:Lzm;
+.field public static final Companion:Ljn;
 
 
 # direct methods
@@ -26,7 +26,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lzm;
+    new-instance v0, Ljn;
 
     .line 2
     .line 3
@@ -35,7 +35,7 @@
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lan$a;->Companion:Lzm;
+    sput-object v0, Lkn$a;->Companion:Ljn;
 
     .line 7
     .line 8
@@ -58,7 +58,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lan$a;->Companion:Lzm;
+    sget-object v0, Lkn$a;->Companion:Ljn;
 
     .line 2
     .line 3
@@ -72,16 +72,16 @@
     .line 7
     .line 8
     .line 9
-    new-instance v0, Lan$a;
+    new-instance v0, Lkn$a;
 
     .line 10
     .line 11
-    invoke-direct {v0}, Lan$a;-><init>()V
+    invoke-direct {v0}, Lkn$a;-><init>()V
 
     .line 12
     .line 13
     .line 14
-    invoke-static {p0, v0}, Ly;->j(Landroid/app/Activity;Lan$a;)V
+    invoke-static {p0, v0}, Ly;->k(Landroid/app/Activity;Lkn$a;)V
 
     .line 15
     .line 16
@@ -136,15 +136,15 @@
     .line 2
     .line 3
     .line 4
-    sget p0, Lan;->b:I
+    sget p0, Lkn;->b:I
 
     .line 5
     .line 6
-    sget-object p0, Lze;->ON_CREATE:Lze;
+    sget-object p0, Lff;->ON_CREATE:Lff;
 
     .line 7
     .line 8
-    invoke-static {p1, p0}, Lym;->a(Landroid/app/Activity;Lze;)V
+    invoke-static {p1, p0}, Lin;->a(Landroid/app/Activity;Lff;)V
 
     .line 9
     .line 10
@@ -161,15 +161,15 @@
     .line 2
     .line 3
     .line 4
-    sget p0, Lan;->b:I
+    sget p0, Lkn;->b:I
 
     .line 5
     .line 6
-    sget-object p0, Lze;->ON_RESUME:Lze;
+    sget-object p0, Lff;->ON_RESUME:Lff;
 
     .line 7
     .line 8
-    invoke-static {p1, p0}, Lym;->a(Landroid/app/Activity;Lze;)V
+    invoke-static {p1, p0}, Lin;->a(Landroid/app/Activity;Lff;)V
 
     .line 9
     .line 10
@@ -186,15 +186,15 @@
     .line 2
     .line 3
     .line 4
-    sget p0, Lan;->b:I
+    sget p0, Lkn;->b:I
 
     .line 5
     .line 6
-    sget-object p0, Lze;->ON_START:Lze;
+    sget-object p0, Lff;->ON_START:Lff;
 
     .line 7
     .line 8
-    invoke-static {p1, p0}, Lym;->a(Landroid/app/Activity;Lze;)V
+    invoke-static {p1, p0}, Lin;->a(Landroid/app/Activity;Lff;)V
 
     .line 9
     .line 10
@@ -211,15 +211,15 @@
     .line 2
     .line 3
     .line 4
-    sget p0, Lan;->b:I
+    sget p0, Lkn;->b:I
 
     .line 5
     .line 6
-    sget-object p0, Lze;->ON_DESTROY:Lze;
+    sget-object p0, Lff;->ON_DESTROY:Lff;
 
     .line 7
     .line 8
-    invoke-static {p1, p0}, Lym;->a(Landroid/app/Activity;Lze;)V
+    invoke-static {p1, p0}, Lin;->a(Landroid/app/Activity;Lff;)V
 
     .line 9
     .line 10
@@ -236,15 +236,15 @@
     .line 2
     .line 3
     .line 4
-    sget p0, Lan;->b:I
+    sget p0, Lkn;->b:I
 
     .line 5
     .line 6
-    sget-object p0, Lze;->ON_PAUSE:Lze;
+    sget-object p0, Lff;->ON_PAUSE:Lff;
 
     .line 7
     .line 8
-    invoke-static {p1, p0}, Lym;->a(Landroid/app/Activity;Lze;)V
+    invoke-static {p1, p0}, Lin;->a(Landroid/app/Activity;Lff;)V
 
     .line 9
     .line 10
@@ -261,15 +261,15 @@
     .line 2
     .line 3
     .line 4
-    sget p0, Lan;->b:I
+    sget p0, Lkn;->b:I
 
     .line 5
     .line 6
-    sget-object p0, Lze;->ON_STOP:Lze;
+    sget-object p0, Lff;->ON_STOP:Lff;
 
     .line 7
     .line 8
-    invoke-static {p1, p0}, Lym;->a(Landroid/app/Activity;Lze;)V
+    invoke-static {p1, p0}, Lin;->a(Landroid/app/Activity;Lff;)V
 
     .line 9
     .line 10

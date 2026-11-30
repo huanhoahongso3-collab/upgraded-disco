@@ -1,162 +1,45 @@
 .class public final Lvm;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Lc7;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final a:F
+.field public a:I
 
+.field public b:Z
 
-# direct methods
-.method public constructor <init>(F)V
-    .locals 0
+.field public c:Z
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public d:Z
 
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Lvm;->a:F
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public e:Z
 
 
 # virtual methods
-.method public final a(Landroid/graphics/RectF;)F
-    .locals 1
+.method public final a()I
+    .locals 2
 
     .line 1
-    invoke-virtual {p1}, Landroid/graphics/RectF;->width()F
+    iget-boolean v0, p0, Lvm;->c:Z
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    move-result v0
+    if-eqz v0, :cond_0
 
     .line 5
-    invoke-virtual {p1}, Landroid/graphics/RectF;->height()F
-
     .line 6
+    iget p0, p0, Lvm;->a:I
+
     .line 7
     .line 8
-    move-result p1
+    sub-int/2addr v1, p0
 
     .line 9
-    invoke-static {v0, p1}, Ljava/lang/Math;->min(FF)F
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p1
-
-    .line 13
-    iget p0, p0, Lvm;->a:F
-
-    .line 14
-    .line 15
-    mul-float/2addr p1, p0
-
-    .line 16
-    return p1
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
     :cond_0
-    instance-of v1, p1, Lvm;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-nez v1, :cond_1
-
-    .line 9
-    .line 10
-    return v2
-
-    .line 11
-    :cond_1
-    check-cast p1, Lvm;
-
-    .line 12
-    .line 13
-    iget p0, p0, Lvm;->a:F
-
-    .line 14
-    .line 15
-    iget p1, p1, Lvm;->a:F
-
-    .line 16
-    .line 17
-    cmpl-float p0, p0, p1
-
-    .line 18
-    .line 19
-    if-nez p0, :cond_2
-
-    .line 20
-    .line 21
-    return v0
-
-    .line 22
-    :cond_2
-    return v2
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lvm;->a:F
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    filled-new-array {p0}, [Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    return p0
+    return v1
 .end method
 
 .method public final toString()Ljava/lang/String;
@@ -167,46 +50,112 @@
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v1, "State{mTargetPosition=-1, mData=null, mItemCount=0, mIsMeasuring=false, mPreviousLayoutItemCount=0, mDeletedInvisibleItemCountSincePreviousLayout="
 
     .line 4
     .line 5
-    .line 6
-    iget p0, p0, Lvm;->a:F
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 6
     .line 7
     .line 8
-    const/high16 v1, 0x42c80000    # 100.0f
+    iget v1, p0, Lvm;->a:I
 
     .line 9
     .line 10
-    mul-float/2addr p0, v1
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 11
-    float-to-int p0, p0
-
     .line 12
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 13
+    const-string v1, ", mStructureChanged="
+
     .line 14
     .line 15
-    const-string p0, "%"
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 18
+    iget-boolean v1, p0, Lvm;->b:Z
+
     .line 19
     .line 20
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    move-result-object p0
+    const-string v1, ", mInPreLayout="
 
     .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget-boolean v1, p0, Lvm;->c:Z
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    const-string v1, ", mRunSimpleAnimations="
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    iget-boolean v1, p0, Lvm;->d:Z
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    const-string v1, ", mRunPredictiveAnimations="
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    iget-boolean p0, p0, Lvm;->e:Z
+
+    .line 49
+    .line 50
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    const/16 p0, 0x7d
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p0
+
+    .line 62
     return-object p0
 .end method

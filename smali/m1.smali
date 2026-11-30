@@ -1,6 +1,6 @@
 .class public final Lm1;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public final a:Ltq;
+.field public final a:Ljr;
 
 .field public final b:Ljava/util/ArrayList;
 
@@ -55,19 +55,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ltq;
+    new-instance v0, Ljr;
 
     .line 5
     .line 6
     const/4 v1, 0x0
 
     .line 7
-    invoke-direct {v0, v1}, Ltq;-><init>(I)V
+    invoke-direct {v0, v1}, Ljr;-><init>(I)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lm1;->a:Ltq;
+    iput-object v0, p0, Lm1;->a:Ljr;
 
     .line 11
     .line 12

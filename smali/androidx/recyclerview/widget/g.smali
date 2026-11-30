@@ -1,9 +1,9 @@
 .class public final Landroidx/recyclerview/widget/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lsu;
+.implements Lov;
 
 
 # instance fields
@@ -29,26 +29,7 @@
 
 
 # virtual methods
-.method public final a(I)Landroid/view/View;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Landroidx/recyclerview/widget/g;->a:Landroidx/recyclerview/widget/i;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/i;->o(I)Landroid/view/View;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final b()I
+.method public final a()I
     .locals 1
 
     .line 1
@@ -74,83 +55,7 @@
     return v0
 .end method
 
-.method public final c()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Landroidx/recyclerview/widget/g;->a:Landroidx/recyclerview/widget/i;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/i;->t()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final d(Landroid/view/View;)I
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    check-cast p0, Landroidx/recyclerview/widget/j$a;
-
-    .line 6
-    .line 7
-    invoke-virtual {p1}, Landroid/view/View;->getRight()I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v0
-
-    .line 11
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
-
-    .line 15
-    check-cast p1, Landroidx/recyclerview/widget/j$a;
-
-    .line 16
-    .line 17
-    iget-object p1, p1, Landroidx/recyclerview/widget/j$a;->a:Landroid/graphics/Rect;
-
-    .line 18
-    .line 19
-    iget p1, p1, Landroid/graphics/Rect;->right:I
-
-    .line 20
-    .line 21
-    add-int/2addr v0, p1
-
-    .line 22
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    .line 23
-    .line 24
-    add-int/2addr v0, p0
-
-    .line 25
-    return v0
-.end method
-
-.method public final e(Landroid/view/View;)I
+.method public final b(Landroid/view/View;)I
     .locals 1
 
     .line 1
@@ -202,6 +107,101 @@
     .line 23
     .line 24
     sub-int/2addr v0, p0
+
+    .line 25
+    return v0
+.end method
+
+.method public final c(I)Landroid/view/View;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/recyclerview/widget/g;->a:Landroidx/recyclerview/widget/i;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/i;->o(I)Landroid/view/View;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final d()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/recyclerview/widget/g;->a:Landroidx/recyclerview/widget/i;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/i;->t()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final e(Landroid/view/View;)I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    check-cast p0, Landroidx/recyclerview/widget/j$a;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Landroid/view/View;->getRight()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    check-cast p1, Landroidx/recyclerview/widget/j$a;
+
+    .line 16
+    .line 17
+    iget-object p1, p1, Landroidx/recyclerview/widget/j$a;->a:Landroid/graphics/Rect;
+
+    .line 18
+    .line 19
+    iget p1, p1, Landroid/graphics/Rect;->right:I
+
+    .line 20
+    .line 21
+    add-int/2addr v0, p1
+
+    .line 22
+    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+
+    .line 23
+    .line 24
+    add-int/2addr v0, p0
 
     .line 25
     return v0

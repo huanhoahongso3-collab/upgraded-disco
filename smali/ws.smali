@@ -1,89 +1,78 @@
-.class public abstract Lws;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public final Lws;
+.super Lkb;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+
+# static fields
+.field public static final i:Lws;
+
+.field public static final j:Lws;
+
+.field public static final k:Lws;
+
+.field public static final l:Lws;
 
 
 # direct methods
-.method public static a(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static b(Ljava/lang/Runnable;)Landroid/window/OnBackInvokedCallback;
+.method static synthetic constructor <clinit>()V
     .locals 2
 
     .line 1
-    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    new-instance v0, Lws;
 
     .line 2
     .line 3
-    .line 4
-    new-instance v0, Log;
-
-    .line 5
-    .line 6
-    const/4 v1, 0x1
-
-    .line 7
-    invoke-direct {v0, v1, p0}, Log;-><init>(ILjava/lang/Object;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-object v0
-.end method
-
-.method public static c(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
-
-    .line 2
-    .line 3
-    const v0, 0xf4240
+    const/16 v1, 0x9
 
     .line 4
     .line 5
-    .line 6
-    check-cast p1, Landroid/window/OnBackInvokedCallback;
+    invoke-direct {v0, v1}, Lkb;-><init>(I)V
 
+    .line 6
     .line 7
     .line 8
-    invoke-interface {p0, v0, p1}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
+    sput-object v0, Lws;->i:Lws;
 
     .line 9
     .line 10
+    new-instance v0, Lws;
+
     .line 11
-    return-void
-.end method
+    .line 12
+    invoke-direct {v0, v1}, Lkb;-><init>(I)V
 
-.method public static d(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+    .line 13
+    .line 14
+    .line 15
+    sput-object v0, Lws;->j:Lws;
 
-    .line 1
-    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
+    .line 16
+    .line 17
+    new-instance v0, Lws;
 
-    .line 2
-    .line 3
-    check-cast p1, Landroid/window/OnBackInvokedCallback;
+    .line 18
+    .line 19
+    invoke-direct {v0, v1}, Lkb;-><init>(I)V
 
-    .line 4
-    .line 5
-    invoke-interface {p0, p1}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
+    .line 20
+    .line 21
+    .line 22
+    sput-object v0, Lws;->k:Lws;
 
-    .line 6
-    .line 7
-    .line 8
+    .line 23
+    .line 24
+    new-instance v0, Lws;
+
+    .line 25
+    .line 26
+    invoke-direct {v0, v1}, Lkb;-><init>(I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v0, Lws;->l:Lws;
+
+    .line 30
+    .line 31
     return-void
 .end method

@@ -1,68 +1,184 @@
-.class public final Lgf;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public final enum Lgf;
+.super Ljava/lang/Enum;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# instance fields
-.field public a:Laf;
+# static fields
+.field public static final enum a:Lgf;
 
-.field public b:Ldf;
+.field public static final enum b:Lgf;
+
+.field public static final enum c:Lgf;
+
+.field public static final enum d:Lgf;
+
+.field public static final enum e:Lgf;
+
+.field public static final synthetic f:[Lgf;
 
 
-# virtual methods
-.method public final a(Lff;Lze;)V
-    .locals 3
+# direct methods
+.method static constructor <clinit>()V
+    .locals 7
 
     .line 1
-    invoke-virtual {p2}, Lze;->a()Laf;
+    new-instance v0, Lgf;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    const-string v1, "DESTROYED"
 
+    .line 4
     .line 5
-    iget-object v1, p0, Lgf;->a:Laf;
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
+    sput-object v0, Lgf;->a:Lgf;
 
+    .line 10
     .line 11
+    new-instance v1, Lgf;
+
     .line 12
     .line 13
-    move-result v2
+    const-string v2, "INITIALIZED"
 
     .line 14
-    if-gez v2, :cond_0
-
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    move-object v1, v0
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
-    :cond_0
-    iput-object v1, p0, Lgf;->a:Laf;
-
     .line 18
     .line 19
-    iget-object v1, p0, Lgf;->b:Ldf;
+    sput-object v1, Lgf;->b:Lgf;
 
     .line 20
     .line 21
-    invoke-interface {v1, p1, p2}, Ldf;->b(Lff;Lze;)V
+    new-instance v2, Lgf;
 
     .line 22
     .line 23
-    .line 24
-    iput-object v0, p0, Lgf;->a:Laf;
+    const-string v3, "CREATED"
 
+    .line 24
     .line 25
+    const/4 v4, 0x2
+
     .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lgf;->c:Lgf;
+
+    .line 30
+    .line 31
+    new-instance v3, Lgf;
+
+    .line 32
+    .line 33
+    const-string v4, "STARTED"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, Lgf;->d:Lgf;
+
+    .line 40
+    .line 41
+    new-instance v4, Lgf;
+
+    .line 42
+    .line 43
+    const-string v5, "RESUMED"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v4, Lgf;->e:Lgf;
+
+    .line 50
+    .line 51
+    filled-new-array {v0, v1, v2, v3, v4}, [Lgf;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    sput-object v0, Lgf;->f:[Lgf;
+
+    .line 56
+    .line 57
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lgf;
+    .locals 1
+
+    .line 1
+    const-class v0, Lgf;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lgf;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lgf;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lgf;->f:[Lgf;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lgf;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

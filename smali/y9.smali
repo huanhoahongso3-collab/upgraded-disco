@@ -1,310 +1,344 @@
 .class public final Ly9;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Ljava/util/Set;
-.implements Ljava/io/Serializable;
-.implements Lpe;
+.implements Landroid/text/TextWatcher;
 
 
-# static fields
-.field public static final a:Ly9;
+# instance fields
+.field public final a:Landroid/widget/EditText;
+
+.field public b:Lx9;
+
+.field public c:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Landroid/widget/EditText;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ly9;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Ly9;->a:Landroid/widget/EditText;
+
     .line 5
     .line 6
-    sput-object v0, Ly9;->a:Ly9;
+    const/4 p1, 0x1
+
+    .line 7
+    iput-boolean p1, p0, Ly9;->c:Z
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public static a(Landroid/widget/EditText;I)V
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p1, v0, :cond_3
+
+    .line 3
+    .line 4
+    if-eqz p0, :cond_3
+
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Landroid/view/View;->isAttachedToWindow()Z
 
     .line 7
     .line 8
+    .line 9
+    move-result p1
+
+    .line 10
+    if-eqz p1, :cond_3
+
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Landroid/widget/TextView;->getEditableText()Landroid/text/Editable;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    invoke-static {p0}, Landroid/text/Selection;->getSelectionStart(Ljava/lang/CharSequence;)I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p1
+
+    .line 20
+    invoke-static {p0}, Landroid/text/Selection;->getSelectionEnd(Ljava/lang/CharSequence;)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    invoke-static {}, Lk9;->a()Lk9;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v1
+
+    .line 28
+    const/4 v2, 0x0
+
+    .line 29
+    if-nez p0, :cond_0
+
+    .line 30
+    .line 31
+    move v3, v2
+
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_0
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v3
+
+    .line 40
+    :goto_0
+    invoke-virtual {v1, p0, v2, v3}, Lk9;->e(Ljava/lang/CharSequence;II)Ljava/lang/CharSequence;
+
+    .line 41
+    .line 42
+    .line 43
+    if-ltz p1, :cond_1
+
+    .line 44
+    .line 45
+    if-ltz v0, :cond_1
+
+    .line 46
+    .line 47
+    invoke-static {p0, p1, v0}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;II)V
+
+    .line 48
+    .line 49
+    .line 50
+    return-void
+
+    .line 51
+    :cond_1
+    if-ltz p1, :cond_2
+
+    .line 52
+    .line 53
+    invoke-static {p0, p1}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
+
+    .line 54
+    .line 55
+    .line 56
+    return-void
+
+    .line 57
+    :cond_2
+    if-ltz v0, :cond_3
+
+    .line 58
+    .line 59
+    invoke-static {p0, v0}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_3
     return-void
 .end method
 
 
 # virtual methods
-.method public final bridge synthetic add(Ljava/lang/Object;)Z
+.method public final afterTextChanged(Landroid/text/Editable;)V
     .locals 0
 
     .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    const-string p1, "Operation is not supported for read-only collection"
-
-    .line 4
-    .line 5
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    throw p0
+    return-void
 .end method
 
-.method public final addAll(Ljava/util/Collection;)Z
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
     .locals 0
 
     .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    return-void
+.end method
+
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Ly9;->a:Landroid/widget/EditText;
 
     .line 2
     .line 3
-    const-string p1, "Operation is not supported for read-only collection"
+    invoke-virtual {v0}, Landroid/view/View;->isInEditMode()Z
 
     .line 4
     .line 5
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
     .line 6
+    move-result v1
+
     .line 7
-    .line 8
-    throw p0
-.end method
-
-.method public final clear()V
-    .locals 1
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    const-string v0, "Operation is not supported for read-only collection"
-
-    .line 4
-    .line 5
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    throw p0
-.end method
-
-.method public final bridge contains(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final containsAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p0
-
-    .line 8
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    instance-of p0, p1, Ljava/util/Set;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    check-cast p1, Ljava/util/Set;
-
-    .line 6
-    .line 7
-    invoke-interface {p1}, Ljava/util/Set;->isEmpty()Z
+    if-nez v1, :cond_3
 
     .line 8
     .line 9
-    .line 10
-    move-result p0
+    iget-boolean v1, p0, Ly9;->c:Z
 
+    .line 10
     .line 11
-    if-eqz p0, :cond_0
+    if-eqz v1, :cond_3
 
     .line 12
     .line 13
-    const/4 p0, 0x1
+    sget-object v1, Lk9;->k:Lk9;
 
     .line 14
-    return p0
-
     .line 15
-    :cond_0
-    const/4 p0, 0x0
+    if-eqz v1, :cond_3
 
     .line 16
-    return p0
-.end method
+    .line 17
+    if-gt p3, p4, :cond_3
 
-.method public final hashCode()I
-    .locals 0
+    .line 18
+    .line 19
+    instance-of p3, p1, Landroid/text/Spannable;
 
-    .line 1
-    const/4 p0, 0x0
+    .line 20
+    .line 21
+    if-eqz p3, :cond_3
 
-    .line 2
-    return p0
-.end method
+    .line 22
+    .line 23
+    invoke-static {}, Lk9;->a()Lk9;
 
-.method public final isEmpty()Z
-    .locals 0
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p3
 
-    .line 1
-    const/4 p0, 0x1
+    .line 27
+    invoke-virtual {p3}, Lk9;->b()I
 
-    .line 2
-    return p0
-.end method
+    .line 28
+    .line 29
+    .line 30
+    move-result p3
 
-.method public final iterator()Ljava/util/Iterator;
-    .locals 0
+    .line 31
+    if-eqz p3, :cond_1
 
-    .line 1
-    sget-object p0, Lv9;->a:Lv9;
+    .line 32
+    .line 33
+    const/4 v1, 0x1
 
-    .line 2
-    .line 3
-    return-object p0
-.end method
+    .line 34
+    if-eq p3, v1, :cond_0
 
-.method public final remove(Ljava/lang/Object;)Z
-    .locals 0
+    .line 35
+    .line 36
+    const/4 p1, 0x3
 
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    .line 37
+    if-eq p3, p1, :cond_1
 
-    .line 2
-    .line 3
-    const-string p1, "Operation is not supported for read-only collection"
+    .line 38
+    .line 39
+    goto :goto_0
 
-    .line 4
-    .line 5
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    .line 40
+    :cond_0
+    check-cast p1, Landroid/text/Spannable;
 
-    .line 6
-    .line 7
-    .line 8
-    throw p0
-.end method
+    .line 41
+    .line 42
+    invoke-static {}, Lk9;->a()Lk9;
 
-.method public final removeAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    const-string p1, "Operation is not supported for read-only collection"
-
-    .line 4
-    .line 5
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    throw p0
-.end method
-
-.method public final retainAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    const-string p1, "Operation is not supported for read-only collection"
-
-    .line 4
-    .line 5
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    throw p0
-.end method
-
-.method public final bridge size()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final toArray()[Ljava/lang/Object;
-    .locals 0
-
-    .line 9
-    invoke-static {p0}, Lfb;->F(Ljava/util/Collection;)[Ljava/lang/Object;
-
+    .line 43
+    .line 44
+    .line 45
     move-result-object p0
 
-    return-object p0
-.end method
+    .line 46
+    add-int/2addr p4, p2
 
-.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
-    .locals 0
+    .line 47
+    invoke-virtual {p0, p1, p2, p4}, Lk9;->e(Ljava/lang/CharSequence;II)Ljava/lang/CharSequence;
 
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 48
+    .line 49
+    .line 50
+    return-void
 
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {p0, p1}, Lfb;->G(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+    .line 51
+    :cond_1
+    invoke-static {}, Lk9;->a()Lk9;
 
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p0
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
 
-    .line 8
-    return-object p0
-.end method
+    .line 55
+    iget-object p2, p0, Ly9;->b:Lx9;
 
-.method public final toString()Ljava/lang/String;
-    .locals 0
+    .line 56
+    .line 57
+    if-nez p2, :cond_2
 
-    .line 1
-    const-string p0, "[]"
+    .line 58
+    .line 59
+    new-instance p2, Lx9;
 
-    .line 2
-    .line 3
-    return-object p0
+    .line 60
+    .line 61
+    invoke-direct {p2, v0}, Lx9;-><init>(Landroid/widget/EditText;)V
+
+    .line 62
+    .line 63
+    .line 64
+    iput-object p2, p0, Ly9;->b:Lx9;
+
+    .line 65
+    .line 66
+    :cond_2
+    iget-object p0, p0, Ly9;->b:Lx9;
+
+    .line 67
+    .line 68
+    invoke-virtual {p1, p0}, Lk9;->f(Lh9;)V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_3
+    :goto_0
+    return-void
 .end method

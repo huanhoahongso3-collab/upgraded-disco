@@ -1,18 +1,34 @@
 .class public Lgw;
-.super Lfw;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lz6$a;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public n:Lhe;
+.field public a:Lhw;
+
+.field public b:I
 
 
 # direct methods
-.method public constructor <init>(Lpw;Landroid/view/WindowInsets;)V
+.method public constructor <init>()V
+    .locals 1
+
+    .line 8
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    .line 9
+    iput v0, p0, Lgw;->b:I
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lfw;-><init>(Lpw;Landroid/view/WindowInsets;)V
+    invoke-direct {p0, p1, p2}, Lz6$a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 2
     .line 3
@@ -20,7 +36,7 @@
     const/4 p1, 0x0
 
     .line 5
-    iput-object p1, p0, Lgw;->n:Lhe;
+    iput p1, p0, Lgw;->b:I
 
     .line 6
     .line 7
@@ -29,160 +45,171 @@
 
 
 # virtual methods
-.method public b()Lpw;
-    .locals 1
+.method public l(Lz6;Landroid/view/View;I)Z
+    .locals 0
 
     .line 1
-    iget-object p0, p0, Lfw;->c:Landroid/view/WindowInsets;
+    invoke-virtual {p0, p1, p2, p3}, Lgw;->y(Lz6;Landroid/view/View;I)V
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroid/view/WindowInsets;->consumeStableInsets()Landroid/view/WindowInsets;
-
     .line 4
+    iget-object p1, p0, Lgw;->a:Lhw;
+
     .line 5
     .line 6
-    move-result-object p0
+    if-nez p1, :cond_0
 
     .line 7
-    const/4 v0, 0x0
-
     .line 8
-    invoke-static {p0, v0}, Lpw;->f(Landroid/view/WindowInsets;Landroid/view/View;)Lpw;
+    new-instance p1, Lhw;
 
     .line 9
     .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    return-object p0
-.end method
-
-.method public c()Lpw;
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Lfw;->c:Landroid/view/WindowInsets;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/view/WindowInsets;->consumeSystemWindowInsets()Landroid/view/WindowInsets;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    const/4 v0, 0x0
-
-    .line 8
-    invoke-static {p0, v0}, Lpw;->f(Landroid/view/WindowInsets;Landroid/view/View;)Lpw;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    return-object p0
-.end method
-
-.method public final h()Lhe;
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lgw;->n:Lhe;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lfw;->c:Landroid/view/WindowInsets;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Landroid/view/WindowInsets;->getStableInsetLeft()I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v1
+    invoke-direct {p1, p2}, Lhw;-><init>(Landroid/view/View;)V
 
     .line 11
-    invoke-virtual {v0}, Landroid/view/WindowInsets;->getStableInsetTop()I
-
     .line 12
     .line 13
-    .line 14
-    move-result v2
+    iput-object p1, p0, Lgw;->a:Lhw;
 
+    .line 14
     .line 15
-    invoke-virtual {v0}, Landroid/view/WindowInsets;->getStableInsetRight()I
+    :cond_0
+    iget-object p1, p0, Lgw;->a:Lhw;
 
     .line 16
     .line 17
-    .line 18
-    move-result v3
+    iget-object p2, p1, Lhw;->a:Landroid/view/View;
 
+    .line 18
     .line 19
-    invoke-virtual {v0}, Landroid/view/WindowInsets;->getStableInsetBottom()I
+    invoke-virtual {p2}, Landroid/view/View;->getTop()I
 
     .line 20
     .line 21
     .line 22
-    move-result v0
+    move-result p3
 
     .line 23
-    invoke-static {v1, v2, v3, v0}, Lhe;->b(IIII)Lhe;
+    iput p3, p1, Lhw;->b:I
 
     .line 24
     .line 25
+    invoke-virtual {p2}, Landroid/view/View;->getLeft()I
+
     .line 26
-    move-result-object v0
-
     .line 27
-    iput-object v0, p0, Lgw;->n:Lhe;
-
     .line 28
+    move-result p2
+
     .line 29
-    :cond_0
-    iget-object p0, p0, Lgw;->n:Lhe;
+    iput p2, p1, Lhw;->c:I
 
     .line 30
     .line 31
-    return-object p0
-.end method
+    iget-object p1, p0, Lgw;->a:Lhw;
 
-.method public l()Z
-    .locals 0
+    .line 32
+    .line 33
+    invoke-virtual {p1}, Lhw;->a()V
 
-    .line 1
-    iget-object p0, p0, Lfw;->c:Landroid/view/WindowInsets;
+    .line 34
+    .line 35
+    .line 36
+    iget p1, p0, Lgw;->b:I
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/view/WindowInsets;->isConsumed()Z
+    .line 37
+    .line 38
+    if-eqz p1, :cond_2
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
+    .line 39
+    .line 40
+    iget-object p2, p0, Lgw;->a:Lhw;
 
-    .line 7
+    .line 41
+    .line 42
+    iget p3, p2, Lhw;->d:I
+
+    .line 43
+    .line 44
+    if-eq p3, p1, :cond_1
+
+    .line 45
+    .line 46
+    iput p1, p2, Lhw;->d:I
+
+    .line 47
+    .line 48
+    invoke-virtual {p2}, Lhw;->a()V
+
+    .line 49
+    .line 50
+    .line 51
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 52
+    iput p1, p0, Lgw;->b:I
+
+    .line 53
+    .line 54
+    :cond_2
+    const/4 p0, 0x1
+
+    .line 55
     return p0
 .end method
 
-.method public p(Lhe;)V
+.method public final w()I
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lgw;->n:Lhe;
+    iget-object p0, p0, Lgw;->a:Lhw;
 
     .line 2
     .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    iget p0, p0, Lhw;->d:I
+
+    .line 6
+    .line 7
+    return p0
+
+    .line 8
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 9
+    return p0
+.end method
+
+.method public x()I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lgw;->w()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public y(Lz6;Landroid/view/View;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1, p2, p3}, Lz6;->r(Landroid/view/View;I)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method

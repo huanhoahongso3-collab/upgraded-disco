@@ -1,4 +1,4 @@
-# Works best with Spotify 9.0.40.391 (com.spotify.music)
+# Works best with Spotify 9.1.94.1929 (com.spotify.music)
 version: 3.0.3-dirty
 apkFileName: sul.j.apk
 usesFramework:
@@ -9,7 +9,7 @@ sdkInfo:
   targetSdkVersion: 37
 versionInfo:
   versionCode: 33
-  versionName: 260625
+  versionName: 261106
 resourcesInfo:
   packageId: 127
 doNotCompress:

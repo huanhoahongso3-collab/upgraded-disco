@@ -1,133 +1,122 @@
-.class public final Lh5;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public abstract Lh5;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Lo5;
+# static fields
+.field public static final a:Ljava/nio/charset/Charset;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lo5;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lh5;->a:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lh5;->b:Lo5;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    iget p1, p0, Lh5;->a:I
+    const-string v0, "UTF-8"
 
     .line 2
     .line 3
-    iget-object p0, p0, Lh5;->b:Lo5;
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
-
     .line 6
-    .line 7
-    .line 8
-    invoke-interface {p0}, Lo5;->getRevealInfo()Ln5;
+    move-result-object v0
 
+    .line 7
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
     .line 9
     .line 10
-    .line 11
-    move-result-object p1
+    sput-object v0, Lh5;->a:Ljava/nio/charset/Charset;
 
+    .line 11
     .line 12
-    const v0, 0x7f7fffff    # Float.MAX_VALUE
+    const-string v0, "UTF-16"
 
     .line 13
     .line 14
-    .line 15
-    iput v0, p1, Ln5;->c:F
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
 
+    .line 15
     .line 16
     .line 17
-    invoke-interface {p0, p1}, Lo5;->setRevealInfo(Ln5;)V
+    move-result-object v0
 
     .line 18
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 19
     .line 20
-    return-void
-
     .line 21
-    :pswitch_0
-    invoke-interface {p0}, Lo5;->c()V
+    const-string v0, "UTF-16BE"
 
     .line 22
     .line 23
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
     .line 24
-    return-void
-
     .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    .line 26
+    move-result-object v0
 
-.method public onAnimationStart(Landroid/animation/Animator;)V
-    .locals 1
+    .line 27
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 1
-    iget v0, p0, Lh5;->a:I
+    .line 28
+    .line 29
+    .line 30
+    const-string v0, "UTF-16LE"
 
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    .line 31
+    .line 32
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
 
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
 
-    .line 7
-    .line 8
-    .line 9
+    .line 36
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 37
+    .line 38
+    .line 39
+    const-string v0, "US-ASCII"
+
+    .line 40
+    .line 41
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 46
+    .line 47
+    .line 48
+    const-string v0, "ISO-8859-1"
+
+    .line 49
+    .line 50
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v0
+
+    .line 54
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 55
+    .line 56
+    .line 57
     return-void
-
-    .line 10
-    :pswitch_0
-    iget-object p0, p0, Lh5;->b:Lo5;
-
-    .line 11
-    .line 12
-    invoke-interface {p0}, Lo5;->b()V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-
-    .line 16
-    nop
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

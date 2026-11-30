@@ -1,6 +1,6 @@
 .class public final Landroidx/recyclerview/widget/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
@@ -12,7 +12,7 @@
 
 .field public d:I
 
-.field public e:Lim;
+.field public e:Lsm;
 
 .field public final synthetic f:Landroidx/recyclerview/widget/j;
 
@@ -86,7 +86,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Landroidx/recyclerview/widget/j;->U:Llm;
+    iget-object v1, v0, Landroidx/recyclerview/widget/j;->U:Lvm;
 
     .line 4
     .line 5
@@ -94,7 +94,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {v1}, Llm;->a()I
+    invoke-virtual {v1}, Lvm;->a()I
 
     .line 8
     .line 9
@@ -106,7 +106,7 @@
 
     .line 12
     .line 13
-    iget-boolean v2, v1, Llm;->c:Z
+    iget-boolean v2, v1, Lvm;->c:Z
 
     .line 14
     .line 15
@@ -129,11 +129,11 @@
 
     .line 23
     .line 24
-    iget-object v2, v0, Landroidx/recyclerview/widget/j;->d:Lt2;
+    iget-object v2, v0, Landroidx/recyclerview/widget/j;->d:Lw2;
 
     .line 25
     .line 26
-    iget-object v2, v2, Lt2;->d:Ljava/lang/Object;
+    iget-object v2, v2, Lw2;->d:Ljava/lang/Object;
 
     .line 27
     .line 28
@@ -172,11 +172,11 @@
 
     .line 44
     .line 45
-    iget-object p0, v0, Landroidx/recyclerview/widget/j;->c:Lt2;
+    iget-object p0, v0, Landroidx/recyclerview/widget/j;->c:Lw2;
 
     .line 46
     .line 47
-    invoke-virtual {p0, p1, v4}, Lt2;->i(II)I
+    invoke-virtual {p0, p1, v4}, Lw2;->i(II)I
 
     .line 48
     .line 49
@@ -237,7 +237,7 @@
     .line 77
     .line 78
     .line 79
-    invoke-virtual {v1}, Llm;->a()I
+    invoke-virtual {v1}, Lvm;->a()I
 
     .line 80
     .line 81
@@ -280,7 +280,7 @@
 
     .line 101
     :cond_1
-    invoke-static {p0, v4}, Lab;->a(Ljava/util/ArrayList;I)Ljava/lang/ClassCastException;
+    invoke-static {p0, v4}, Lgb;->a(Ljava/util/ArrayList;I)Ljava/lang/ClassCastException;
 
     .line 102
     .line 103
@@ -313,7 +313,7 @@
 
     .line 116
     :cond_3
-    invoke-static {v2, v4}, Lab;->a(Ljava/util/ArrayList;I)Ljava/lang/ClassCastException;
+    invoke-static {v2, v4}, Lgb;->a(Ljava/util/ArrayList;I)Ljava/lang/ClassCastException;
 
     .line 117
     .line 118
@@ -370,7 +370,7 @@
     .line 144
     .line 145
     .line 146
-    invoke-virtual {v1}, Llm;->a()I
+    invoke-virtual {v1}, Lvm;->a()I
 
     .line 147
     .line 148
@@ -476,7 +476,7 @@
 
     .line 29
     .line 30
-    invoke-static {}, Lxi;->c()V
+    invoke-static {}, Lhg;->a()V
 
     .line 31
     .line 32

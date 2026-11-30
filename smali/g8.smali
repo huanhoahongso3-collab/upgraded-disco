@@ -1,14 +1,30 @@
 .class public final Lg8;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final a:Landroid/view/DisplayCutout;
+.field public final a:Ljava/lang/String;
+
+.field public final b:Ljava/lang/String;
+
+.field public final c:J
+
+.field public d:J
+
+.field public e:I
+
+.field public final f:I
+
+.field public final g:I
+
+.field public h:[I
+
+.field public final i:Ljava/util/TreeMap;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/DisplayCutout;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;JIII[ILjava/util/TreeMap;)V
     .locals 0
 
     .line 1
@@ -17,146 +33,45 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lg8;->a:Landroid/view/DisplayCutout;
+    iput-object p1, p0, Lg8;->a:Ljava/lang/String;
 
     .line 5
     .line 6
-    return-void
-.end method
+    iput-object p2, p0, Lg8;->b:Ljava/lang/String;
 
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    if-ne p0, p1, :cond_0
-
-    .line 2
-    .line 3
-    const/4 p0, 0x1
-
-    .line 4
-    return p0
-
-    .line 5
-    :cond_0
-    if-eqz p1, :cond_2
-
-    .line 6
     .line 7
-    const-class v0, Lg8;
-
     .line 8
-    .line 9
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-wide p3, p0, Lg8;->c:J
 
+    .line 9
     .line 10
+    const-wide/16 p1, 0x0
+
     .line 11
     .line 12
-    move-result-object v1
+    iput-wide p1, p0, Lg8;->d:J
 
     .line 13
-    if-eq v0, v1, :cond_1
-
     .line 14
-    .line 15
-    goto :goto_0
+    iput p5, p0, Lg8;->e:I
 
+    .line 15
     .line 16
-    :cond_1
-    check-cast p1, Lg8;
+    iput p6, p0, Lg8;->f:I
 
     .line 17
     .line 18
-    iget-object p0, p0, Lg8;->a:Landroid/view/DisplayCutout;
+    iput p7, p0, Lg8;->g:I
 
     .line 19
     .line 20
-    iget-object p1, p1, Lg8;->a:Landroid/view/DisplayCutout;
+    iput-object p8, p0, Lg8;->h:[I
 
     .line 21
     .line 22
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iput-object p9, p0, Lg8;->i:Ljava/util/TreeMap;
 
     .line 23
     .line 24
-    .line 25
-    move-result p0
-
-    .line 26
-    return p0
-
-    .line 27
-    :cond_2
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 28
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lg8;->a:Landroid/view/DisplayCutout;
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Lx;->b(Landroid/view/DisplayCutout;)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "DisplayCutoutCompat{"
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p0, p0, Lg8;->a:Landroid/view/DisplayCutout;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string p0, "}"
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    return-object p0
+    return-void
 .end method

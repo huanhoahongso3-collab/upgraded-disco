@@ -1,46 +1,20 @@
-.class public final Ls6;
+.class public abstract Ls6;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-
-# instance fields
-.field public final a:Lr6;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # direct methods
-.method public constructor <init>(Lr6;)V
+.method public static a(Landroid/os/Looper;)Landroid/os/Handler;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p0}, Lx;->d(Landroid/os/Looper;)Landroid/os/Handler;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ls6;->a:Lr6;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ls6;->a:Lr6;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
     move-result-object p0
 
-    .line 7
+    .line 5
     return-object p0
 .end method

@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/behavior/HideViewOnScrollBehavior;
-.super Lv6$a;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lz6$a;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
@@ -9,17 +9,17 @@
         "<V:",
         "Landroid/view/View;",
         ">",
-        "Lv6$a;"
+        "Lz6$a;"
     }
 .end annotation
 
 
 # instance fields
-.field public a:Lme;
+.field public a:Lto;
 
 .field public b:Landroid/view/accessibility/AccessibilityManager;
 
-.field public c:Lvd;
+.field public c:Lce;
 
 .field public final d:Z
 
@@ -86,7 +86,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lv6$a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {p0, p1, p2}, Lz6$a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 2
     .line 3
@@ -138,7 +138,7 @@
 
 
 # virtual methods
-.method public final l(Lv6;Landroid/view/View;I)Z
+.method public final l(Lz6;Landroid/view/View;I)Z
     .locals 5
 
     .line 1
@@ -193,7 +193,7 @@
 
     .line 24
     .line 25
-    iget-object v2, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->c:Lvd;
+    iget-object v2, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->c:Lce;
 
     .line 26
     .line 27
@@ -201,16 +201,16 @@
 
     .line 28
     .line 29
-    new-instance v2, Lvd;
+    new-instance v2, Lce;
 
     .line 30
     .line 31
-    invoke-direct {v2, p0, p2, v1}, Lvd;-><init>(Lv6$a;Landroid/view/View;I)V
+    invoke-direct {v2, p0, p2, v1}, Lce;-><init>(Lz6$a;Landroid/view/View;I)V
 
     .line 32
     .line 33
     .line 34
-    iput-object v2, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->c:Lvd;
+    iput-object v2, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->c:Lce;
 
     .line 35
     .line 36
@@ -219,11 +219,11 @@
     .line 37
     .line 38
     .line 39
-    new-instance p1, Lz4;
+    new-instance p1, Ld5;
 
     .line 40
     .line 41
-    invoke-direct {p1, v0, p0}, Lz4;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, Ld5;-><init>(ILjava/lang/Object;)V
 
     .line 42
     .line 43
@@ -254,11 +254,11 @@
     move-result-object v2
 
     .line 57
-    check-cast v2, Ly6;
+    check-cast v2, Lc7;
 
     .line 58
     .line 59
-    iget v2, v2, Ly6;->c:I
+    iget v2, v2, Lc7;->c:I
 
     .line 60
     .line 61
@@ -333,11 +333,11 @@
     .line 90
     .line 91
     :goto_2
-    iget-object p3, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lme;
+    iget-object p3, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lto;
 
     .line 92
     .line 93
-    invoke-virtual {p3, p2, p1}, Lme;->i(Landroid/view/View;Landroid/view/ViewGroup$MarginLayoutParams;)I
+    invoke-virtual {p3, p2, p1}, Lto;->l(Landroid/view/View;Landroid/view/ViewGroup$MarginLayoutParams;)I
 
     .line 94
     .line 95
@@ -366,7 +366,7 @@
 
     .line 107
     .line 108
-    invoke-static {p1, p3, v0}, Lib;->u(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Lmb;->p(Landroid/content/Context;II)I
 
     .line 109
     .line 110
@@ -395,7 +395,7 @@
 
     .line 122
     .line 123
-    invoke-static {p1, p3, v0}, Lib;->u(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Lmb;->p(Landroid/content/Context;II)I
 
     .line 124
     .line 125
@@ -415,7 +415,7 @@
     move-result-object p1
 
     .line 133
-    sget-object p3, Ln1;->d:Lua;
+    sget-object p3, Ln1;->d:Lab;
 
     .line 134
     .line 135
@@ -424,7 +424,7 @@
     .line 136
     .line 137
     .line 138
-    invoke-static {p1, v0, p3}, Lib;->v(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, p3}, Lmb;->q(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 139
     .line 140
@@ -444,11 +444,11 @@
     move-result-object p1
 
     .line 148
-    sget-object p2, Ln1;->c:Lua;
+    sget-object p2, Ln1;->c:Lab;
 
     .line 149
     .line 150
-    invoke-static {p1, v0, p2}, Lib;->v(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, p2}, Lmb;->q(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 151
     .line 152
@@ -463,7 +463,7 @@
     return v4
 .end method
 
-.method public final p(Lv6;Landroid/view/View;III[I)V
+.method public final p(Lz6;Landroid/view/View;III[I)V
     .locals 0
 
     .line 1
@@ -557,11 +557,11 @@
 
     .line 43
     .line 44
-    iget-object p6, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lme;
+    iget-object p6, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lto;
 
     .line 45
     .line 46
-    invoke-virtual {p6, p2, p1}, Lme;->k(Landroid/view/View;I)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {p6, p2, p1}, Lto;->n(Landroid/view/View;I)Landroid/view/ViewPropertyAnimator;
 
     .line 47
     .line 48
@@ -585,14 +585,14 @@
     move-result-object p1
 
     .line 58
-    new-instance p3, Lpa;
+    new-instance p3, Lva;
 
     .line 59
     .line 60
     const/4 p4, 0x2
 
     .line 61
-    invoke-direct {p3, p0, p2, p4}, Lpa;-><init>(Lv6$a;Landroid/view/View;I)V
+    invoke-direct {p3, p0, p2, p4}, Lva;-><init>(Lz6$a;Landroid/view/View;I)V
 
     .line 62
     .line 63
@@ -627,7 +627,7 @@
     return-void
 .end method
 
-.method public final t(Lv6;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)Z
+.method public final t(Lz6;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)Z
     .locals 0
 
     .line 1
@@ -655,7 +655,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lme;
+    iget-object v0, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lto;
 
     .line 2
     .line 3
@@ -663,7 +663,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lme;->j()I
+    invoke-virtual {v0}, Lto;->m()I
 
     .line 6
     .line 7
@@ -702,16 +702,16 @@
 
     .line 20
     .line 21
-    new-instance p1, Lwd;
+    new-instance p1, Lde;
 
     .line 22
     .line 23
-    invoke-direct {p1, v1}, Lwd;-><init>(I)V
+    invoke-direct {p1, v1}, Lde;-><init>(I)V
 
     .line 24
     .line 25
     .line 26
-    iput-object p1, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lme;
+    iput-object p1, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lto;
 
     .line 27
     .line 28
@@ -767,19 +767,19 @@
 
     .line 54
     :cond_3
-    new-instance p1, Lwd;
+    new-instance p1, Lde;
 
     .line 55
     .line 56
     const/4 v0, 0x0
 
     .line 57
-    invoke-direct {p1, v0}, Lwd;-><init>(I)V
+    invoke-direct {p1, v0}, Lde;-><init>(I)V
 
     .line 58
     .line 59
     .line 60
-    iput-object p1, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lme;
+    iput-object p1, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lto;
 
     .line 61
     .line 62
@@ -787,16 +787,16 @@
 
     .line 63
     :cond_4
-    new-instance p1, Lwd;
+    new-instance p1, Lde;
 
     .line 64
     .line 65
-    invoke-direct {p1, v0}, Lwd;-><init>(I)V
+    invoke-direct {p1, v0}, Lde;-><init>(I)V
 
     .line 66
     .line 67
     .line 68
-    iput-object p1, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lme;
+    iput-object p1, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lto;
 
     .line 69
     .line 70
@@ -846,7 +846,7 @@
     .line 19
     .line 20
     :cond_1
-    iget-object v0, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lme;
+    iget-object v0, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lto;
 
     .line 21
     .line 22
@@ -866,14 +866,14 @@
 
     .line 29
     .line 30
-    iget-object v4, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lme;
+    iget-object v4, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->a:Lto;
 
     .line 31
     .line 32
     const/4 v5, 0x0
 
     .line 33
-    invoke-virtual {v4, p1, v5}, Lme;->k(Landroid/view/View;I)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v4, p1, v5}, Lto;->n(Landroid/view/View;I)Landroid/view/ViewPropertyAnimator;
 
     .line 34
     .line 35
@@ -897,11 +897,11 @@
     move-result-object v0
 
     .line 45
-    new-instance v2, Lpa;
+    new-instance v2, Lva;
 
     .line 46
     .line 47
-    invoke-direct {v2, p0, p1, v1}, Lpa;-><init>(Lv6$a;Landroid/view/View;I)V
+    invoke-direct {v2, p0, p1, v1}, Lva;-><init>(Lz6$a;Landroid/view/View;I)V
 
     .line 48
     .line 49
@@ -1109,7 +1109,7 @@
     .line 87
     .line 88
     .line 89
-    invoke-static {}, Lxi;->c()V
+    invoke-static {}, Lhg;->a()V
 
     .line 90
     .line 91

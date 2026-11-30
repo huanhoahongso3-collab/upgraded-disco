@@ -1,133 +1,235 @@
-.class public final Lg2;
+.class public abstract Lg2;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Landroid/view/View;
-
-.field public final synthetic d:Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/TextView;Landroid/graphics/Typeface;I)V
-    .locals 1
+.method public static a(Landroid/view/DragEvent;Landroid/widget/TextView;Landroid/app/Activity;)Z
+    .locals 2
 
     .line 1
-    const/4 v0, 0x0
+    invoke-virtual {p2, p0}, Landroid/app/Activity;->requestDragAndDropPermissions(Landroid/view/DragEvent;)Landroid/view/DragAndDropPermissions;
 
     .line 2
-    iput v0, p0, Lg2;->a:I
-
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, Landroid/view/DragEvent;->getX()F
 
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lg2;->c:Landroid/view/View;
+    move-result p2
 
     .line 8
-    .line 9
-    iput-object p2, p0, Lg2;->d:Ljava/lang/Object;
+    invoke-virtual {p0}, Landroid/view/DragEvent;->getY()F
 
+    .line 9
     .line 10
     .line 11
-    iput p3, p0, Lg2;->b:I
+    move-result v0
 
     .line 12
-    .line 13
-    return-void
-.end method
-
-.method public constructor <init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;Landroid/view/View;I)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, Lg2;->a:I
-
-    .line 14
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lg2;->d:Ljava/lang/Object;
-
-    iput-object p2, p0, Lg2;->c:Landroid/view/View;
-
-    iput p3, p0, Lg2;->b:I
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lg2;->a:I
-
-    .line 2
-    .line 3
-    iget v1, p0, Lg2;->b:I
-
-    .line 4
-    .line 5
-    iget-object v2, p0, Lg2;->c:Landroid/view/View;
-
-    .line 6
-    .line 7
-    iget-object p0, p0, Lg2;->d:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
-
-    .line 10
-    .line 11
-    .line 12
-    check-cast p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+    invoke-virtual {p1, p2, v0}, Landroid/widget/TextView;->getOffsetForPosition(FF)I
 
     .line 13
     .line 14
-    const/4 v0, 0x0
-
     .line 15
-    invoke-virtual {p0, v2, v1, v0}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->M(Landroid/view/View;IZ)V
+    move-result p2
 
     .line 16
+    invoke-virtual {p1}, Landroid/widget/TextView;->beginBatchEdit()V
+
     .line 17
     .line 18
-    return-void
-
     .line 19
-    :pswitch_0
-    check-cast v2, Landroid/widget/TextView;
+    :try_start_0
+    invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
     .line 20
     .line 21
-    check-cast p0, Landroid/graphics/Typeface;
+    .line 22
+    move-result-object v0
+
+    .line 23
+    check-cast v0, Landroid/text/Spannable;
+
+    .line 24
+    .line 25
+    invoke-static {v0, p2}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Landroid/view/DragEvent;->getClipData()Landroid/content/ClipData;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 33
+    .line 34
+    const/16 v0, 0x1f
+
+    .line 35
+    .line 36
+    const/4 v1, 0x3
+
+    .line 37
+    if-lt p2, v0, :cond_0
+
+    .line 38
+    .line 39
+    new-instance p2, Lh0;
+
+    .line 40
+    .line 41
+    invoke-direct {p2, p0, v1}, Lh0;-><init>(Landroid/content/ClipData;I)V
+
+    .line 42
+    .line 43
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :cond_0
+    new-instance p2, Lu6;
+
+    .line 46
+    .line 47
+    invoke-direct {p2}, Lu6;-><init>()V
+
+    .line 48
+    .line 49
+    .line 50
+    iput-object p0, p2, Lu6;->b:Ljava/lang/Object;
+
+    .line 51
+    .line 52
+    iput v1, p2, Lu6;->c:I
+
+    .line 53
+    .line 54
+    :goto_0
+    invoke-interface {p2}, Lt6;->build()Lw6;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p0
+
+    .line 58
+    invoke-static {p1, p0}, Law;->g(Landroid/view/View;Lw6;)Lw6;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {p1}, Landroid/widget/TextView;->endBatchEdit()V
+
+    .line 62
+    .line 63
+    .line 64
+    const/4 p0, 0x1
+
+    .line 65
+    return p0
+
+    .line 66
+    :catchall_0
+    move-exception p0
+
+    .line 67
+    invoke-virtual {p1}, Landroid/widget/TextView;->endBatchEdit()V
+
+    .line 68
+    .line 69
+    .line 70
+    throw p0
+.end method
+
+.method public static b(Landroid/view/DragEvent;Landroid/view/View;Landroid/app/Activity;)Z
+    .locals 2
+
+    .line 1
+    invoke-virtual {p2, p0}, Landroid/app/Activity;->requestDragAndDropPermissions(Landroid/view/DragEvent;)Landroid/view/DragAndDropPermissions;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Landroid/view/DragEvent;->getClipData()Landroid/content/ClipData;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 9
+    .line 10
+    const/16 v0, 0x1f
+
+    .line 11
+    .line 12
+    const/4 v1, 0x3
+
+    .line 13
+    if-lt p2, v0, :cond_0
+
+    .line 14
+    .line 15
+    new-instance p2, Lh0;
+
+    .line 16
+    .line 17
+    invoke-direct {p2, p0, v1}, Lh0;-><init>(Landroid/content/ClipData;I)V
+
+    .line 18
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    new-instance p2, Lu6;
 
     .line 22
     .line 23
-    invoke-virtual {v2, p0, v1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
+    invoke-direct {p2}, Lu6;-><init>()V
 
     .line 24
     .line 25
     .line 26
-    return-void
+    iput-object p0, p2, Lu6;->b:Ljava/lang/Object;
 
     .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 28
+    iput v1, p2, Lu6;->c:I
+
+    .line 29
+    .line 30
+    :goto_0
+    invoke-interface {p2}, Lt6;->build()Lw6;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p0
+
+    .line 34
+    invoke-static {p1, p0}, Law;->g(Landroid/view/View;Lw6;)Lw6;
+
+    .line 35
+    .line 36
+    .line 37
+    const/4 p0, 0x1
+
+    .line 38
+    return p0
 .end method

@@ -1,493 +1,542 @@
-.class public final Lpi;
-.super Li3;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public Lpi;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
+.field public final a:Landroid/content/Context;
+
+.field public final b:Lki;
+
+.field public final c:Z
+
 .field public final d:I
 
 .field public final e:I
 
-.field public final f:Ljava/lang/String;
+.field public f:Landroid/view/View;
 
-.field public final g:I
+.field public g:I
 
-.field public final h:Lks;
+.field public h:Z
 
-.field public final i:Lks;
+.field public i:Lui;
 
-.field public final j:Lks;
+.field public j:Lni;
 
-.field public final k:Lks;
+.field public k:Landroid/widget/PopupWindow$OnDismissListener;
+
+.field public final l:Loi;
 
 
 # direct methods
-.method public constructor <init>(Lorg/luckypray/dexkit/DexKitBridge;IIIILjava/lang/String;ILjava/util/ArrayList;)V
-    .locals 6
+.method public constructor <init>(IILki;Landroid/content/Context;Landroid/view/View;Z)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Li3;-><init>(Lorg/luckypray/dexkit/DexKitBridge;II)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput p4, p0, Lpi;->d:I
+    const v0, 0x800003
 
     .line 5
     .line 6
-    iput p5, p0, Lpi;->e:I
-
     .line 7
+    iput v0, p0, Lpi;->g:I
+
     .line 8
-    iput-object p6, p0, Lpi;->f:Ljava/lang/String;
-
     .line 9
+    new-instance v0, Loi;
+
     .line 10
-    iput p7, p0, Lpi;->g:I
-
     .line 11
-    .line 12
-    new-instance p4, Lr5;
+    invoke-direct {v0, p0}, Loi;-><init>(Lpi;)V
 
+    .line 12
     .line 13
     .line 14
-    const/4 p5, 0x4
+    iput-object v0, p0, Lpi;->l:Loi;
 
     .line 15
-    invoke-direct {p4, p5, p0}, Lr5;-><init>(ILjava/lang/Object;)V
-
     .line 16
+    iput-object p4, p0, Lpi;->a:Landroid/content/Context;
+
     .line 17
     .line 18
-    new-instance p5, Lks;
+    iput-object p3, p0, Lpi;->b:Lki;
 
     .line 19
     .line 20
-    invoke-direct {p5, p4}, Lks;-><init>(Lic;)V
+    iput-object p5, p0, Lpi;->f:Landroid/view/View;
 
     .line 21
     .line 22
+    iput-boolean p6, p0, Lpi;->c:Z
+
     .line 23
-    iput-object p5, p0, Lpi;->h:Lks;
-
     .line 24
+    iput p1, p0, Lpi;->d:I
+
     .line 25
-    new-instance p4, Lni;
-
     .line 26
+    iput p2, p0, Lpi;->e:I
+
     .line 27
-    const/4 p5, 0x0
-
     .line 28
-    invoke-direct {p4, p1, p0, p3, p5}, Lni;-><init>(Lorg/luckypray/dexkit/DexKitBridge;Lpi;II)V
-
-    .line 29
-    .line 30
-    .line 31
-    new-instance p5, Lks;
-
-    .line 32
-    .line 33
-    invoke-direct {p5, p4}, Lks;-><init>(Lic;)V
-
-    .line 34
-    .line 35
-    .line 36
-    iput-object p5, p0, Lpi;->i:Lks;
-
-    .line 37
-    .line 38
-    new-instance p4, Lni;
-
-    .line 39
-    .line 40
-    const/4 p5, 0x1
-
-    .line 41
-    invoke-direct {p4, p1, p0, p3, p5}, Lni;-><init>(Lorg/luckypray/dexkit/DexKitBridge;Lpi;II)V
-
-    .line 42
-    .line 43
-    .line 44
-    new-instance p5, Lks;
-
-    .line 45
-    .line 46
-    invoke-direct {p5, p4}, Lks;-><init>(Lic;)V
-
-    .line 47
-    .line 48
-    .line 49
-    iput-object p5, p0, Lpi;->j:Lks;
-
-    .line 50
-    .line 51
-    new-instance v0, Loi;
-
-    .line 52
-    .line 53
-    const/4 v5, 0x1
-
-    .line 54
-    move-object v2, p0
-
-    .line 55
-    move-object v1, p1
-
-    .line 56
-    move v4, p2
-
-    .line 57
-    move v3, p3
-
-    .line 58
-    invoke-direct/range {v0 .. v5}, Loi;-><init>(Lorg/luckypray/dexkit/DexKitBridge;Lpi;III)V
-
-    .line 59
-    .line 60
-    .line 61
-    move-object p2, v2
-
-    .line 62
-    move p4, v4
-
-    .line 63
-    new-instance p0, Lks;
-
-    .line 64
-    .line 65
-    invoke-direct {p0, v0}, Lks;-><init>(Lic;)V
-
-    .line 66
-    .line 67
-    .line 68
-    iput-object p0, p2, Lpi;->k:Lks;
-
-    .line 69
-    .line 70
-    new-instance p0, Loi;
-
-    .line 71
-    .line 72
-    const/4 p5, 0x0
-
-    .line 73
-    invoke-direct/range {p0 .. p5}, Loi;-><init>(Lorg/luckypray/dexkit/DexKitBridge;Lpi;III)V
-
-    .line 74
-    .line 75
-    .line 76
-    new-instance p1, Lks;
-
-    .line 77
-    .line 78
-    invoke-direct {p1, p0}, Lks;-><init>(Lic;)V
-
-    .line 79
-    .line 80
-    .line 81
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()La8;
-    .locals 0
+.method public final a()Lni;
+    .locals 9
 
     .line 1
-    iget-object p0, p0, Lpi;->h:Lks;
+    iget-object v0, p0, Lpi;->j:Lni;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lks;->getValue()Ljava/lang/Object;
+    if-nez v0, :cond_1
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, La8;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lpi;
+    const-string v0, "window"
 
     .line 6
     .line 7
-    if-eqz v1, :cond_1
+    iget-object v1, p0, Lpi;->a:Landroid/content/Context;
 
     .line 8
     .line 9
-    check-cast p1, Lpi;
+    invoke-virtual {v1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 10
     .line 11
-    iget-object p1, p1, Lpi;->f:Ljava/lang/String;
-
     .line 12
+    move-result-object v0
+
     .line 13
-    iget-object p0, p0, Lpi;->f:Ljava/lang/String;
+    check-cast v0, Landroid/view/WindowManager;
 
     .line 14
     .line 15
-    invoke-static {p1, p0}, Lme;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-interface {v0}, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
 
     .line 16
     .line 17
     .line 18
-    move-result p0
+    move-result-object v0
 
     .line 19
-    if-eqz p0, :cond_1
+    new-instance v2, Landroid/graphics/Point;
 
     .line 20
     .line 21
-    return v0
-
-    .line 22
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 23
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lpi;->f:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 7
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    const-string v1, " "
-
-    .line 7
-    .line 8
-    iget v2, p0, Lpi;->e:I
-
-    .line 9
-    .line 10
-    if-eqz v2, :cond_0
-
-    .line 11
-    .line 12
-    invoke-static {v2}, Ljava/lang/reflect/Modifier;->toString(I)Ljava/lang/String;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v2
-
-    .line 16
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    .line 17
-    .line 18
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 19
-    .line 20
-    .line 21
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v2}, Landroid/graphics/Point;-><init>()V
 
     .line 22
     .line 23
     .line 24
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v2}, Landroid/view/Display;->getRealSize(Landroid/graphics/Point;)V
 
     .line 25
     .line 26
     .line 27
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget v0, v2, Landroid/graphics/Point;->x:I
 
     .line 28
     .line 29
-    .line 30
-    move-result-object v2
+    iget v2, v2, Landroid/graphics/Point;->y:I
 
+    .line 30
     .line 31
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v2}, Ljava/lang/Math;->min(II)I
 
     .line 32
     .line 33
     .line 34
-    :cond_0
-    invoke-virtual {p0}, Lpi;->b()La8;
+    move-result v0
 
     .line 35
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
     .line 36
     .line 37
-    move-result-object v2
-
     .line 38
-    iget-object v2, v2, La8;->d:Ljava/lang/String;
+    move-result-object v1
 
     .line 39
-    .line 40
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const v2, 0x7f070016
 
+    .line 40
     .line 41
     .line 42
-    .line 43
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
+    .line 43
     .line 44
     .line 45
+    move-result v1
+
     .line 46
-    invoke-virtual {p0}, Lpi;->b()La8;
+    iget-object v3, p0, Lpi;->a:Landroid/content/Context;
 
     .line 47
     .line 48
-    .line 49
-    move-result-object v1
+    if-lt v0, v1, :cond_0
 
+    .line 49
     .line 50
-    iget-object v1, v1, La8;->a:Ljava/lang/String;
+    new-instance v2, Lg5;
 
     .line 51
     .line 52
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v4, p0, Lpi;->f:Landroid/view/View;
 
     .line 53
     .line 54
+    iget v6, p0, Lpi;->e:I
+
     .line 55
-    const-string v1, "."
-
     .line 56
-    .line 57
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-boolean v7, p0, Lpi;->c:Z
 
+    .line 57
     .line 58
+    iget v5, p0, Lpi;->d:I
+
     .line 59
     .line 60
-    invoke-virtual {p0}, Lpi;->b()La8;
+    invoke-direct/range {v2 .. v7}, Lg5;-><init>(Landroid/content/Context;Landroid/view/View;IIZ)V
 
     .line 61
     .line 62
     .line 63
-    move-result-object v1
+    goto :goto_0
 
     .line 64
-    iget-object v1, v1, La8;->b:Ljava/lang/String;
+    :cond_0
+    new-instance v2, Lgs;
 
     .line 65
     .line 66
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v7, p0, Lpi;->f:Landroid/view/View;
 
     .line 67
     .line 68
+    iget v4, p0, Lpi;->e:I
+
     .line 69
-    const-string v1, "("
-
     .line 70
+    iget-boolean v8, p0, Lpi;->c:Z
+
     .line 71
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 72
-    .line 73
-    .line 74
-    invoke-virtual {p0}, Lpi;->b()La8;
+    move-object v6, v3
 
+    .line 73
+    iget v3, p0, Lpi;->d:I
+
+    .line 74
     .line 75
+    iget-object v5, p0, Lpi;->b:Lki;
+
     .line 76
     .line 77
-    move-result-object p0
+    invoke-direct/range {v2 .. v8}, Lgs;-><init>(IILki;Landroid/content/Context;Landroid/view/View;Z)V
 
     .line 78
-    iget-object v1, p0, La8;->c:Ljava/util/ArrayList;
-
     .line 79
     .line 80
-    const/4 v5, 0x0
+    :goto_0
+    iget-object v0, p0, Lpi;->b:Lki;
 
     .line 81
-    const/16 v6, 0x3e
-
     .line 82
-    .line 83
-    const-string v2, ", "
+    invoke-virtual {v2, v0}, Lni;->l(Lki;)V
 
+    .line 83
     .line 84
     .line 85
-    const/4 v3, 0x0
+    iget-object v0, p0, Lpi;->l:Loi;
 
     .line 86
-    const/4 v4, 0x0
-
     .line 87
-    invoke-static/range {v1 .. v6}, Ld6;->x(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ltc;I)Ljava/lang/String;
+    invoke-virtual {v2, v0}, Lni;->r(Landroid/widget/PopupWindow$OnDismissListener;)V
 
     .line 88
     .line 89
     .line 90
-    move-result-object p0
+    iget-object v0, p0, Lpi;->f:Landroid/view/View;
 
     .line 91
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 92
+    invoke-virtual {v2, v0}, Lni;->n(Landroid/view/View;)V
+
     .line 93
     .line 94
-    const-string p0, ")"
-
     .line 95
-    .line 96
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lpi;->i:Lui;
 
+    .line 96
     .line 97
+    invoke-interface {v2, v0}, Lvi;->d(Lui;)V
+
     .line 98
     .line 99
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 100
+    iget-boolean v0, p0, Lpi;->h:Z
+
     .line 101
     .line 102
-    move-result-object p0
+    invoke-virtual {v2, v0}, Lni;->o(Z)V
 
     .line 103
+    .line 104
+    .line 105
+    iget v0, p0, Lpi;->g:I
+
+    .line 106
+    .line 107
+    invoke-virtual {v2, v0}, Lni;->p(I)V
+
+    .line 108
+    .line 109
+    .line 110
+    iput-object v2, p0, Lpi;->j:Lni;
+
+    .line 111
+    .line 112
+    :cond_1
+    iget-object p0, p0, Lpi;->j:Lni;
+
+    .line 113
+    .line 114
     return-object p0
+.end method
+
+.method public final b()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lpi;->j:Lni;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {p0}, Lfr;->k()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 p0, 0x1
+
+    .line 12
+    return p0
+
+    .line 13
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 14
+    return p0
+.end method
+
+.method public c()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-object v0, p0, Lpi;->j:Lni;
+
+    .line 3
+    .line 4
+    iget-object p0, p0, Lpi;->k:Landroid/widget/PopupWindow$OnDismissListener;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-interface {p0}, Landroid/widget/PopupWindow$OnDismissListener;->onDismiss()V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    return-void
+.end method
+
+.method public final d(IIZZ)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Lpi;->a()Lni;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0, p4}, Lni;->s(Z)V
+
+    .line 6
+    .line 7
+    .line 8
+    if-eqz p3, :cond_1
+
+    .line 9
+    .line 10
+    iget p3, p0, Lpi;->g:I
+
+    .line 11
+    .line 12
+    iget-object p4, p0, Lpi;->f:Landroid/view/View;
+
+    .line 13
+    .line 14
+    invoke-virtual {p4}, Landroid/view/View;->getLayoutDirection()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p4
+
+    .line 18
+    invoke-static {p3, p4}, Landroid/view/Gravity;->getAbsoluteGravity(II)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p3
+
+    .line 22
+    and-int/lit8 p3, p3, 0x7
+
+    .line 23
+    .line 24
+    const/4 p4, 0x5
+
+    .line 25
+    if-ne p3, p4, :cond_0
+
+    .line 26
+    .line 27
+    iget-object p3, p0, Lpi;->f:Landroid/view/View;
+
+    .line 28
+    .line 29
+    invoke-virtual {p3}, Landroid/view/View;->getWidth()I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p3
+
+    .line 33
+    sub-int/2addr p1, p3
+
+    .line 34
+    :cond_0
+    invoke-virtual {v0, p1}, Lni;->q(I)V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v0, p2}, Lni;->t(I)V
+
+    .line 38
+    .line 39
+    .line 40
+    iget-object p0, p0, Lpi;->a:Landroid/content/Context;
+
+    .line 41
+    .line 42
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p0
+
+    .line 46
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p0
+
+    .line 50
+    iget p0, p0, Landroid/util/DisplayMetrics;->density:F
+
+    .line 51
+    .line 52
+    const/high16 p3, 0x42400000    # 48.0f
+
+    .line 53
+    .line 54
+    mul-float/2addr p0, p3
+
+    .line 55
+    const/high16 p3, 0x40000000    # 2.0f
+
+    .line 56
+    .line 57
+    div-float/2addr p0, p3
+
+    .line 58
+    float-to-int p0, p0
+
+    .line 59
+    new-instance p3, Landroid/graphics/Rect;
+
+    .line 60
+    .line 61
+    sub-int p4, p1, p0
+
+    .line 62
+    .line 63
+    sub-int v1, p2, p0
+
+    .line 64
+    .line 65
+    add-int/2addr p1, p0
+
+    .line 66
+    add-int/2addr p2, p0
+
+    .line 67
+    invoke-direct {p3, p4, v1, p1, p2}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    .line 68
+    .line 69
+    .line 70
+    iput-object p3, v0, Lni;->a:Landroid/graphics/Rect;
+
+    .line 71
+    .line 72
+    :cond_1
+    invoke-interface {v0}, Lfr;->b()V
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
 .end method

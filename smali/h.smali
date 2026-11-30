@@ -1,10 +1,10 @@
 .class public Lh;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
 .implements Ljava/util/Iterator;
-.implements Lpe;
+.implements Lve;
 
 
 # instance fields
@@ -29,24 +29,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/util/Iterator;)V
-    .locals 1
-
-    const/4 v0, 0x2
-
-    iput v0, p0, Lh;->a:I
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 17
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lh;->c:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lrp;)V
+.method public constructor <init>(Ldq;)V
     .locals 1
 
     .line 1
@@ -66,7 +49,7 @@
 
     .line 8
     .line 9
-    invoke-interface {p1}, Lrp;->j()I
+    invoke-interface {p1}, Ldq;->c()I
 
     .line 10
     .line 11
@@ -78,6 +61,23 @@
 
     .line 14
     .line 15
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/util/Iterator;)V
+    .locals 1
+
+    const/4 v0, 0x2
+
+    iput v0, p0, Lh;->a:I
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 17
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lh;->c:Ljava/lang/Object;
+
     return-void
 .end method
 
@@ -281,11 +281,11 @@
 
     .line 20
     .line 21
-    new-instance v0, Lpt;
+    new-instance v0, Lju;
 
     .line 22
     .line 23
-    invoke-direct {v0, p0}, Lpt;-><init>(B)V
+    invoke-direct {v0, p0}, Lju;-><init>(B)V
 
     .line 24
     .line 25
@@ -315,11 +315,11 @@
 
     .line 37
     :pswitch_0
-    check-cast v1, Lrp;
+    check-cast v1, Ldq;
 
     .line 38
     .line 39
-    invoke-interface {v1}, Lrp;->j()I
+    invoke-interface {v1}, Ldq;->c()I
 
     .line 40
     .line 41
@@ -342,7 +342,7 @@
     sub-int/2addr v0, v2
 
     .line 50
-    invoke-interface {v1, v0}, Lrp;->g(I)Lrp;
+    invoke-interface {v1, v0}, Ldq;->i(I)Ldq;
 
     .line 51
     .line 52
@@ -354,7 +354,7 @@
 
     .line 55
     :pswitch_1
-    new-instance v0, Lae;
+    new-instance v0, Lhe;
 
     .line 56
     .line 57
@@ -386,7 +386,7 @@
     move-result-object p0
 
     .line 71
-    invoke-direct {v0, v2, p0}, Lae;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v2, p0}, Lhe;-><init>(ILjava/lang/Object;)V
 
     .line 72
     .line 73

@@ -1,13 +1,70 @@
-.class public final Lem;
+.class public abstract Lem;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
 
 
-# instance fields
-.field public a:I
+# static fields
+.field public static final a:[I
 
-.field public b:I
+.field public static final b:[I
 
-.field public c:Z
 
-.field public d:Z
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const v0, 0x7f0402bf
+
+    .line 2
+    .line 3
+    .line 4
+    const v1, 0x7f040494
+
+    .line 5
+    .line 6
+    .line 7
+    filled-new-array {v0, v1}, [I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    sput-object v0, Lem;->a:[I
+
+    .line 12
+    .line 13
+    const/4 v0, 0x7
+
+    .line 14
+    new-array v0, v0, [I
+
+    .line 15
+    .line 16
+    fill-array-data v0, :array_0
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v0, Lem;->b:[I
+
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    nop
+
+    .line 23
+    :array_0
+    .array-data 4
+        0x10100b3
+        0x7f0402ce
+        0x7f0402cf
+        0x7f0402d0
+        0x7f040301
+        0x7f04030b
+        0x7f04030c
+    .end array-data
+.end method

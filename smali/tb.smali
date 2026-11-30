@@ -1,149 +1,189 @@
 .class public final Ltb;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public a:Ljava/lang/String;
+.field public a:Z
 
-.field public b:Ljava/lang/String;
+.field public final synthetic b:Z
 
-.field public c:Ljava/util/List;
+.field public final synthetic c:Lk1;
+
+.field public final synthetic d:Lwb;
+
+
+# direct methods
+.method public constructor <init>(Lwb;ZLk1;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ltb;->d:Lwb;
+
+    .line 2
+    .line 3
+    iput-boolean p2, p0, Ltb;->b:Z
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Ltb;->c:Lk1;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    const/4 p1, 0x1
 
     .line 2
-    if-ne p0, p1, :cond_0
+    iput-boolean p1, p0, Ltb;->a:Z
 
     .line 3
     .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Ltb;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-nez v1, :cond_1
-
-    .line 9
-    .line 10
-    return v2
-
-    .line 11
-    :cond_1
-    check-cast p1, Ltb;
-
-    .line 12
-    .line 13
-    iget-object v1, p0, Ltb;->a:Ljava/lang/String;
-
-    .line 14
-    .line 15
-    iget-object v3, p1, Ltb;->a:Ljava/lang/String;
-
-    .line 16
-    .line 17
-    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v1
-
-    .line 21
-    if-eqz v1, :cond_2
-
-    .line 22
-    .line 23
-    iget-object v1, p0, Ltb;->b:Ljava/lang/String;
-
-    .line 24
-    .line 25
-    iget-object v3, p1, Ltb;->b:Ljava/lang/String;
-
-    .line 26
-    .line 27
-    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v1
-
-    .line 31
-    if-eqz v1, :cond_2
-
-    .line 32
-    .line 33
-    iget-object p0, p0, Ltb;->c:Ljava/util/List;
-
-    .line 34
-    .line 35
-    iget-object p1, p1, Ltb;->c:Ljava/util/List;
-
-    .line 36
-    .line 37
-    invoke-static {p0, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 38
-    .line 39
-    .line 40
-    move-result p0
-
-    .line 41
-    if-eqz p0, :cond_2
-
-    .line 42
-    .line 43
-    return v0
-
-    .line 44
-    :cond_2
-    return v2
+    return-void
 .end method
 
-.method public final hashCode()I
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Ltb;->a:Ljava/lang/String;
+    const/4 p1, 0x0
 
     .line 2
+    iget-object v0, p0, Ltb;->d:Lwb;
+
     .line 3
-    iget-object v1, p0, Ltb;->b:Ljava/lang/String;
-
     .line 4
-    .line 5
-    iget-object p0, p0, Ltb;->c:Ljava/util/List;
+    iput p1, v0, Lwb;->r:I
 
+    .line 5
     .line 6
+    const/4 p1, 0x0
+
     .line 7
-    filled-new-array {v0, v1, p0}, [Ljava/lang/Object;
+    iput-object p1, v0, Lwb;->m:Landroid/animation/Animator;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object p0
+    iget-boolean p1, p0, Ltb;->a:Z
 
+    .line 10
     .line 11
-    invoke-static {p0}, Ljava/util/Objects;->hash([Ljava/lang/Object;)I
+    if-nez p1, :cond_1
 
     .line 12
     .line 13
+    iget-object p1, v0, Lwb;->v:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+
     .line 14
-    move-result p0
+    .line 15
+    iget-boolean v0, p0, Ltb;->b:Z
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    const/16 v1, 0x8
+
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    const/4 v1, 0x4
+
+    .line 23
+    :goto_0
+    invoke-virtual {p1, v1, v0}, Lnw;->a(IZ)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object p0, p0, Ltb;->c:Lk1;
+
+    .line 27
+    .line 28
+    if-eqz p0, :cond_1
+
+    .line 29
+    .line 30
+    iget-object p1, p0, Lk1;->b:Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    check-cast p1, Ll4;
+
+    .line 33
+    .line 34
+    iget-object p0, p0, Lk1;->c:Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    check-cast p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+
+    .line 37
+    .line 38
+    invoke-virtual {p1, p0}, Ll4;->u(Lcom/google/android/material/floatingactionbutton/FloatingActionButton;)V
+
+    .line 39
+    .line 40
+    .line 41
+    :cond_1
+    return-void
+.end method
+
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Ltb;->d:Lwb;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lwb;->v:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+
+    .line 4
+    .line 5
+    iget-boolean v2, p0, Ltb;->b:Z
+
+    .line 6
+    .line 7
+    const/4 v3, 0x0
+
+    .line 8
+    invoke-virtual {v1, v3, v2}, Lnw;->a(IZ)V
+
+    .line 9
+    .line 10
+    .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    iput v1, v0, Lwb;->r:I
+
+    .line 13
+    .line 14
+    iput-object p1, v0, Lwb;->m:Landroid/animation/Animator;
 
     .line 15
-    return p0
+    .line 16
+    iput-boolean v3, p0, Ltb;->a:Z
+
+    .line 17
+    .line 18
+    return-void
 .end method

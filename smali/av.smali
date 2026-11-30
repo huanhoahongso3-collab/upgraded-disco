@@ -1,62 +1,50 @@
-.class public abstract Lav;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public final synthetic Lav;
+.super Lol;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+
+# static fields
+.field public static final synthetic h:I
 
 
 # direct methods
-.method public static a(Landroid/view/View;)Ljava/lang/CharSequence;
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getAccessibilityPaneTitle()Ljava/lang/CharSequence;
+    new-instance v0, Lav;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
+    const-string v1, "contextMenuViewModelClass"
 
+    .line 4
     .line 5
-    return-object p0
-.end method
+    const-string v2, "getContextMenuViewModelClass()Lkotlin/jvm/functions/Function1;"
 
-.method public static b(Landroid/view/View;)Z
-    .locals 0
+    .line 6
+    .line 7
+    const-class v3, Lmb;
 
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->isAccessibilityHeading()Z
+    .line 8
+    .line 9
+    invoke-direct {v0, v3, v1, v2}, Lol;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static c(Landroid/view/View;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->isScreenReaderFocusable()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static d(Landroid/view/View;Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityPaneTitle(Ljava/lang/CharSequence;)V
-
-    .line 2
-    .line 3
-    .line 4
+    .line 10
+    .line 11
+    .line 12
     return-void
+.end method
+
+
+# virtual methods
+.method public final g()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lmb;->e:Lo3;
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

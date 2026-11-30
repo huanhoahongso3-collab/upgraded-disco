@@ -1,132 +1,57 @@
-.class public abstract Lrn;
-.super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public final Lrn;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# static fields
-.field public static final a:D
+# instance fields
+.field public final a:Landroid/content/res/ColorStateList;
+
+.field public final b:Landroid/content/res/Configuration;
+
+.field public final c:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Landroid/content/res/ColorStateList;Landroid/content/res/Configuration;Landroid/content/res/Resources$Theme;)V
+    .locals 0
 
     .line 1
-    const-wide v0, 0x4046800000000000L    # 45.0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    .line 5
-    .line 6
-    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-wide v0
-
-    .line 10
-    invoke-static {v0, v1}, Ljava/lang/Math;->cos(D)D
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-wide v0
-
-    .line 14
-    sput-wide v0, Lrn;->a:D
-
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public static a(FFZ)F
-    .locals 6
-
-    .line 1
-    if-eqz p2, :cond_0
-
-    .line 2
-    .line 3
-    float-to-double v0, p0
-
-    .line 4
-    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
+    iput-object p1, p0, Lrn;->a:Landroid/content/res/ColorStateList;
 
     .line 5
     .line 6
-    sget-wide v4, Lrn;->a:D
+    iput-object p2, p0, Lrn;->b:Landroid/content/res/Configuration;
 
     .line 7
     .line 8
-    sub-double/2addr v2, v4
+    if-nez p3, :cond_0
 
     .line 9
-    float-to-double p0, p1
-
     .line 10
-    mul-double/2addr v2, p0
+    const/4 p1, 0x0
 
     .line 11
-    add-double/2addr v2, v0
+    goto :goto_0
 
     .line 12
-    double-to-float p0, v2
-
-    .line 13
     :cond_0
-    return p0
-.end method
-
-.method public static b(FFZ)F
-    .locals 6
-
-    .line 1
-    const/high16 v0, 0x3fc00000    # 1.5f
-
-    .line 2
-    .line 3
-    if-eqz p2, :cond_0
-
-    .line 4
-    .line 5
-    mul-float/2addr p0, v0
-
-    .line 6
-    float-to-double v0, p0
-
-    .line 7
-    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
-
-    .line 8
-    .line 9
-    sget-wide v4, Lrn;->a:D
-
-    .line 10
-    .line 11
-    sub-double/2addr v2, v4
-
-    .line 12
-    float-to-double p0, p1
+    invoke-virtual {p3}, Landroid/content/res/Resources$Theme;->hashCode()I
 
     .line 13
-    mul-double/2addr v2, p0
-
     .line 14
-    add-double/2addr v2, v0
-
     .line 15
-    double-to-float p0, v2
+    move-result p1
 
     .line 16
-    return p0
+    :goto_0
+    iput p1, p0, Lrn;->c:I
 
     .line 17
-    :cond_0
-    mul-float/2addr p0, v0
-
     .line 18
-    return p0
+    return-void
 .end method

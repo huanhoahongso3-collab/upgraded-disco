@@ -1,57 +1,58 @@
 .class public final Lhn;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lzl;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final a:Landroid/content/res/ColorStateList;
-
-.field public final b:Landroid/content/res/Configuration;
-
-.field public final c:I
+.field public final g:J
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/res/ColorStateList;Landroid/content/res/Configuration;Landroid/content/res/Resources$Theme;)V
+.method public constructor <init>(JLh0;Lpl;Ldq;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lhn;->a:Landroid/content/res/ColorStateList;
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lhn;->b:Landroid/content/res/Configuration;
-
     .line 7
-    .line 8
-    if-nez p3, :cond_0
+    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 8
     .line 9
     .line 10
-    const/4 p1, 0x0
+    invoke-direct {p0, p4, p3, p5}, Lzl;-><init>(Lpl;Lh0;Ldq;)V
 
     .line 11
-    goto :goto_0
-
     .line 12
-    :cond_0
-    invoke-virtual {p3}, Landroid/content/res/Resources$Theme;->hashCode()I
-
     .line 13
+    iput-wide p1, p0, Lhn;->g:J
+
     .line 14
     .line 15
-    move-result p1
-
-    .line 16
-    :goto_0
-    iput p1, p0, Lhn;->c:I
-
-    .line 17
-    .line 18
     return-void
+.end method
+
+
+# virtual methods
+.method public final m(Ldq;I)J
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-wide p0, p0, Lhn;->g:J
+
+    .line 5
+    .line 6
+    return-wide p0
 .end method

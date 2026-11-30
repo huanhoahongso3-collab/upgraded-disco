@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;
 .super Lcom/google/android/material/behavior/SwipeDismissBehavior;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
@@ -14,7 +14,7 @@
 
 
 # instance fields
-.field public final h:Lx8;
+.field public final h:Lc9;
 
 
 # direct methods
@@ -27,14 +27,14 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lx8;
+    new-instance v0, Lc9;
 
     .line 5
     .line 6
-    const/4 v1, 0x5
+    const/4 v1, 0x6
 
     .line 7
-    invoke-direct {v0, v1}, Lx8;-><init>(I)V
+    invoke-direct {v0, v1}, Lc9;-><init>(I)V
 
     .line 8
     .line 9
@@ -103,7 +103,7 @@
 
     .line 41
     .line 42
-    iput-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lx8;
+    iput-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lc9;
 
     .line 43
     .line 44
@@ -112,11 +112,11 @@
 
 
 # virtual methods
-.method public final k(Lv6;Landroid/view/View;Landroid/view/MotionEvent;)Z
+.method public final k(Lz6;Landroid/view/View;Landroid/view/MotionEvent;)Z
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lx8;
+    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lc9;
 
     .line 2
     .line 3
@@ -234,7 +234,7 @@
     float-to-int v2, v2
 
     .line 52
-    invoke-virtual {p1, p2, v0, v2}, Lv6;->p(Landroid/view/View;II)Z
+    invoke-virtual {p1, p2, v0, v2}, Lz6;->p(Landroid/view/View;II)Z
 
     .line 53
     .line 54
@@ -300,7 +300,7 @@
     .line 79
     :cond_4
     :goto_0
-    invoke-super {p0, p1, p2, p3}, Lcom/google/android/material/behavior/SwipeDismissBehavior;->k(Lv6;Landroid/view/View;Landroid/view/MotionEvent;)Z
+    invoke-super {p0, p1, p2, p3}, Lcom/google/android/material/behavior/SwipeDismissBehavior;->k(Lz6;Landroid/view/View;Landroid/view/MotionEvent;)Z
 
     .line 80
     .line 81
@@ -315,7 +315,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lx8;
+    iget-object p0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lc9;
 
     .line 2
     .line 3

@@ -1,9 +1,9 @@
 .class public Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;
 .super Lcom/google/android/material/button/MaterialButton;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lu6;
+.implements Ly6;
 
 
 # annotations
@@ -15,13 +15,13 @@
 
 
 # static fields
-.field public static final j0:Lo3;
+.field public static final j0:Lr3;
 
-.field public static final k0:Lo3;
+.field public static final k0:Lr3;
 
-.field public static final l0:Lo3;
+.field public static final l0:Lr3;
 
-.field public static final m0:Lo3;
+.field public static final m0:Lr3;
 
 
 # instance fields
@@ -29,13 +29,13 @@
 
 .field public R:Z
 
-.field public final S:Lka;
+.field public final S:Lqa;
 
-.field public final T:Lka;
+.field public final T:Lqa;
 
-.field public final U:Lma;
+.field public final U:Lsa;
 
-.field public final V:Lla;
+.field public final V:Lra;
 
 .field public W:I
 
@@ -63,7 +63,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lo3;
+    new-instance v0, Lr3;
 
     .line 2
     .line 3
@@ -78,16 +78,16 @@
 
     .line 7
     .line 8
-    invoke-direct {v0, v3, v1, v2}, Lo3;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v1, v2}, Lr3;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
 
     .line 9
     .line 10
     .line 11
-    sput-object v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->j0:Lo3;
+    sput-object v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->j0:Lr3;
 
     .line 12
     .line 13
-    new-instance v0, Lo3;
+    new-instance v0, Lr3;
 
     .line 14
     .line 15
@@ -98,16 +98,16 @@
     const/4 v2, 0x2
 
     .line 18
-    invoke-direct {v0, v3, v1, v2}, Lo3;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v1, v2}, Lr3;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
 
     .line 19
     .line 20
     .line 21
-    sput-object v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->k0:Lo3;
+    sput-object v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->k0:Lr3;
 
     .line 22
     .line 23
-    new-instance v0, Lo3;
+    new-instance v0, Lr3;
 
     .line 24
     .line 25
@@ -118,16 +118,16 @@
     const/4 v2, 0x3
 
     .line 28
-    invoke-direct {v0, v3, v1, v2}, Lo3;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v1, v2}, Lr3;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
 
     .line 29
     .line 30
     .line 31
-    sput-object v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->l0:Lo3;
+    sput-object v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->l0:Lr3;
 
     .line 32
     .line 33
-    new-instance v0, Lo3;
+    new-instance v0, Lr3;
 
     .line 34
     .line 35
@@ -138,12 +138,12 @@
     const/4 v2, 0x4
 
     .line 38
-    invoke-direct {v0, v3, v1, v2}, Lo3;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v1, v2}, Lr3;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
 
     .line 39
     .line 40
     .line 41
-    sput-object v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->m0:Lo3;
+    sput-object v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->m0:Lr3;
 
     .line 42
     .line 43
@@ -176,7 +176,7 @@
 
     .line 12
     .line 13
-    invoke-static {v1, v2, v4, v7}, Lzf;->v(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {v1, v2, v4, v7}, Lpb;->s(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     .line 14
     .line 15
@@ -215,29 +215,29 @@
     .line 30
     .line 31
     .line 32
-    new-instance v11, Lma;
+    new-instance v11, Lsa;
 
     .line 33
     .line 34
-    invoke-direct {v11, v0, v1}, Lma;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lh0;)V
+    invoke-direct {v11, v0, v1}, Lsa;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lh0;)V
 
     .line 35
     .line 36
     .line 37
-    iput-object v11, v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->U:Lma;
+    iput-object v11, v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->U:Lsa;
 
     .line 38
     .line 39
-    new-instance v12, Lla;
+    new-instance v12, Lra;
 
     .line 40
     .line 41
-    invoke-direct {v12, v0, v1}, Lla;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lh0;)V
+    invoke-direct {v12, v0, v1}, Lra;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lh0;)V
 
     .line 42
     .line 43
     .line 44
-    iput-object v12, v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->V:Lla;
+    iput-object v12, v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->V:Lra;
 
     .line 45
     .line 46
@@ -283,11 +283,11 @@
 
     .line 67
     .line 68
-    sget-object v3, Lxl;->f:[I
+    sget-object v3, Lhm;->f:[I
 
     .line 69
     .line 70
-    invoke-static/range {v1 .. v6}, Lzf;->n(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+    invoke-static/range {v1 .. v6}, Lmb;->o(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
     .line 71
     .line 72
@@ -298,7 +298,7 @@
     const/4 v5, 0x5
 
     .line 75
-    invoke-static {v1, v3, v5}, Lui;->a(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lui;
+    invoke-static {v1, v3, v5}, Lhj;->a(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lhj;
 
     .line 76
     .line 77
@@ -306,7 +306,7 @@
     move-result-object v5
 
     .line 79
-    invoke-static {v1, v3, v10}, Lui;->a(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lui;
+    invoke-static {v1, v3, v10}, Lhj;->a(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lhj;
 
     .line 80
     .line 81
@@ -317,7 +317,7 @@
     const/4 v13, 0x2
 
     .line 84
-    invoke-static {v1, v3, v13}, Lui;->a(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lui;
+    invoke-static {v1, v3, v13}, Lhj;->a(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lhj;
 
     .line 85
     .line 86
@@ -328,7 +328,7 @@
     const/4 v15, 0x6
 
     .line 89
-    invoke-static {v1, v3, v15}, Lui;->a(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lui;
+    invoke-static {v1, v3, v15}, Lhj;->a(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lhj;
 
     .line 90
     .line 91
@@ -395,15 +395,15 @@
     .line 120
     .line 121
     .line 122
-    new-instance v10, Lka;
+    new-instance v10, Lqa;
 
     .line 123
     .line 124
-    new-instance v8, Lja;
+    new-instance v8, Lpa;
 
     .line 125
     .line 126
-    invoke-direct {v8, v0, v9}, Lja;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;I)V
+    invoke-direct {v8, v0, v9}, Lpa;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;I)V
 
     .line 127
     .line 128
@@ -421,11 +421,11 @@
     .line 134
     .line 135
     .line 136
-    new-instance v9, Lt2;
+    new-instance v9, Lw2;
 
     .line 137
     .line 138
-    invoke-direct {v9, v0, v13, v8}, Lt2;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lk1;Lja;)V
+    invoke-direct {v9, v0, v13, v8}, Lw2;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lk1;Lpa;)V
 
     .line 139
     .line 140
@@ -467,53 +467,53 @@
     .line 154
     :cond_1
     :goto_1
-    invoke-direct {v10, v0, v7, v8, v3}, Lka;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lh0;Lna;Z)V
+    invoke-direct {v10, v0, v7, v8, v3}, Lqa;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lh0;Lta;Z)V
 
     .line 155
     .line 156
     .line 157
-    iput-object v10, v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lka;
+    iput-object v10, v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lqa;
 
     .line 158
     .line 159
-    new-instance v3, Lka;
+    new-instance v3, Lqa;
 
     .line 160
     .line 161
-    new-instance v4, Lja;
+    new-instance v4, Lpa;
 
     .line 162
     .line 163
     const/4 v8, 0x0
 
     .line 164
-    invoke-direct {v4, v0, v8}, Lja;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;I)V
+    invoke-direct {v4, v0, v8}, Lpa;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;I)V
 
     .line 165
     .line 166
     .line 167
-    invoke-direct {v3, v0, v7, v4, v8}, Lka;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lh0;Lna;Z)V
+    invoke-direct {v3, v0, v7, v4, v8}, Lqa;-><init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;Lh0;Lta;Z)V
 
     .line 168
     .line 169
     .line 170
-    iput-object v3, v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lka;
+    iput-object v3, v0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lqa;
 
     .line 171
     .line 172
-    iput-object v5, v11, Lp3;->f:Lui;
+    iput-object v5, v11, Ls3;->f:Lhj;
 
     .line 173
     .line 174
-    iput-object v6, v12, Lp3;->f:Lui;
+    iput-object v6, v12, Ls3;->f:Lhj;
 
     .line 175
     .line 176
-    iput-object v14, v10, Lp3;->f:Lui;
+    iput-object v14, v10, Ls3;->f:Lhj;
 
     .line 177
     .line 178
-    iput-object v15, v3, Lp3;->f:Lui;
+    iput-object v15, v3, Ls3;->f:Lhj;
 
     .line 179
     .line 180
@@ -522,7 +522,7 @@
     .line 181
     .line 182
     .line 183
-    sget-object v3, Ldq;->m:Lvm;
+    sget-object v3, Ltq;->m:Lfn;
 
     .line 184
     .line 185
@@ -536,7 +536,7 @@
     .line 189
     .line 190
     .line 191
-    invoke-static {v1, v2, v4, v5, v3}, Ldq;->g(Landroid/content/Context;Landroid/util/AttributeSet;IILc7;)Lcq;
+    invoke-static {v1, v2, v4, v5, v3}, Ltq;->g(Landroid/content/Context;Landroid/util/AttributeSet;IILg7;)Lsq;
 
     .line 192
     .line 193
@@ -544,7 +544,7 @@
     move-result-object v1
 
     .line 195
-    invoke-virtual {v1}, Lcq;->a()Ldq;
+    invoke-virtual {v1}, Lsq;->a()Ltq;
 
     .line 196
     .line 197
@@ -552,7 +552,7 @@
     move-result-object v1
 
     .line 199
-    invoke-virtual {v0, v1}, Lcom/google/android/material/button/MaterialButton;->setShapeAppearanceModel(Ldq;)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/button/MaterialButton;->setShapeAppearanceModel(Ltq;)V
 
     .line 200
     .line 201
@@ -601,7 +601,7 @@
 
     .line 11
     .line 12
-    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lka;
+    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lqa;
 
     .line 13
     .line 14
@@ -613,7 +613,7 @@
 
     .line 16
     .line 17
-    invoke-static {p0, p1}, Lab;->b(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p0, p1}, Lgb;->b(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 18
     .line 19
@@ -621,7 +621,7 @@
     move-result-object p0
 
     .line 21
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    invoke-static {p0}, Lo3;->d(Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -630,7 +630,7 @@
 
     .line 25
     :cond_1
-    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lka;
+    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lqa;
 
     .line 26
     .line 27
@@ -638,7 +638,7 @@
 
     .line 28
     :cond_2
-    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->V:Lla;
+    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->V:Lra;
 
     .line 29
     .line 30
@@ -646,12 +646,12 @@
 
     .line 31
     :cond_3
-    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->U:Lma;
+    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->U:Lsa;
 
     .line 32
     .line 33
     :goto_0
-    invoke-virtual {v3}, Lp3;->h()Z
+    invoke-virtual {v3}, Ls3;->h()Z
 
     .line 34
     .line 35
@@ -810,7 +810,7 @@
     .line 105
     .line 106
     .line 107
-    invoke-virtual {v3}, Lp3;->a()Landroid/animation/AnimatorSet;
+    invoke-virtual {v3}, Ls3;->a()Landroid/animation/AnimatorSet;
 
     .line 108
     .line 109
@@ -832,7 +832,7 @@
     .line 117
     .line 118
     .line 119
-    iget-object p1, v3, Lp3;->c:Ljava/util/ArrayList;
+    iget-object p1, v3, Ls3;->c:Ljava/util/ArrayList;
 
     .line 120
     .line 121
@@ -888,7 +888,7 @@
     .line 145
     :cond_b
     :goto_3
-    invoke-virtual {v3}, Lp3;->g()V
+    invoke-virtual {v3}, Ls3;->g()V
 
     .line 146
     .line 147
@@ -1004,12 +1004,12 @@
     return-object p0
 .end method
 
-.method public getBehavior()Lv6$a;
+.method public getBehavior()Lz6$a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lv6$a;"
+            "Lz6$a;"
         }
     .end annotation
 
@@ -1139,30 +1139,30 @@
     return p0
 .end method
 
-.method public getExtendMotionSpec()Lui;
+.method public getExtendMotionSpec()Lhj;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lka;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lqa;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lp3;->f:Lui;
+    iget-object p0, p0, Ls3;->f:Lhj;
 
     .line 4
     .line 5
     return-object p0
 .end method
 
-.method public getHideMotionSpec()Lui;
+.method public getHideMotionSpec()Lhj;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->V:Lla;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->V:Lra;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lp3;->f:Lui;
+    iget-object p0, p0, Ls3;->f:Lhj;
 
     .line 4
     .line 5
@@ -1180,30 +1180,30 @@
     return-object p0
 .end method
 
-.method public getShowMotionSpec()Lui;
+.method public getShowMotionSpec()Lhj;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->U:Lma;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->U:Lsa;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lp3;->f:Lui;
+    iget-object p0, p0, Ls3;->f:Lhj;
 
     .line 4
     .line 5
     return-object p0
 .end method
 
-.method public getShrinkMotionSpec()Lui;
+.method public getShrinkMotionSpec()Lhj;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lka;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lqa;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lp3;->f:Lui;
+    iget-object p0, p0, Ls3;->f:Lhj;
 
     .line 4
     .line 5
@@ -1266,11 +1266,11 @@
 
     .line 26
     .line 27
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lka;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lqa;
 
     .line 28
     .line 29
-    invoke-virtual {p0}, Lka;->g()V
+    invoke-virtual {p0}, Lqa;->g()V
 
     .line 30
     .line 31
@@ -1354,15 +1354,15 @@
     return-void
 .end method
 
-.method public setExtendMotionSpec(Lui;)V
+.method public setExtendMotionSpec(Lhj;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lka;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lqa;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lp3;->f:Lui;
+    iput-object p1, p0, Ls3;->f:Lhj;
 
     .line 4
     .line 5
@@ -1381,7 +1381,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p1}, Lui;->b(Landroid/content/Context;I)Lui;
+    invoke-static {v0, p1}, Lhj;->b(Landroid/content/Context;I)Lhj;
 
     .line 6
     .line 7
@@ -1389,7 +1389,7 @@
     move-result-object p1
 
     .line 9
-    invoke-virtual {p0, p1}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->setExtendMotionSpec(Lui;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->setExtendMotionSpec(Lhj;)V
 
     .line 10
     .line 11
@@ -1417,7 +1417,7 @@
 
     .line 7
     .line 8
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lka;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->T:Lqa;
 
     .line 9
     .line 10
@@ -1425,12 +1425,12 @@
 
     .line 11
     :cond_1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lka;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lqa;
 
     .line 12
     .line 13
     :goto_0
-    invoke-virtual {p0}, Lka;->h()Z
+    invoke-virtual {p0}, Lqa;->h()Z
 
     .line 14
     .line 15
@@ -1447,7 +1447,7 @@
 
     .line 20
     :cond_2
-    invoke-virtual {p0}, Lka;->g()V
+    invoke-virtual {p0}, Lqa;->g()V
 
     .line 21
     .line 22
@@ -1455,15 +1455,15 @@
     return-void
 .end method
 
-.method public setHideMotionSpec(Lui;)V
+.method public setHideMotionSpec(Lhj;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->V:Lla;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->V:Lra;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lp3;->f:Lui;
+    iput-object p1, p0, Ls3;->f:Lhj;
 
     .line 4
     .line 5
@@ -1482,7 +1482,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p1}, Lui;->b(Landroid/content/Context;I)Lui;
+    invoke-static {v0, p1}, Lhj;->b(Landroid/content/Context;I)Lhj;
 
     .line 6
     .line 7
@@ -1490,7 +1490,7 @@
     move-result-object p1
 
     .line 9
-    invoke-virtual {p0, p1}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->setHideMotionSpec(Lui;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->setHideMotionSpec(Lhj;)V
 
     .line 10
     .line 11
@@ -1588,15 +1588,15 @@
     return-void
 .end method
 
-.method public setShowMotionSpec(Lui;)V
+.method public setShowMotionSpec(Lhj;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->U:Lma;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->U:Lsa;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lp3;->f:Lui;
+    iput-object p1, p0, Ls3;->f:Lhj;
 
     .line 4
     .line 5
@@ -1615,7 +1615,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p1}, Lui;->b(Landroid/content/Context;I)Lui;
+    invoke-static {v0, p1}, Lhj;->b(Landroid/content/Context;I)Lhj;
 
     .line 6
     .line 7
@@ -1623,7 +1623,7 @@
     move-result-object p1
 
     .line 9
-    invoke-virtual {p0, p1}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->setShowMotionSpec(Lui;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->setShowMotionSpec(Lhj;)V
 
     .line 10
     .line 11
@@ -1631,15 +1631,15 @@
     return-void
 .end method
 
-.method public setShrinkMotionSpec(Lui;)V
+.method public setShrinkMotionSpec(Lhj;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lka;
+    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->S:Lqa;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lp3;->f:Lui;
+    iput-object p1, p0, Ls3;->f:Lhj;
 
     .line 4
     .line 5
@@ -1658,7 +1658,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p1}, Lui;->b(Landroid/content/Context;I)Lui;
+    invoke-static {v0, p1}, Lhj;->b(Landroid/content/Context;I)Lhj;
 
     .line 6
     .line 7
@@ -1666,7 +1666,7 @@
     move-result-object p1
 
     .line 9
-    invoke-virtual {p0, p1}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->setShrinkMotionSpec(Lui;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->setShrinkMotionSpec(Lhj;)V
 
     .line 10
     .line 11

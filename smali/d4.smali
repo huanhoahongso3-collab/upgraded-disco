@@ -1,374 +1,611 @@
 .class public final Ld4;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Lc9;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lov;
+.implements Ljava/lang/Cloneable;
 
 
 # instance fields
-.field public final synthetic a:Z
+.field public g:F
 
-.field public final synthetic b:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+.field public h:F
+
+.field public i:F
+
+.field public j:F
+
+.field public k:F
+
+.field public l:F
 
 
-# direct methods
-.method public constructor <init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;Z)V
-    .locals 0
+# virtual methods
+.method public final e(FFFLdr;)V
+    .locals 21
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
+    move/from16 v1, p1
+
     .line 4
-    iput-object p1, p0, Ld4;->b:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+    .line 5
+    move-object/from16 v2, p4
+
+    .line 6
+    .line 7
+    iget v3, v0, Ld4;->i:F
+
+    .line 8
+    .line 9
+    const/4 v9, 0x0
+
+    .line 10
+    cmpl-float v4, v3, v9
+
+    .line 11
+    .line 12
+    if-nez v4, :cond_0
+
+    .line 13
+    .line 14
+    invoke-virtual {v2, v1, v9}, Ldr;->d(FF)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    :cond_0
+    iget v4, v0, Ld4;->h:F
+
+    .line 19
+    .line 20
+    const/high16 v10, 0x40000000    # 2.0f
+
+    .line 21
+    .line 22
+    mul-float/2addr v4, v10
+
+    .line 23
+    add-float/2addr v4, v3
+
+    .line 24
+    div-float v11, v4, v10
+
+    .line 25
+    .line 26
+    iget v4, v0, Ld4;->g:F
+
+    .line 27
+    .line 28
+    mul-float v12, p3, v4
+
+    .line 29
+    .line 30
+    iget v4, v0, Ld4;->k:F
+
+    .line 31
+    .line 32
+    add-float v13, p2, v4
+
+    .line 33
+    .line 34
+    iget v4, v0, Ld4;->j:F
+
+    .line 35
+    .line 36
+    mul-float v4, v4, p3
+
+    .line 37
+    .line 38
+    const/high16 v5, 0x3f800000    # 1.0f
+
+    .line 39
+    .line 40
+    sub-float v6, v5, p3
+
+    .line 41
+    .line 42
+    mul-float/2addr v6, v11
+
+    .line 43
+    add-float/2addr v6, v4
+
+    .line 44
+    div-float v4, v6, v11
+
+    .line 45
+    .line 46
+    cmpl-float v4, v4, v5
+
+    .line 47
+    .line 48
+    if-ltz v4, :cond_1
+
+    .line 49
+    .line 50
+    invoke-virtual {v2, v1, v9}, Ldr;->d(FF)V
+
+    .line 51
+    .line 52
+    .line 53
+    return-void
+
+    .line 54
+    :cond_1
+    iget v4, v0, Ld4;->l:F
+
+    .line 55
+    .line 56
+    mul-float v14, v4, p3
+
+    .line 57
+    .line 58
+    const/high16 v5, -0x40800000    # -1.0f
+
+    .line 59
+    .line 60
+    cmpl-float v5, v4, v5
+
+    .line 61
+    .line 62
+    if-eqz v5, :cond_3
+
+    .line 63
+    .line 64
+    mul-float/2addr v4, v10
+
+    .line 65
+    sub-float/2addr v4, v3
+
+    .line 66
+    invoke-static {v4}, Ljava/lang/Math;->abs(F)F
+
+    .line 67
+    .line 68
+    .line 69
+    move-result v3
+
+    .line 70
+    const v4, 0x3dcccccd    # 0.1f
+
+    .line 71
+    .line 72
+    .line 73
+    cmpg-float v3, v3, v4
+
+    .line 74
+    .line 75
+    if-gez v3, :cond_2
+
+    .line 76
+    .line 77
+    goto :goto_1
+
+    .line 78
+    :cond_2
+    const/4 v3, 0x0
+
+    .line 79
+    :goto_0
+    move v15, v3
+
+    .line 80
+    goto :goto_2
+
+    .line 81
+    :cond_3
+    :goto_1
+    const/4 v3, 0x1
+
+    .line 82
+    goto :goto_0
+
+    .line 83
+    :goto_2
+    if-nez v15, :cond_4
+
+    .line 84
+    .line 85
+    const/high16 v3, 0x3fe00000    # 1.75f
+
+    .line 86
+    .line 87
+    move/from16 v16, v9
+
+    .line 88
+    .line 89
+    goto :goto_3
+
+    .line 90
+    :cond_4
+    move/from16 v16, v6
+
+    .line 91
+    .line 92
+    move v3, v9
+
+    .line 93
+    :goto_3
+    add-float v4, v11, v12
+
+    .line 94
+    .line 95
+    mul-float/2addr v4, v4
+
+    .line 96
+    add-float v5, v16, v12
+
+    .line 97
+    .line 98
+    mul-float v6, v5, v5
+
+    .line 99
+    .line 100
+    sub-float/2addr v4, v6
+
+    .line 101
+    float-to-double v6, v4
+
+    .line 102
+    invoke-static {v6, v7}, Ljava/lang/Math;->sqrt(D)D
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-wide v6
+
+    .line 106
+    double-to-float v4, v6
+
+    .line 107
+    sub-float v6, v13, v4
+
+    .line 108
+    .line 109
+    add-float v17, v13, v4
+
+    .line 110
+    .line 111
+    div-float/2addr v4, v5
+
+    .line 112
+    float-to-double v4, v4
+
+    .line 113
+    invoke-static {v4, v5}, Ljava/lang/Math;->atan(D)D
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-wide v4
+
+    .line 117
+    invoke-static {v4, v5}, Ljava/lang/Math;->toDegrees(D)D
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-wide v4
+
+    .line 121
+    double-to-float v8, v4
+
+    .line 122
+    const/high16 v4, 0x42b40000    # 90.0f
+
+    .line 123
+    .line 124
+    sub-float/2addr v4, v8
+
+    .line 125
+    add-float v18, v4, v3
+
+    .line 126
+    .line 127
+    invoke-virtual {v2, v6, v9}, Ldr;->d(FF)V
+
+    .line 128
+    .line 129
+    .line 130
+    sub-float v3, v6, v12
+
+    .line 131
+    .line 132
+    add-float v5, v6, v12
+
+    .line 133
+    .line 134
+    mul-float v6, v12, v10
+
+    .line 135
+    .line 136
+    const/high16 v7, 0x43870000    # 270.0f
+
+    .line 137
+    .line 138
+    const/4 v4, 0x0
+
+    .line 139
+    invoke-virtual/range {v2 .. v8}, Ldr;->a(FFFFFF)V
+
+    .line 140
+    .line 141
+    .line 142
+    move/from16 v20, v6
+
+    .line 143
+    .line 144
+    move/from16 v19, v8
+
+    .line 145
+    .line 146
+    const/high16 v2, 0x43340000    # 180.0f
+
+    .line 147
+    .line 148
+    if-eqz v15, :cond_5
+
+    .line 149
+    .line 150
+    sub-float v3, v13, v11
+
+    .line 151
+    .line 152
+    neg-float v0, v11
+
+    .line 153
+    sub-float v4, v0, v16
+
+    .line 154
+    .line 155
+    add-float v5, v13, v11
+
+    .line 156
+    .line 157
+    sub-float v6, v11, v16
+
+    .line 158
+    .line 159
+    sub-float v7, v2, v18
+
+    .line 160
+    .line 161
+    mul-float v18, v18, v10
+
+    .line 162
+    .line 163
+    sub-float v8, v18, v2
+
+    .line 164
+    .line 165
+    move-object/from16 v2, p4
+
+    .line 166
+    .line 167
+    invoke-virtual/range {v2 .. v8}, Ldr;->a(FFFFFF)V
+
+    .line 168
+    .line 169
+    .line 170
+    goto :goto_4
+
+    .line 171
+    :cond_5
+    iget v3, v0, Ld4;->h:F
+
+    .line 172
+    .line 173
+    mul-float v15, v14, v10
+
+    .line 174
+    .line 175
+    add-float v4, v3, v15
+
+    .line 176
+    .line 177
+    move v5, v3
+
+    .line 178
+    sub-float v3, v13, v11
+
+    .line 179
+    .line 180
+    add-float v6, v14, v5
+
+    .line 181
+    .line 182
+    neg-float v6, v6
+
+    .line 183
+    add-float/2addr v4, v3
+
+    .line 184
+    add-float/2addr v5, v14
+
+    .line 185
+    sub-float v7, v2, v18
+
+    .line 186
+    .line 187
+    mul-float v8, v18, v10
+
+    .line 188
+    .line 189
+    sub-float/2addr v8, v2
+
+    .line 190
+    div-float/2addr v8, v10
+
+    .line 191
+    move v2, v5
+
+    .line 192
+    move v5, v4
+
+    .line 193
+    move v4, v6
+
+    .line 194
+    move v6, v2
+
+    .line 195
+    move-object/from16 v2, p4
+
+    .line 196
+    .line 197
+    invoke-virtual/range {v2 .. v8}, Ldr;->a(FFFFFF)V
+
+    .line 198
+    .line 199
+    .line 200
+    add-float v5, v13, v11
+
+    .line 201
+    .line 202
+    iget v3, v0, Ld4;->h:F
+
+    .line 203
+    .line 204
+    div-float v4, v3, v10
+
+    .line 205
+    .line 206
+    add-float/2addr v4, v14
+
+    .line 207
+    sub-float v4, v5, v4
+
+    .line 208
+    .line 209
+    add-float/2addr v3, v14
+
+    .line 210
+    invoke-virtual {v2, v4, v3}, Ldr;->d(FF)V
+
+    .line 211
+    .line 212
+    .line 213
+    iget v0, v0, Ld4;->h:F
+
+    .line 214
+    .line 215
+    add-float/2addr v15, v0
+
+    .line 216
+    sub-float v3, v5, v15
+
+    .line 217
+    .line 218
+    add-float v4, v14, v0
+
+    .line 219
+    .line 220
+    neg-float v4, v4
+
+    .line 221
+    add-float v6, v0, v14
+
+    .line 222
+    .line 223
+    const/high16 v0, -0x3d4c0000    # -90.0f
+
+    .line 224
+    .line 225
+    add-float v8, v18, v0
+
+    .line 226
+    .line 227
+    const/high16 v7, 0x42b40000    # 90.0f
+
+    .line 228
+    .line 229
+    invoke-virtual/range {v2 .. v8}, Ldr;->a(FFFFFF)V
+
+    .line 230
+    .line 231
+    .line 232
+    :goto_4
+    sub-float v3, v17, v12
+
+    .line 233
+    .line 234
+    add-float v5, v17, v12
+
+    .line 235
+    .line 236
+    const/high16 v0, 0x43870000    # 270.0f
+
+    .line 237
+    .line 238
+    sub-float v7, v0, v19
+
+    .line 239
+    .line 240
+    const/4 v4, 0x0
+
+    .line 241
+    move-object/from16 v2, p4
+
+    .line 242
+    .line 243
+    move/from16 v8, v19
+
+    .line 244
+    .line 245
+    move/from16 v6, v20
+
+    .line 246
+    .line 247
+    invoke-virtual/range {v2 .. v8}, Ldr;->a(FFFFFF)V
+
+    .line 248
+    .line 249
+    .line 250
+    invoke-virtual {v2, v1, v9}, Ldr;->d(FF)V
+
+    .line 251
+    .line 252
+    .line 253
+    return-void
+.end method
+
+.method public final n(F)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    cmpg-float v0, p1, v0
+
+    .line 3
+    .line 4
+    if-ltz v0, :cond_0
 
     .line 5
     .line 6
-    iput-boolean p2, p0, Ld4;->a:Z
+    iput p1, p0, Ld4;->j:F
 
     .line 7
     .line 8
     return-void
-.end method
-
-
-# virtual methods
-.method public final a(Landroid/view/View;Lpw;Lpv;)Lpw;
-    .locals 11
-
-    .line 1
-    iget-object v0, p2, Lpw;->a:Llw;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x207
-
-    .line 4
-    .line 5
-    invoke-virtual {v0, v1}, Llw;->f(I)Lhe;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v1
 
     .line 9
-    const/16 v2, 0x20
+    :cond_0
+    const-string p0, "cradleVerticalOffset must be positive."
 
     .line 10
     .line 11
-    invoke-virtual {v0, v2}, Llw;->f(I)Lhe;
+    invoke-static {p0}, Lhg;->f(Ljava/lang/String;)V
 
     .line 12
     .line 13
     .line 14
-    move-result-object v0
-
-    .line 15
-    iget v2, v1, Lhe;->b:I
-
-    .line 16
-    .line 17
-    iget v3, v1, Lhe;->c:I
-
-    .line 18
-    .line 19
-    iget v4, v1, Lhe;->a:I
-
-    .line 20
-    .line 21
-    iget-object v5, p0, Ld4;->b:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 22
-    .line 23
-    iput v2, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->x:I
-
-    .line 24
-    .line 25
-    invoke-static {p1}, Lib;->n(Landroid/view/View;)Z
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v2
-
-    .line 29
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingBottom()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v6
-
-    .line 33
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v7
-
-    .line 37
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v8
-
-    .line 41
-    iget-boolean v9, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->p:Z
-
-    .line 42
-    .line 43
-    if-eqz v9, :cond_0
-
-    .line 44
-    .line 45
-    invoke-virtual {p2}, Lpw;->a()I
-
-    .line 46
-    .line 47
-    .line 48
-    move-result v6
-
-    .line 49
-    iput v6, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->w:I
-
-    .line 50
-    .line 51
-    iget v10, p3, Lpv;->d:I
-
-    .line 52
-    .line 53
-    add-int/2addr v6, v10
-
-    .line 54
-    :cond_0
-    iget-boolean v10, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->q:Z
-
-    .line 55
-    .line 56
-    if-eqz v10, :cond_2
-
-    .line 57
-    .line 58
-    if-eqz v2, :cond_1
-
-    .line 59
-    .line 60
-    iget v7, p3, Lpv;->c:I
-
-    .line 61
-    .line 62
-    goto :goto_0
-
-    .line 63
-    :cond_1
-    iget v7, p3, Lpv;->a:I
-
-    .line 64
-    .line 65
-    :goto_0
-    add-int/2addr v7, v4
-
-    .line 66
-    :cond_2
-    iget-boolean v10, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->r:Z
-
-    .line 67
-    .line 68
-    if-eqz v10, :cond_4
-
-    .line 69
-    .line 70
-    if-eqz v2, :cond_3
-
-    .line 71
-    .line 72
-    iget p3, p3, Lpv;->a:I
-
-    .line 73
-    .line 74
-    goto :goto_1
-
-    .line 75
-    :cond_3
-    iget p3, p3, Lpv;->c:I
-
-    .line 76
-    .line 77
-    :goto_1
-    add-int v8, p3, v3
-
-    .line 78
-    .line 79
-    :cond_4
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 80
-    .line 81
-    .line 82
-    move-result-object p3
-
-    .line 83
-    check-cast p3, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    .line 84
-    .line 85
-    iget-boolean v2, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->t:Z
-
-    .line 86
-    .line 87
-    const/4 v10, 0x1
-
-    .line 88
-    if-eqz v2, :cond_5
-
-    .line 89
-    .line 90
-    iget v2, p3, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    .line 91
-    .line 92
-    if-eq v2, v4, :cond_5
-
-    .line 93
-    .line 94
-    iput v4, p3, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    .line 95
-    .line 96
-    move v2, v10
-
-    .line 97
-    goto :goto_2
-
-    .line 98
-    :cond_5
-    const/4 v2, 0x0
-
-    .line 99
-    :goto_2
-    iget-boolean v4, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->u:Z
-
-    .line 100
-    .line 101
-    if-eqz v4, :cond_6
-
-    .line 102
-    .line 103
-    iget v4, p3, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    .line 104
-    .line 105
-    if-eq v4, v3, :cond_6
-
-    .line 106
-    .line 107
-    iput v3, p3, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    .line 108
-    .line 109
-    move v2, v10
-
-    .line 110
-    :cond_6
-    iget-boolean v3, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->v:Z
-
-    .line 111
-    .line 112
-    if-eqz v3, :cond_7
-
-    .line 113
-    .line 114
-    iget v3, p3, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
-    .line 115
-    .line 116
-    iget v1, v1, Lhe;->b:I
-
-    .line 117
-    .line 118
-    if-eq v3, v1, :cond_7
-
-    .line 119
-    .line 120
-    iput v1, p3, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
-    .line 121
-    .line 122
-    goto :goto_3
-
-    .line 123
-    :cond_7
-    move v10, v2
-
-    .line 124
-    :goto_3
-    if-eqz v10, :cond_8
-
-    .line 125
-    .line 126
-    invoke-virtual {p1, p3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 127
-    .line 128
-    .line 129
-    :cond_8
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
-
-    .line 130
-    .line 131
-    .line 132
-    move-result p3
-
-    .line 133
-    invoke-virtual {p1, v7, p3, v8, v6}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 134
-    .line 135
-    .line 136
-    iget-boolean p0, p0, Ld4;->a:Z
-
-    .line 137
-    .line 138
-    if-eqz p0, :cond_9
-
-    .line 139
-    .line 140
-    iget p1, v0, Lhe;->d:I
-
-    .line 141
-    .line 142
-    iput p1, v5, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->n:I
-
-    .line 143
-    .line 144
-    :cond_9
-    if-nez v9, :cond_b
-
-    .line 145
-    .line 146
-    if-eqz p0, :cond_a
-
-    .line 147
-    .line 148
-    goto :goto_4
-
-    .line 149
-    :cond_a
-    return-object p2
-
-    .line 150
-    :cond_b
-    :goto_4
-    invoke-virtual {v5}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->Q()V
-
-    .line 151
-    .line 152
-    .line 153
-    return-object p2
+    return-void
 .end method

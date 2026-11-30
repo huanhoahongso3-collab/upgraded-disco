@@ -1,235 +1,162 @@
-.class public final synthetic Lmh;
-.super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Landroid/animation/TypeEvaluator;
+.class public final enum Lmh;
+.super Ljava/lang/Enum;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
-# virtual methods
-.method public final evaluate(FLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 16
+# static fields
+.field public static final enum a:Lmh;
+
+.field public static final enum b:Lmh;
+
+.field public static final enum c:Lmh;
+
+.field public static final enum d:Lmh;
+
+.field public static final synthetic e:[Lmh;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    move/from16 v0, p1
+    new-instance v0, Lmh;
 
     .line 2
     .line 3
-    move-object/from16 v1, p2
+    const-string v1, "NONE"
 
     .line 4
     .line 5
-    check-cast v1, [F
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    move-object/from16 v2, p3
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    check-cast v2, [F
+    sput-object v0, Lmh;->a:Lmh;
 
     .line 10
     .line 11
-    const/4 v3, 0x0
+    new-instance v1, Lmh;
 
     .line 12
-    aget v4, v1, v3
-
     .line 13
-    .line 14
-    aget v5, v2, v3
+    const-string v2, "START"
 
+    .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    invoke-static {v4, v5, v0}, Ln1;->a(FFF)F
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    move-result v4
+    sput-object v1, Lmh;->b:Lmh;
 
     .line 20
-    const/4 v5, 0x1
-
     .line 21
-    aget v6, v1, v5
+    new-instance v2, Lmh;
 
     .line 22
     .line 23
-    aget v7, v2, v5
+    const-string v3, "END"
 
     .line 24
     .line 25
-    invoke-static {v6, v7, v0}, Ln1;->a(FFF)F
+    const/4 v4, 0x2
 
     .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 27
     .line 28
-    move-result v6
-
     .line 29
-    const/4 v7, 0x2
+    sput-object v2, Lmh;->c:Lmh;
 
     .line 30
-    aget v8, v1, v7
-
     .line 31
+    new-instance v3, Lmh;
+
     .line 32
-    aget v9, v2, v7
-
     .line 33
+    const-string v4, "BOTH"
+
     .line 34
-    invoke-static {v8, v9, v0}, Ln1;->a(FFF)F
-
     .line 35
+    const/4 v5, 0x3
+
     .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 37
-    move-result v8
-
     .line 38
-    const/4 v9, 0x3
-
     .line 39
-    aget v10, v1, v9
+    sput-object v3, Lmh;->d:Lmh;
 
     .line 40
     .line 41
-    aget v11, v2, v9
+    filled-new-array {v0, v1, v2, v3}, [Lmh;
 
     .line 42
     .line 43
-    invoke-static {v10, v11, v0}, Ln1;->a(FFF)F
-
     .line 44
+    move-result-object v0
+
     .line 45
+    sput-object v0, Lmh;->e:[Lmh;
+
     .line 46
-    move-result v10
-
     .line 47
-    const/4 v11, 0x4
+    return-void
+.end method
 
-    .line 48
-    aget v12, v1, v11
+.method public static valueOf(Ljava/lang/String;)Lmh;
+    .locals 1
 
-    .line 49
-    .line 50
-    aget v13, v2, v11
+    .line 1
+    const-class v0, Lmh;
 
-    .line 51
-    .line 52
-    invoke-static {v12, v13, v0}, Ln1;->a(FFF)F
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 53
-    .line 54
-    .line 55
-    move-result v12
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 56
-    const/4 v13, 0x5
+    .line 7
+    check-cast p0, Lmh;
 
-    .line 57
-    aget v14, v1, v13
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 58
-    .line 59
-    aget v15, v2, v13
+.method public static values()[Lmh;
+    .locals 1
 
-    .line 60
-    .line 61
-    invoke-static {v14, v15, v0}, Ln1;->a(FFF)F
+    .line 1
+    sget-object v0, Lmh;->e:[Lmh;
 
-    .line 62
-    .line 63
-    .line 64
-    move-result v14
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lmh;->clone()Ljava/lang/Object;
 
-    .line 65
-    const/4 v15, 0x6
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 66
-    move/from16 p0, v3
+    .line 7
+    check-cast v0, [Lmh;
 
-    .line 67
-    .line 68
-    aget v3, v1, v15
-
-    .line 69
-    .line 70
-    move/from16 p2, v5
-
-    .line 71
-    .line 72
-    aget v5, v2, v15
-
-    .line 73
-    .line 74
-    invoke-static {v3, v5, v0}, Ln1;->a(FFF)F
-
-    .line 75
-    .line 76
-    .line 77
-    move-result v3
-
-    .line 78
-    const/4 v5, 0x7
-
-    .line 79
-    aget v1, v1, v5
-
-    .line 80
-    .line 81
-    aget v2, v2, v5
-
-    .line 82
-    .line 83
-    invoke-static {v1, v2, v0}, Ln1;->a(FFF)F
-
-    .line 84
-    .line 85
-    .line 86
-    move-result v0
-
-    .line 87
-    const/16 v1, 0x8
-
-    .line 88
-    .line 89
-    new-array v1, v1, [F
-
-    .line 90
-    .line 91
-    aput v4, v1, p0
-
-    .line 92
-    .line 93
-    aput v6, v1, p2
-
-    .line 94
-    .line 95
-    aput v8, v1, v7
-
-    .line 96
-    .line 97
-    aput v10, v1, v9
-
-    .line 98
-    .line 99
-    aput v12, v1, v11
-
-    .line 100
-    .line 101
-    aput v14, v1, v13
-
-    .line 102
-    .line 103
-    aput v3, v1, v15
-
-    .line 104
-    .line 105
-    aput v0, v1, v5
-
-    .line 106
-    .line 107
-    return-object v1
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,18 +1,15 @@
 .class public final Lwo;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Landroid/view/ViewTreeObserver$OnTouchModeChangeListener;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/android/material/search/SearchView;
+.field public final a:Lvo;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/material/search/SearchView;)V
-    .locals 0
+.method public constructor <init>(Landroidx/core/widget/NestedScrollView;)V
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -20,122 +17,51 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lwo;->a:Lcom/google/android/material/search/SearchView;
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 5
     .line 6
-    return-void
-.end method
+    const/16 v1, 0x23
 
-
-# virtual methods
-.method public final onTouchModeChanged(Z)V
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Lwo;->a:Lcom/google/android/material/search/SearchView;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lcom/google/android/material/search/SearchView;->k:Landroid/widget/EditText;
-
-    .line 4
-    .line 5
-    if-nez p1, :cond_1
-
-    .line 6
     .line 7
-    invoke-virtual {p0}, Landroid/view/View;->hasWindowFocus()Z
-
     .line 8
+    if-lt v0, v1, :cond_0
+
     .line 9
     .line 10
-    move-result p1
+    new-instance v0, Luo;
 
     .line 11
-    if-eqz p1, :cond_1
-
     .line 12
-    .line 13
-    iget-object p1, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    invoke-direct {v0, p1}, Luo;-><init>(Landroidx/core/widget/NestedScrollView;)V
 
+    .line 13
     .line 14
     .line 15
-    sget-object v1, Lhp;->d:Lhp;
+    iput-object v0, p0, Lwo;->a:Lvo;
 
     .line 16
     .line 17
-    invoke-virtual {p1, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    return-void
 
     .line 18
+    :cond_0
+    new-instance p1, Lc9;
+
     .line 19
     .line 20
-    move-result p1
+    const/16 v0, 0x17
 
     .line 21
-    if-nez p1, :cond_0
-
     .line 22
-    .line 23
-    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->D:Lhp;
+    invoke-direct {p1, v0}, Lc9;-><init>(I)V
 
+    .line 23
     .line 24
     .line 25
-    sget-object p1, Lhp;->c:Lhp;
+    iput-object p1, p0, Lwo;->a:Lvo;
 
     .line 26
     .line 27
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 28
-    .line 29
-    .line 30
-    move-result p0
-
-    .line 31
-    if-eqz p0, :cond_1
-
-    .line 32
-    .line 33
-    :cond_0
-    if-eqz v0, :cond_1
-
-    .line 34
-    .line 35
-    invoke-virtual {v0}, Landroid/view/View;->isFocused()Z
-
-    .line 36
-    .line 37
-    .line 38
-    move-result p0
-
-    .line 39
-    if-nez p0, :cond_1
-
-    .line 40
-    .line 41
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 42
-    .line 43
-    .line 44
-    new-instance p0, Li1;
-
-    .line 45
-    .line 46
-    const/4 p1, 0x6
-
-    .line 47
-    invoke-direct {p0, p1, v0}, Li1;-><init>(ILjava/lang/Object;)V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 51
-    .line 52
-    .line 53
-    :cond_1
     return-void
 .end method

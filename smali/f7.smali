@@ -1,574 +1,403 @@
-.class public abstract Lf7;
-.super Landroid/widget/BaseAdapter;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public final Lf7;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Landroid/widget/Filterable;
+.implements Ljava/util/Comparator;
 
 
 # instance fields
-.field public a:Z
-
-.field public b:Z
-
-.field public c:Landroid/database/Cursor;
-
-.field public d:I
-
-.field public e:Ld7;
-
-.field public f:Le7;
-
-.field public g:Lg7;
+.field public final synthetic a:I
 
 
-# virtual methods
-.method public abstract a(Landroid/view/View;Landroid/database/Cursor;)V
-.end method
-
-.method public b(Landroid/database/Cursor;)V
-    .locals 2
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lf7;->c:Landroid/database/Cursor;
+    iput p1, p0, Lf7;->a:I
 
     .line 2
     .line 3
-    if-ne p1, v0, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/4 v0, 0x0
-
     .line 6
-    goto :goto_0
-
-    .line 7
-    :cond_0
-    if-eqz v0, :cond_2
-
-    .line 8
-    .line 9
-    iget-object v1, p0, Lf7;->e:Ld7;
-
-    .line 10
-    .line 11
-    if-eqz v1, :cond_1
-
-    .line 12
-    .line 13
-    invoke-interface {v0, v1}, Landroid/database/Cursor;->unregisterContentObserver(Landroid/database/ContentObserver;)V
-
-    .line 14
-    .line 15
-    .line 16
-    :cond_1
-    iget-object v1, p0, Lf7;->f:Le7;
-
-    .line 17
-    .line 18
-    if-eqz v1, :cond_2
-
-    .line 19
-    .line 20
-    invoke-interface {v0, v1}, Landroid/database/Cursor;->unregisterDataSetObserver(Landroid/database/DataSetObserver;)V
-
-    .line 21
-    .line 22
-    .line 23
-    :cond_2
-    iput-object p1, p0, Lf7;->c:Landroid/database/Cursor;
-
-    .line 24
-    .line 25
-    if-eqz p1, :cond_5
-
-    .line 26
-    .line 27
-    iget-object v1, p0, Lf7;->e:Ld7;
-
-    .line 28
-    .line 29
-    if-eqz v1, :cond_3
-
-    .line 30
-    .line 31
-    invoke-interface {p1, v1}, Landroid/database/Cursor;->registerContentObserver(Landroid/database/ContentObserver;)V
-
-    .line 32
-    .line 33
-    .line 34
-    :cond_3
-    iget-object v1, p0, Lf7;->f:Le7;
-
-    .line 35
-    .line 36
-    if-eqz v1, :cond_4
-
-    .line 37
-    .line 38
-    invoke-interface {p1, v1}, Landroid/database/Cursor;->registerDataSetObserver(Landroid/database/DataSetObserver;)V
-
-    .line 39
-    .line 40
-    .line 41
-    :cond_4
-    const-string v1, "_id"
-
-    .line 42
-    .line 43
-    invoke-interface {p1, v1}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
-
-    .line 44
-    .line 45
-    .line 46
-    move-result p1
-
-    .line 47
-    iput p1, p0, Lf7;->d:I
-
-    .line 48
-    .line 49
-    const/4 p1, 0x1
-
-    .line 50
-    iput-boolean p1, p0, Lf7;->a:Z
-
-    .line 51
-    .line 52
-    invoke-virtual {p0}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
-
-    .line 53
-    .line 54
-    .line 55
-    goto :goto_0
-
-    .line 56
-    :cond_5
-    const/4 p1, -0x1
-
-    .line 57
-    iput p1, p0, Lf7;->d:I
-
-    .line 58
-    .line 59
-    const/4 p1, 0x0
-
-    .line 60
-    iput-boolean p1, p0, Lf7;->a:Z
-
-    .line 61
-    .line 62
-    invoke-virtual {p0}, Landroid/widget/BaseAdapter;->notifyDataSetInvalidated()V
-
-    .line 63
-    .line 64
-    .line 65
-    :goto_0
-    if-eqz v0, :cond_6
-
-    .line 66
-    .line 67
-    invoke-interface {v0}, Landroid/database/Cursor;->close()V
-
-    .line 68
-    .line 69
-    .line 70
-    :cond_6
     return-void
 .end method
 
-.method public abstract c(Landroid/database/Cursor;)Ljava/lang/String;
-.end method
 
-.method public final getCount()I
-    .locals 1
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 5
 
     .line 1
-    iget-boolean v0, p0, Lf7;->a:Z
+    iget p0, p0, Lf7;->a:I
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    const/4 v0, 0x1
 
     .line 4
-    .line 5
-    iget-object p0, p0, Lf7;->c:Landroid/database/Cursor;
-
-    .line 6
-    .line 7
-    if-eqz p0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-interface {p0}, Landroid/database/Cursor;->getCount()I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
-
-    .line 13
-    return p0
-
-    .line 14
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 15
-    return p0
-.end method
-
-.method public getDropDownView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Lf7;->a:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_1
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lf7;->c:Landroid/database/Cursor;
-
-    .line 6
-    .line 7
-    invoke-interface {v0, p1}, Landroid/database/Cursor;->moveToPosition(I)Z
-
-    .line 8
-    .line 9
-    .line 10
-    if-nez p2, :cond_0
-
-    .line 11
-    .line 12
-    move-object p1, p0
-
-    .line 13
-    check-cast p1, Lfs;
-
-    .line 14
-    .line 15
-    iget p2, p1, Lfs;->i:I
-
-    .line 16
-    .line 17
-    const/4 v0, 0x0
-
-    .line 18
-    iget-object p1, p1, Lfs;->j:Landroid/view/LayoutInflater;
-
-    .line 19
-    .line 20
-    invoke-virtual {p1, p2, p3, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p2
-
-    .line 24
-    :cond_0
-    iget-object p1, p0, Lf7;->c:Landroid/database/Cursor;
-
-    .line 25
-    .line 26
-    invoke-virtual {p0, p2, p1}, Lf7;->a(Landroid/view/View;Landroid/database/Cursor;)V
-
-    .line 27
-    .line 28
-    .line 29
-    return-object p2
-
-    .line 30
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 31
-    return-object p0
-.end method
-
-.method public final getFilter()Landroid/widget/Filter;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lf7;->g:Lg7;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lg7;
-
-    .line 6
-    .line 7
-    invoke-direct {v0}, Landroid/widget/Filter;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object p0, v0, Lg7;->a:Lf7;
-
-    .line 11
-    .line 12
-    iput-object v0, p0, Lf7;->g:Lg7;
-
-    .line 13
-    .line 14
-    :cond_0
-    iget-object p0, p0, Lf7;->g:Lg7;
-
-    .line 15
-    .line 16
-    return-object p0
-.end method
-
-.method public final getItem(I)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Lf7;->a:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lf7;->c:Landroid/database/Cursor;
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-interface {v0, p1}, Landroid/database/Cursor;->moveToPosition(I)Z
-
-    .line 10
-    .line 11
-    .line 12
-    iget-object p0, p0, Lf7;->c:Landroid/database/Cursor;
-
-    .line 13
-    .line 14
-    return-object p0
-
-    .line 15
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 16
-    return-object p0
-.end method
-
-.method public final getItemId(I)J
-    .locals 3
-
-    .line 1
-    iget-boolean v0, p0, Lf7;->a:Z
-
-    .line 2
-    .line 3
-    const-wide/16 v1, 0x0
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    iget-object v0, p0, Lf7;->c:Landroid/database/Cursor;
-
-    .line 8
-    .line 9
-    if-eqz v0, :cond_0
-
-    .line 10
-    .line 11
-    invoke-interface {v0, p1}, Landroid/database/Cursor;->moveToPosition(I)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p1
-
-    .line 15
-    if-eqz p1, :cond_0
-
-    .line 16
-    .line 17
-    iget-object p1, p0, Lf7;->c:Landroid/database/Cursor;
-
-    .line 18
-    .line 19
-    iget p0, p0, Lf7;->d:I
-
-    .line 20
-    .line 21
-    invoke-interface {p1, p0}, Landroid/database/Cursor;->getLong(I)J
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-wide p0
-
-    .line 25
-    return-wide p0
-
-    .line 26
-    :cond_0
-    return-wide v1
-.end method
-
-.method public getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lf7;->a:Z
-
-    .line 2
-    .line 3
     const/4 v1, 0x0
 
-    .line 4
-    if-eqz v0, :cond_2
-
     .line 5
+    const/4 v2, -0x1
+
     .line 6
-    iget-object v0, p0, Lf7;->c:Landroid/database/Cursor;
+    packed-switch p0, :pswitch_data_0
 
     .line 7
     .line 8
-    invoke-interface {v0, p1}, Landroid/database/Cursor;->moveToPosition(I)Z
-
     .line 9
+    check-cast p1, Landroid/view/View;
+
     .line 10
     .line 11
-    move-result v0
+    check-cast p2, Landroid/view/View;
 
     .line 12
-    if-eqz v0, :cond_1
-
     .line 13
-    .line 14
-    if-nez p2, :cond_0
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
 
+    .line 14
     .line 15
     .line 16
-    move-object p1, p0
+    move-result p0
 
     .line 17
-    check-cast p1, Lfs;
+    invoke-virtual {p2}, Landroid/view/View;->getTop()I
 
     .line 18
     .line 19
-    iget p2, p1, Lfs;->h:I
-
     .line 20
+    move-result p1
+
     .line 21
-    const/4 v0, 0x0
+    sub-int/2addr p0, p1
 
     .line 22
-    iget-object v1, p1, Lfs;->j:Landroid/view/LayoutInflater;
+    return p0
 
     .line 23
-    .line 24
-    invoke-virtual {v1, p2, p3, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    :pswitch_0
+    check-cast p1, Lod;
 
+    .line 24
     .line 25
+    check-cast p2, Lod;
+
     .line 26
     .line 27
-    move-result-object p2
+    iget-object p0, p1, Lod;->d:Landroidx/recyclerview/widget/j;
 
     .line 28
-    new-instance p3, Les;
-
     .line 29
-    .line 30
-    invoke-direct {p3, p2}, Les;-><init>(Landroid/view/View;)V
+    if-nez p0, :cond_0
 
+    .line 30
     .line 31
+    move v3, v0
+
     .line 32
+    goto :goto_0
+
     .line 33
-    invoke-virtual {p2, p3}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    :cond_0
+    move v3, v1
 
     .line 34
+    :goto_0
+    iget-object v4, p2, Lod;->d:Landroidx/recyclerview/widget/j;
+
     .line 35
     .line 36
-    const p3, 0x7f0900b3
+    if-nez v4, :cond_1
 
     .line 37
     .line 38
+    move v4, v0
+
     .line 39
-    invoke-virtual {p2, p3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    goto :goto_1
 
     .line 40
-    .line 41
-    .line 42
-    move-result-object p3
+    :cond_1
+    move v4, v1
 
+    .line 41
+    :goto_1
+    if-eq v3, v4, :cond_2
+
+    .line 42
     .line 43
-    check-cast p3, Landroid/widget/ImageView;
+    if-nez p0, :cond_3
 
     .line 44
     .line 45
-    iget p1, p1, Lfs;->o:I
+    goto :goto_2
 
     .line 46
-    .line 47
-    invoke-virtual {p3, p1}, Landroid/widget/ImageView;->setImageResource(I)V
+    :cond_2
+    iget-boolean p0, p1, Lod;->a:Z
 
+    .line 47
     .line 48
+    iget-boolean v3, p2, Lod;->a:Z
+
     .line 49
     .line 50
-    :cond_0
-    iget-object p1, p0, Lf7;->c:Landroid/database/Cursor;
+    if-eq p0, v3, :cond_4
 
     .line 51
     .line 52
-    invoke-virtual {p0, p2, p1}, Lf7;->a(Landroid/view/View;Landroid/database/Cursor;)V
+    if-eqz p0, :cond_7
 
     .line 53
     .line 54
+    :cond_3
+    move v0, v2
+
     .line 55
-    return-object p2
+    goto :goto_2
 
     .line 56
-    :cond_1
-    const-string p0, "couldn\'t move cursor to position "
+    :cond_4
+    iget p0, p2, Lod;->b:I
 
     .line 57
     .line 58
-    invoke-static {p0, p1}, Lab;->b(Ljava/lang/String;I)Ljava/lang/String;
+    iget v0, p1, Lod;->b:I
 
     .line 59
     .line 60
-    .line 61
-    move-result-object p0
+    sub-int v0, p0, v0
 
+    .line 61
     .line 62
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    if-eqz v0, :cond_5
 
     .line 63
     .line 64
+    goto :goto_2
+
     .line 65
-    return-object v1
+    :cond_5
+    iget p0, p1, Lod;->c:I
 
     .line 66
-    :cond_2
-    const-string p0, "this should only be called when the cursor is valid"
-
     .line 67
-    .line 68
-    invoke-static {p0}, Ll3;->e(Ljava/lang/String;)V
+    iget p1, p2, Lod;->c:I
 
+    .line 68
     .line 69
+    sub-int v0, p0, p1
+
     .line 70
     .line 71
-    return-object v1
+    if-eqz v0, :cond_6
+
+    .line 72
+    .line 73
+    goto :goto_2
+
+    .line 74
+    :cond_6
+    move v0, v1
+
+    .line 75
+    :cond_7
+    :goto_2
+    return v0
+
+    .line 76
+    :pswitch_1
+    check-cast p1, Lcj;
+
+    .line 77
+    .line 78
+    iget-object p0, p1, Lcj;->f:Ljava/lang/String;
+
+    .line 79
+    .line 80
+    check-cast p2, Lcj;
+
+    .line 81
+    .line 82
+    iget-object p1, p2, Lcj;->f:Ljava/lang/String;
+
+    .line 83
+    .line 84
+    if-ne p0, p1, :cond_8
+
+    .line 85
+    .line 86
+    move v0, v1
+
+    .line 87
+    goto :goto_3
+
+    .line 88
+    :cond_8
+    if-nez p0, :cond_9
+
+    .line 89
+    .line 90
+    move v0, v2
+
+    .line 91
+    goto :goto_3
+
+    .line 92
+    :cond_9
+    if-nez p1, :cond_a
+
+    .line 93
+    .line 94
+    goto :goto_3
+
+    .line 95
+    :cond_a
+    invoke-virtual {p0, p1}, Ljava/lang/String;->compareTo(Ljava/lang/Object;)I
+
+    .line 96
+    .line 97
+    .line 98
+    move-result v0
+
+    .line 99
+    :goto_3
+    return v0
+
+    .line 100
+    :pswitch_2
+    check-cast p1, Ly5;
+
+    .line 101
+    .line 102
+    iget-object p0, p1, Ly5;->e:Ljava/lang/String;
+
+    .line 103
+    .line 104
+    check-cast p2, Ly5;
+
+    .line 105
+    .line 106
+    iget-object p1, p2, Ly5;->e:Ljava/lang/String;
+
+    .line 107
+    .line 108
+    if-ne p0, p1, :cond_b
+
+    .line 109
+    .line 110
+    move v0, v1
+
+    .line 111
+    goto :goto_4
+
+    .line 112
+    :cond_b
+    if-nez p0, :cond_c
+
+    .line 113
+    .line 114
+    move v0, v2
+
+    .line 115
+    goto :goto_4
+
+    .line 116
+    :cond_c
+    if-nez p1, :cond_d
+
+    .line 117
+    .line 118
+    goto :goto_4
+
+    .line 119
+    :cond_d
+    invoke-virtual {p0, p1}, Ljava/lang/String;->compareTo(Ljava/lang/Object;)I
+
+    .line 120
+    .line 121
+    .line 122
+    move-result v0
+
+    .line 123
+    :goto_4
+    return v0
+
+    .line 124
+    :pswitch_3
+    check-cast p1, Landroid/view/View;
+
+    .line 125
+    .line 126
+    check-cast p2, Landroid/view/View;
+
+    .line 127
+    .line 128
+    sget-object p0, Law;->a:Ljava/lang/reflect/Field;
+
+    .line 129
+    .line 130
+    invoke-static {p1}, Ltv;->d(Landroid/view/View;)F
+
+    .line 131
+    .line 132
+    .line 133
+    move-result p0
+
+    .line 134
+    invoke-static {p2}, Ltv;->d(Landroid/view/View;)F
+
+    .line 135
+    .line 136
+    .line 137
+    move-result p1
+
+    .line 138
+    cmpl-float p2, p0, p1
+
+    .line 139
+    .line 140
+    if-lez p2, :cond_e
+
+    .line 141
+    .line 142
+    move v0, v2
+
+    .line 143
+    goto :goto_5
+
+    .line 144
+    :cond_e
+    cmpg-float p0, p0, p1
+
+    .line 145
+    .line 146
+    if-gez p0, :cond_f
+
+    .line 147
+    .line 148
+    goto :goto_5
+
+    .line 149
+    :cond_f
+    move v0, v1
+
+    .line 150
+    :goto_5
+    return v0
+
+    .line 151
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

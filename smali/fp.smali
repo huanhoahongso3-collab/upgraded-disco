@@ -1,115 +1,147 @@
-.class public final Lfp;
-.super Ld;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public final synthetic Lfp;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lfp;",
-            ">;"
-        }
-    .end annotation
-.end field
+# interfaces
+.implements Lkw;
+.implements Lyj;
 
 
 # instance fields
-.field public c:Ljava/lang/String;
-
-.field public d:I
+.field public final synthetic a:Lcom/google/android/material/search/SearchView;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lc;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x8
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Lc;-><init>(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lfp;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+.method public synthetic constructor <init>(Lcom/google/android/material/search/SearchView;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Ld;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+    iput-object p1, p0, Lfp;->a:Lcom/google/android/material/search/SearchView;
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    .line 7
-    move-result-object p2
-
-    .line 8
-    iput-object p2, p0, Lfp;->c:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p1
-
-    .line 14
-    iput p1, p0, Lfp;->d:I
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
+.method public a(Landroid/view/View;Lsx;Llw;)Lsx;
+    .locals 3
 
     .line 1
-    invoke-super {p0, p1, p2}, Ld;->writeToParcel(Landroid/os/Parcel;I)V
+    iget-object p0, p0, Lfp;->a:Lcom/google/android/material/search/SearchView;
 
     .line 2
     .line 3
+    iget-object p0, p0, Lcom/google/android/material/search/SearchView;->g:Lcom/google/android/material/appbar/MaterialToolbar;
+
     .line 4
-    iget-object p2, p0, Lfp;->c:Ljava/lang/String;
-
     .line 5
-    .line 6
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-static {p0}, Lse;->n(Landroid/view/View;)Z
 
+    .line 6
     .line 7
     .line 8
+    move-result p1
+
     .line 9
-    iget p0, p0, Lfp;->d:I
+    if-eqz p1, :cond_0
 
     .line 10
     .line 11
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    iget v0, p3, Llw;->c:I
 
     .line 12
     .line 13
+    goto :goto_0
+
     .line 14
-    return-void
+    :cond_0
+    iget v0, p3, Llw;->a:I
+
+    .line 15
+    .line 16
+    :goto_0
+    if-eqz p1, :cond_1
+
+    .line 17
+    .line 18
+    iget p1, p3, Llw;->a:I
+
+    .line 19
+    .line 20
+    goto :goto_1
+
+    .line 21
+    :cond_1
+    iget p1, p3, Llw;->c:I
+
+    .line 22
+    .line 23
+    :goto_1
+    const/16 v1, 0x287
+
+    .line 24
+    .line 25
+    iget-object v2, p2, Lsx;->a:Lox;
+
+    .line 26
+    .line 27
+    invoke-virtual {v2, v1}, Lox;->f(I)Loe;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v1
+
+    .line 31
+    iget v2, v1, Loe;->a:I
+
+    .line 32
+    .line 33
+    add-int/2addr v0, v2
+
+    .line 34
+    iget v1, v1, Loe;->c:I
+
+    .line 35
+    .line 36
+    add-int/2addr p1, v1
+
+    .line 37
+    iget v1, p3, Llw;->b:I
+
+    .line 38
+    .line 39
+    iget p3, p3, Llw;->d:I
+
+    .line 40
+    .line 41
+    invoke-virtual {p0, v0, v1, p1, p3}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 42
+    .line 43
+    .line 44
+    return-object p2
+.end method
+
+.method public g(Landroid/view/View;Lsx;)Lsx;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lfp;->a:Lcom/google/android/material/search/SearchView;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p2}, Lcom/google/android/material/search/SearchView;->e(Lcom/google/android/material/search/SearchView;Lsx;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p2
 .end method

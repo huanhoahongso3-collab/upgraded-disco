@@ -1,18 +1,25 @@
-.class public final synthetic Lah;
+.class public abstract Lah;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
-
-# interfaces
-.implements Ljava/util/Comparator;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # instance fields
-.field public final synthetic a:Ldh;
+.field public final a:Landroid/view/animation/PathInterpolator;
+
+.field public final b:Landroid/view/View;
+
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:I
+
+.field public f:Lk3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ldh;)V
-    .locals 0
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 4
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -20,146 +27,147 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lah;->a:Ldh;
+    new-instance v0, Landroid/view/animation/PathInterpolator;
 
     .line 5
     .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    .line 8
+    .line 9
+    const v3, 0x3dcccccd    # 0.1f
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-direct {v0, v3, v3, v1, v2}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object v0, p0, Lah;->a:Landroid/view/animation/PathInterpolator;
+
+    .line 16
+    .line 17
+    iput-object p1, p0, Lah;->b:Landroid/view/View;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    const v0, 0x7f0403a4
+
+    .line 24
+    .line 25
+    .line 26
+    const/16 v1, 0x12c
+
+    .line 27
+    .line 28
+    invoke-static {p1, v0, v1}, Lmb;->p(Landroid/content/Context;II)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    iput v0, p0, Lah;->c:I
+
+    .line 33
+    .line 34
+    const v0, 0x7f0403a9
+
+    .line 35
+    .line 36
+    .line 37
+    const/16 v1, 0x96
+
+    .line 38
+    .line 39
+    invoke-static {p1, v0, v1}, Lmb;->p(Landroid/content/Context;II)I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
+
+    .line 43
+    iput v0, p0, Lah;->d:I
+
+    .line 44
+    .line 45
+    const v0, 0x7f0403a8
+
+    .line 46
+    .line 47
+    .line 48
+    const/16 v1, 0x64
+
+    .line 49
+    .line 50
+    invoke-static {p1, v0, v1}, Lmb;->p(Landroid/content/Context;II)I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p1
+
+    .line 54
+    iput p1, p0, Lah;->e:I
+
+    .line 55
+    .line 56
     return-void
 .end method
 
 
 # virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+.method public final a()Lk3;
     .locals 2
 
     .line 1
-    check-cast p1, Lcom/google/android/material/button/MaterialButton;
+    iget-object v0, p0, Lah;->f:Lk3;
 
     .line 2
     .line 3
-    check-cast p2, Lcom/google/android/material/button/MaterialButton;
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    sget-object v0, Ldh;->t:Ljava/lang/Object;
+    const-string v0, "MaterialBackHelper"
 
     .line 6
     .line 7
-    iget-boolean v0, p1, Lcom/google/android/material/button/MaterialButton;->u:Z
+    const-string v1, "Must call startBackProgress() and updateBackProgress() before cancelBackProgress()"
 
     .line 8
     .line 9
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 10
     .line 11
     .line 12
-    move-result-object v0
+    :cond_0
+    iget-object v0, p0, Lah;->f:Lk3;
 
     .line 13
-    iget-boolean v1, p2, Lcom/google/android/material/button/MaterialButton;->u:Z
-
     .line 14
+    const/4 v1, 0x0
+
     .line 15
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    iput-object v1, p0, Lah;->f:Lk3;
 
     .line 16
     .line 17
-    .line 18
-    move-result-object v1
-
-    .line 19
-    invoke-virtual {v0, v1}, Ljava/lang/Boolean;->compareTo(Ljava/lang/Boolean;)I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v0
-
-    .line 23
-    if-eqz v0, :cond_0
-
-    .line 24
-    .line 25
-    return v0
-
-    .line 26
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/View;->isPressed()Z
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v0
-
-    .line 34
-    invoke-virtual {p2}, Landroid/view/View;->isPressed()Z
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v1
-
-    .line 38
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v1
-
-    .line 42
-    invoke-virtual {v0, v1}, Ljava/lang/Boolean;->compareTo(Ljava/lang/Boolean;)I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v0
-
-    .line 46
-    if-eqz v0, :cond_1
-
-    .line 47
-    .line 48
-    return v0
-
-    .line 49
-    :cond_1
-    iget-object p0, p0, Lah;->a:Ldh;
-
-    .line 50
-    .line 51
-    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
-
-    .line 52
-    .line 53
-    .line 54
-    move-result p1
-
-    .line 55
-    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result p0
-
-    .line 59
-    invoke-static {p1, p0}, Ljava/lang/Integer;->compare(II)I
-
-    .line 60
-    .line 61
-    .line 62
-    move-result p0
-
-    .line 63
-    return p0
+    return-object v0
 .end method

@@ -1,16 +1,16 @@
 .class public Landroidx/profileinstaller/ProfileInstallerInitializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lce;
+.implements Lje;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lce;"
+        "Lje;"
     }
 .end annotation
 
@@ -75,7 +75,7 @@
     .line 15
     .line 16
     .line 17
-    new-instance p0, Lx8;
+    new-instance p0, Lc9;
 
     .line 18
     .line 19
@@ -83,7 +83,7 @@
 
     .line 20
     .line 21
-    invoke-direct {p0, p1}, Lx8;-><init>(I)V
+    invoke-direct {p0, p1}, Lc9;-><init>(I)V
 
     .line 22
     .line 23

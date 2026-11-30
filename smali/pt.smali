@@ -1,27 +1,28 @@
 .class public final Lpt;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Ljava/lang/Comparable;
+.implements Ly0;
+.implements Lii;
 
 
 # instance fields
-.field public final a:B
+.field public final synthetic a:Ltt;
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
+.method public synthetic constructor <init>(Ltt;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lpt;->a:Ltt;
 
     .line 2
     .line 3
-    .line 4
-    iput-byte p1, p0, Lpt;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -29,142 +30,110 @@
 
 
 # virtual methods
-.method public final compareTo(Ljava/lang/Object;)I
+.method public m(Lki;)V
     .locals 0
 
     .line 1
-    check-cast p1, Lpt;
+    iget-object p0, p0, Lpt;->a:Ltt;
 
     .line 2
     .line 3
-    iget-byte p1, p1, Lpt;->a:B
+    iget-object p1, p0, Ltt;->a:Landroidx/appcompat/widget/b;
 
     .line 4
     .line 5
-    iget-byte p0, p0, Lpt;->a:B
+    iget-object p1, p1, Landroidx/appcompat/widget/b;->s:Landroidx/appcompat/widget/a;
 
     .line 6
     .line 7
-    and-int/lit16 p0, p0, 0xff
+    if-eqz p1, :cond_0
 
     .line 8
     .line 9
-    and-int/lit16 p1, p1, 0xff
+    iget-object p1, p1, Landroidx/appcompat/widget/a;->r:Lt0;
 
     .line 10
     .line 11
-    if-ge p0, p1, :cond_0
+    if-eqz p1, :cond_0
 
     .line 12
     .line 13
-    const/4 p0, -0x1
+    invoke-virtual {p1}, Lpi;->b()Z
 
     .line 14
-    return p0
-
     .line 15
-    :cond_0
-    if-ne p0, p1, :cond_1
-
     .line 16
+    move-result p1
+
     .line 17
-    const/4 p0, 0x0
+    if-eqz p1, :cond_0
 
     .line 18
-    return p0
-
     .line 19
-    :cond_1
-    const/4 p0, 0x1
+    return-void
 
     .line 20
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    instance-of v0, p1, Lpt;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    goto :goto_0
-
-    .line 6
     :cond_0
-    check-cast p1, Lpt;
+    iget-object p0, p0, Ltt;->G:Lh0;
 
-    .line 7
-    .line 8
-    iget-byte p1, p1, Lpt;->a:B
+    .line 21
+    .line 22
+    iget-object p0, p0, Lh0;->b:Ljava/lang/Object;
 
-    .line 9
-    .line 10
-    iget-byte p0, p0, Lpt;->a:B
+    .line 23
+    .line 24
+    check-cast p0, Ljava/util/concurrent/CopyOnWriteArrayList;
 
-    .line 11
-    .line 12
-    if-eq p0, p1, :cond_1
+    .line 25
+    .line 26
+    invoke-virtual {p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
 
-    .line 13
-    .line 14
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 15
-    return p0
-
-    .line 16
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 17
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget-byte p0, p0, Lpt;->a:B
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Ljava/lang/Byte;->hashCode(B)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    iget-byte p0, p0, Lpt;->a:B
-
-    .line 2
-    .line 3
-    and-int/lit16 p0, p0, 0xff
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    .line 6
-    .line 7
-    .line 8
+    .line 27
+    .line 28
+    .line 29
     move-result-object p0
 
-    .line 9
-    return-object p0
+    .line 30
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result p1
+
+    .line 34
+    if-nez p1, :cond_1
+
+    .line 35
+    .line 36
+    return-void
+
+    .line 37
+    :cond_1
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
+
+    .line 41
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-static {}, Lhg;->a()V
+
+    .line 45
+    .line 46
+    .line 47
+    return-void
+.end method
+
+.method public r()V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

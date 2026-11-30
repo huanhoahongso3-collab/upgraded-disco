@@ -1,227 +1,266 @@
 .class public final Lpa;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+# interfaces
+.implements Lta;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Ljava/lang/Object;
+.field public final synthetic b:Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;I)V
-    .locals 0
-
-    .line 11
-    iput p3, p0, Lpa;->a:I
-
-    iput-object p1, p0, Lpa;->b:Ljava/lang/Object;
-
-    iput-object p2, p0, Lpa;->c:Ljava/lang/Object;
-
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lv6$a;Landroid/view/View;I)V
+.method public synthetic constructor <init>(Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;I)V
     .locals 0
 
     .line 1
-    iput p3, p0, Lpa;->a:I
+    iput p2, p0, Lpa;->a:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lpa;->c:Ljava/lang/Object;
+    iput-object p1, p0, Lpa;->b:Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lpa;->b:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
     .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 4
+.method public final a()I
+    .locals 1
 
     .line 1
-    iget p1, p0, Lpa;->a:I
+    iget v0, p0, Lpa;->a:I
 
     .line 2
     .line 3
-    const/4 v0, 0x4
+    iget-object p0, p0, Lpa;->b:Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;
 
     .line 4
-    const/4 v1, 0x1
-
     .line 5
-    const/4 v2, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 6
-    iget-object v3, p0, Lpa;->c:Ljava/lang/Object;
-
     .line 7
     .line 8
-    iget-object p0, p0, Lpa;->b:Ljava/lang/Object;
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
     .line 9
     .line 10
-    packed-switch p1, :pswitch_data_0
-
     .line 11
+    move-result p0
+
     .line 12
+    return p0
+
     .line 13
-    check-cast p0, Lzv;
+    :pswitch_0
+    invoke-virtual {p0}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->getCollapsedSize()I
 
     .line 14
     .line 15
-    const/high16 p1, 0x3f800000    # 1.0f
-
     .line 16
+    move-result p0
+
     .line 17
-    iget-object p0, p0, Lzv;->a:Lyv;
+    return p0
 
     .line 18
-    .line 19
-    invoke-virtual {p0, p1}, Lyv;->d(F)V
-
-    .line 20
-    .line 21
-    .line 22
-    check-cast v3, Landroid/view/View;
-
-    .line 23
-    .line 24
-    invoke-static {v3}, Lvv;->e(Landroid/view/View;)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :pswitch_0
-    check-cast p0, Landroid/view/View;
-
-    .line 29
-    .line 30
-    check-cast v3, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;
-
-    .line 31
-    .line 32
-    iput-object v2, v3, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->l:Landroid/view/ViewPropertyAnimator;
-
-    .line 33
-    .line 34
-    iget p1, v3, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->k:I
-
-    .line 35
-    .line 36
-    if-ne p1, v1, :cond_0
-
-    .line 37
-    .line 38
-    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p1
-
-    .line 42
-    if-nez p1, :cond_0
-
-    .line 43
-    .line 44
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 45
-    .line 46
-    .line 47
-    :cond_0
-    return-void
-
-    .line 48
-    :pswitch_1
-    check-cast p0, Landroid/view/View;
-
-    .line 49
-    .line 50
-    check-cast v3, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
-
-    .line 51
-    .line 52
-    iput-object v2, v3, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->l:Landroid/view/ViewPropertyAnimator;
-
-    .line 53
-    .line 54
-    iget p1, v3, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->j:I
-
-    .line 55
-    .line 56
-    if-ne p1, v1, :cond_1
-
-    .line 57
-    .line 58
-    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
-
-    .line 59
-    .line 60
-    .line 61
-    move-result p1
-
-    .line 62
-    if-nez p1, :cond_1
-
-    .line 63
-    .line 64
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 65
-    .line 66
-    .line 67
-    :cond_1
-    return-void
-
-    .line 68
-    :pswitch_2
-    check-cast p0, Lo5;
-
-    .line 69
-    .line 70
-    invoke-interface {p0, v2}, Lo5;->setCircularRevealOverlayDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 71
-    .line 72
-    .line 73
-    return-void
-
-    .line 74
     nop
 
-    .line 75
+    .line 19
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method
 
-.method public onAnimationStart(Landroid/animation/Animator;)V
+.method public final c()I
     .locals 1
+
+    .line 1
+    iget v0, p0, Lpa;->a:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lpa;->b:Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    iget p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->b0:I
+
+    .line 9
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    invoke-virtual {p0}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->getCollapsedPadding()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    return p0
+
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final d()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lpa;->a:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lpa;->b:Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    iget p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->a0:I
+
+    .line 9
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    invoke-virtual {p0}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->getCollapsedPadding()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    return p0
+
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final e()I
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lpa;->a:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lpa;->b:Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingStart()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v1
+
+    .line 16
+    sub-int/2addr v0, v1
+
+    .line 17
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingEnd()I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    sub-int/2addr v0, v1
+
+    .line 22
+    iget v1, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->a0:I
+
+    .line 23
+    .line 24
+    add-int/2addr v0, v1
+
+    .line 25
+    iget p0, p0, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->b0:I
+
+    .line 26
+    .line 27
+    add-int/2addr v0, p0
+
+    .line 28
+    return v0
+
+    .line 29
+    :pswitch_0
+    invoke-virtual {p0}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->getCollapsedSize()I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p0
+
+    .line 33
+    return p0
+
+    .line 34
+    nop
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final f()Landroid/view/ViewGroup$LayoutParams;
+    .locals 2
 
     .line 1
     iget v0, p0, Lpa;->a:I
@@ -233,42 +272,54 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+    new-instance p0, Landroid/view/ViewGroup$LayoutParams;
 
     .line 7
     .line 8
+    const/4 v0, -0x2
+
     .line 9
-    return-void
+    invoke-direct {p0, v0, v0}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
 
     .line 10
-    :pswitch_0
-    iget-object p1, p0, Lpa;->b:Ljava/lang/Object;
-
     .line 11
     .line 12
-    check-cast p1, Lo5;
+    return-object p0
 
     .line 13
+    :pswitch_0
+    new-instance v0, Landroid/view/ViewGroup$LayoutParams;
+
     .line 14
-    iget-object p0, p0, Lpa;->c:Ljava/lang/Object;
-
     .line 15
+    iget-object p0, p0, Lpa;->b:Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;
+
     .line 16
-    check-cast p0, Landroid/graphics/drawable/Drawable;
-
     .line 17
-    .line 18
-    invoke-interface {p1, p0}, Lo5;->setCircularRevealOverlayDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->getCollapsedSize()I
 
+    .line 18
     .line 19
     .line 20
+    move-result v1
+
     .line 21
-    return-void
+    invoke-virtual {p0}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->getCollapsedSize()I
 
     .line 22
-    nop
-
     .line 23
+    .line 24
+    move-result p0
+
+    .line 25
+    invoke-direct {v0, v1, p0}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-object v0
+
+    .line 29
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

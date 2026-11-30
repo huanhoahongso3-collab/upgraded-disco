@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/bottomappbar/BottomAppBar$Behavior;
 .super Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
@@ -96,7 +96,7 @@
 
 
 # virtual methods
-.method public final l(Lv6;Landroid/view/View;I)Z
+.method public final l(Lz6;Landroid/view/View;I)Z
     .locals 4
 
     .line 1
@@ -158,7 +158,7 @@
     move-result-object v1
 
     .line 31
-    check-cast v1, Ly6;
+    check-cast v1, Lc7;
 
     .line 32
     .line 33
@@ -215,7 +215,7 @@
     .line 58
     .line 59
     :cond_0
-    invoke-virtual {v1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getShowMotionSpec()Lui;
+    invoke-virtual {v1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getShowMotionSpec()Lhj;
 
     .line 60
     .line 61
@@ -238,7 +238,7 @@
     .line 70
     .line 71
     :cond_1
-    invoke-virtual {v1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getHideMotionSpec()Lui;
+    invoke-virtual {v1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getHideMotionSpec()Lhj;
 
     .line 72
     .line 73
@@ -261,37 +261,37 @@
     .line 82
     .line 83
     :cond_2
-    iget-object v2, p2, Lcom/google/android/material/bottomappbar/BottomAppBar;->n0:Lt3;
+    iget-object v2, p2, Lcom/google/android/material/bottomappbar/BottomAppBar;->n0:Lw3;
 
     .line 84
     .line 85
-    invoke-virtual {v1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->c(Lt3;)V
+    invoke-virtual {v1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->c(Lw3;)V
 
     .line 86
     .line 87
     .line 88
-    new-instance v2, Lt3;
+    new-instance v2, Lw3;
 
     .line 89
     .line 90
     const/4 v3, 0x3
 
     .line 91
-    invoke-direct {v2, p2, v3}, Lt3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
+    invoke-direct {v2, p2, v3}, Lw3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;I)V
 
     .line 92
     .line 93
     .line 94
-    invoke-virtual {v1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->d(Lt3;)V
+    invoke-virtual {v1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->d(Lw3;)V
 
     .line 95
     .line 96
     .line 97
-    iget-object v2, p2, Lcom/google/android/material/bottomappbar/BottomAppBar;->o0:Lu3;
+    iget-object v2, p2, Lcom/google/android/material/bottomappbar/BottomAppBar;->o0:Lx3;
 
     .line 98
     .line 99
-    invoke-virtual {v1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->e(Lu3;)V
+    invoke-virtual {v1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->e(Lx3;)V
 
     .line 100
     .line 101
@@ -312,12 +312,12 @@
     .line 109
     .line 110
     :cond_4
-    invoke-virtual {p1, p2, p3}, Lv6;->r(Landroid/view/View;I)V
+    invoke-virtual {p1, p2, p3}, Lz6;->r(Landroid/view/View;I)V
 
     .line 111
     .line 112
     .line 113
-    invoke-super {p0, p1, p2, p3}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->l(Lv6;Landroid/view/View;I)Z
+    invoke-super {p0, p1, p2, p3}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->l(Lz6;Landroid/view/View;I)Z
 
     .line 114
     .line 115
@@ -328,7 +328,7 @@
     return p0
 .end method
 
-.method public final t(Lv6;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)Z
+.method public final t(Lz6;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)Z
     .locals 1
 
     .line 1
@@ -348,7 +348,7 @@
 
     .line 8
     .line 9
-    invoke-super/range {p0 .. p6}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->t(Lv6;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)Z
+    invoke-super/range {p0 .. p6}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->t(Lz6;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)Z
 
     .line 10
     .line 11

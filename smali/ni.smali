@@ -1,209 +1,297 @@
-.class public final Lni;
-.super Lse;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.class public abstract Lni;
+.super Ljava/lang/Object;
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Lic;
+.implements Lfr;
+.implements Lvi;
+.implements Landroid/widget/AdapterView$OnItemClickListener;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Lorg/luckypray/dexkit/DexKitBridge;
-
-.field public final synthetic c:Lpi;
-
-.field public final synthetic d:I
+.field public a:Landroid/graphics/Rect;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/luckypray/dexkit/DexKitBridge;Lpi;II)V
-    .locals 0
+.method public static m(Landroid/widget/ListAdapter;Landroid/content/Context;I)I
+    .locals 10
 
     .line 1
-    iput p4, p0, Lni;->a:I
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    iput-object p1, p0, Lni;->b:Lorg/luckypray/dexkit/DexKitBridge;
+    invoke-static {v0, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
+    .line 3
     .line 4
     .line 5
-    iput-object p2, p0, Lni;->c:Lpi;
+    move-result v1
 
     .line 6
-    .line 7
-    iput p3, p0, Lni;->d:I
-
-    .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 6
-
-    .line 1
-    iget v0, p0, Lni;->a:I
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    const/4 v2, 0x0
-
-    .line 5
-    const/4 v3, 0x1
-
-    .line 6
-    iget v4, p0, Lni;->d:I
+    invoke-static {v0, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     .line 7
     .line 8
-    iget-object v5, p0, Lni;->c:Lpi;
-
     .line 9
+    move-result v2
+
     .line 10
-    iget-object p0, p0, Lni;->b:Lorg/luckypray/dexkit/DexKitBridge;
+    invoke-interface {p0}, Landroid/widget/Adapter;->getCount()I
 
     .line 11
     .line 12
-    packed-switch v0, :pswitch_data_0
-
     .line 13
+    move-result v3
+
     .line 14
+    const/4 v4, 0x0
+
     .line 15
-    iget v0, v5, Lpi;->g:I
+    move v5, v0
 
     .line 16
+    move v6, v5
+
     .line 17
-    invoke-static {v4, v0}, Li3;->a(II)J
+    move-object v7, v4
 
     .line 18
-    .line 19
-    .line 20
-    move-result-wide v4
+    move-object v8, v7
 
+    .line 19
+    :goto_0
+    if-ge v0, v3, :cond_4
+
+    .line 20
     .line 21
-    new-array v0, v3, [J
+    invoke-interface {p0, v0}, Landroid/widget/Adapter;->getItemViewType(I)I
 
     .line 22
     .line 23
-    aput-wide v4, v0, v2
-
     .line 24
+    move-result v9
+
     .line 25
-    invoke-virtual {p0, v0}, Lorg/luckypray/dexkit/DexKitBridge;->g([J)Lv5;
+    if-eq v9, v6, :cond_0
 
     .line 26
     .line 27
+    move-object v8, v4
+
     .line 28
-    move-result-object p0
+    move v6, v9
 
     .line 29
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->isEmpty()Z
+    :cond_0
+    if-nez v7, :cond_1
 
     .line 30
     .line 31
-    .line 32
-    move-result v0
+    new-instance v7, Landroid/widget/FrameLayout;
 
+    .line 32
     .line 33
-    if-eqz v0, :cond_0
+    invoke-direct {v7, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
     .line 34
     .line 35
-    goto :goto_0
-
     .line 36
-    :cond_0
-    invoke-virtual {p0}, Lj3;->first()Ljava/lang/Object;
+    :cond_1
+    invoke-interface {p0, v0, v8, v7}, Landroid/widget/Adapter;->getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
 
     .line 37
     .line 38
     .line 39
-    move-result-object v1
+    move-result-object v8
 
     .line 40
-    :goto_0
-    check-cast v1, Lu5;
+    invoke-virtual {v8, v1, v2}, Landroid/view/View;->measure(II)V
 
     .line 41
     .line 42
-    return-object v1
-
     .line 43
-    :pswitch_0
-    iget v0, v5, Lpi;->d:I
+    invoke-virtual {v8}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 44
     .line 45
-    invoke-static {v4, v0}, Li3;->a(II)J
-
     .line 46
-    .line 47
-    .line 48
-    move-result-wide v4
+    move-result v9
 
+    .line 47
+    if-lt v9, p2, :cond_2
+
+    .line 48
     .line 49
-    new-array v0, v3, [J
+    return p2
 
     .line 50
-    .line 51
-    aput-wide v4, v0, v2
+    :cond_2
+    if-le v9, v5, :cond_3
 
+    .line 51
     .line 52
+    move v5, v9
+
     .line 53
-    invoke-virtual {p0, v0}, Lorg/luckypray/dexkit/DexKitBridge;->g([J)Lv5;
+    :cond_3
+    add-int/lit8 v0, v0, 0x1
 
     .line 54
     .line 55
+    goto :goto_0
+
     .line 56
-    move-result-object p0
+    :cond_4
+    return v5
+.end method
 
-    .line 57
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->isEmpty()Z
 
-    .line 58
-    .line 59
-    .line 60
-    move-result v0
+# virtual methods
+.method public final c(Lmi;)Z
+    .locals 0
 
-    .line 61
-    if-eqz v0, :cond_1
+    .line 1
+    const/4 p0, 0x0
 
-    .line 62
-    .line 63
+    .line 2
+    return p0
+.end method
+
+.method public final e(Lmi;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final h(Landroid/content/Context;Lki;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public abstract l(Lki;)V
+.end method
+
+.method public abstract n(Landroid/view/View;)V
+.end method
+
+.method public abstract o(Z)V
+.end method
+
+.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Landroid/widget/AdapterView;->getAdapter()Landroid/widget/Adapter;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    check-cast p1, Landroid/widget/ListAdapter;
+
+    .line 6
+    .line 7
+    instance-of p2, p1, Landroid/widget/HeaderViewListAdapter;
+
+    .line 8
+    .line 9
+    if-eqz p2, :cond_0
+
+    .line 10
+    .line 11
+    move-object p2, p1
+
+    .line 12
+    check-cast p2, Landroid/widget/HeaderViewListAdapter;
+
+    .line 13
+    .line 14
+    invoke-virtual {p2}, Landroid/widget/HeaderViewListAdapter;->getWrappedAdapter()Landroid/widget/ListAdapter;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p2
+
+    .line 18
+    check-cast p2, Lhi;
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    move-object p2, p1
+
+    .line 22
+    check-cast p2, Lhi;
+
+    .line 23
+    .line 24
+    :goto_0
+    iget-object p2, p2, Lhi;->a:Lki;
+
+    .line 25
+    .line 26
+    invoke-interface {p1, p3}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p1
+
+    .line 30
+    check-cast p1, Landroid/view/MenuItem;
+
+    .line 31
+    .line 32
+    instance-of p3, p0, Lg5;
+
+    .line 33
+    .line 34
+    if-nez p3, :cond_1
+
+    .line 35
+    .line 36
+    const/4 p3, 0x0
+
+    .line 37
     goto :goto_1
 
-    .line 64
+    .line 38
     :cond_1
-    invoke-virtual {p0}, Lj3;->first()Ljava/lang/Object;
+    const/4 p3, 0x4
 
-    .line 65
-    .line 66
-    .line 67
-    move-result-object v1
-
-    .line 68
+    .line 39
     :goto_1
-    check-cast v1, Lu5;
+    invoke-virtual {p2, p1, p0, p3}, Lki;->p(Landroid/view/MenuItem;Lni;I)Z
 
-    .line 69
-    .line 70
-    return-object v1
+    .line 40
+    .line 41
+    .line 42
+    return-void
+.end method
 
-    .line 71
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+.method public abstract p(I)V
+.end method
+
+.method public abstract q(I)V
+.end method
+
+.method public abstract r(Landroid/widget/PopupWindow$OnDismissListener;)V
+.end method
+
+.method public abstract s(Z)V
+.end method
+
+.method public abstract t(I)V
 .end method

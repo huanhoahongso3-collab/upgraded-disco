@@ -1,196 +1,84 @@
-.class public abstract synthetic Lye;
+.class public abstract Lye;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
+
+# interfaces
+.implements Ljava/io/Serializable;
 
 
-# static fields
-.field public static final synthetic a:[I
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 1
 
     .line 1
-    invoke-static {}, Lze;->values()[Lze;
+    sget-object v0, Lcn;->a:Ldn;
 
     .line 2
     .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 4
-    move-result-object v0
-
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 7
     .line 8
-    :try_start_0
-    sget-object v1, Lze;->ON_CREATE:Lze;
-
     .line 9
+    move-result-object p0
+
     .line 10
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {p0}, Ljava/lang/Class;->getGenericInterfaces()[Ljava/lang/reflect/Type;
 
     .line 11
     .line 12
     .line 13
-    move-result v1
+    move-result-object p0
 
     .line 14
-    const/4 v2, 0x1
+    const/4 v0, 0x0
 
     .line 15
-    aput v2, v0, v1
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+    aget-object p0, p0, v0
 
     .line 16
     .line 17
-    :catch_0
-    :try_start_1
-    sget-object v1, Lze;->ON_STOP:Lze;
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 18
     .line 19
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
     .line 20
-    .line 21
-    .line 22
-    move-result v1
+    move-result-object p0
 
+    .line 21
+    const-string v0, "kotlin.jvm.functions."
+
+    .line 22
     .line 23
-    const/4 v2, 0x2
+    invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 24
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
     .line 25
     .line 26
-    :catch_1
-    :try_start_2
-    sget-object v1, Lze;->ON_START:Lze;
+    move-result v0
 
     .line 27
-    .line 28
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    if-eqz v0, :cond_0
 
+    .line 28
     .line 29
+    const/16 v0, 0x15
+
     .line 30
     .line 31
-    move-result v1
+    invoke-virtual {p0, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     .line 32
-    const/4 v2, 0x3
-
     .line 33
-    aput v2, v0, v1
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
-
     .line 34
+    move-result-object p0
+
     .line 35
-    :catch_2
-    :try_start_3
-    sget-object v1, Lze;->ON_PAUSE:Lze;
-
-    .line 36
-    .line 37
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v1
-
-    .line 41
-    const/4 v2, 0x4
-
-    .line 42
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
-    .line 43
-    .line 44
-    :catch_3
-    :try_start_4
-    sget-object v1, Lze;->ON_RESUME:Lze;
-
-    .line 45
-    .line 46
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v1
-
-    .line 50
-    const/4 v2, 0x5
-
-    .line 51
-    aput v2, v0, v1
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
-    .line 52
-    .line 53
-    :catch_4
-    :try_start_5
-    sget-object v1, Lze;->ON_DESTROY:Lze;
-
-    .line 54
-    .line 55
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result v1
-
-    .line 59
-    const/4 v2, 0x6
-
-    .line 60
-    aput v2, v0, v1
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
-
-    .line 61
-    .line 62
-    :catch_5
-    :try_start_6
-    sget-object v1, Lze;->ON_ANY:Lze;
-
-    .line 63
-    .line 64
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 65
-    .line 66
-    .line 67
-    move-result v1
-
-    .line 68
-    const/4 v2, 0x7
-
-    .line 69
-    aput v2, v0, v1
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
-
-    .line 70
-    .line 71
-    :catch_6
-    sput-object v0, Lye;->a:[I
-
-    .line 72
-    .line 73
-    return-void
+    :cond_0
+    return-object p0
 .end method

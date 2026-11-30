@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/search/SearchBar$ScrollingViewBehavior;
 .super Lcom/google/android/material/appbar/AppBarLayout$ScrollingViewBehavior;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 
 # annotations
@@ -54,11 +54,11 @@
 
 
 # virtual methods
-.method public final h(Lv6;Landroid/view/View;Landroid/view/View;)Z
+.method public final h(Lz6;Landroid/view/View;Landroid/view/View;)Z
     .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2, p3}, Lcom/google/android/material/appbar/AppBarLayout$ScrollingViewBehavior;->h(Lv6;Landroid/view/View;Landroid/view/View;)Z
+    invoke-super {p0, p1, p2, p3}, Lcom/google/android/material/appbar/AppBarLayout$ScrollingViewBehavior;->h(Lz6;Landroid/view/View;Landroid/view/View;)Z
 
     .line 2
     .line 3

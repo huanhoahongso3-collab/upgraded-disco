@@ -1,18 +1,39 @@
 .class public final Lo7;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
+
+# static fields
+.field public static final b:Ljava/lang/ThreadLocal;
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/atomic/AtomicInteger;
+.field public final a:Landroid/text/TextPaint;
 
 
 # direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Ljava/lang/ThreadLocal;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lo7;->b:Ljava/lang/ThreadLocal;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
 .method public constructor <init>()V
-    .locals 2
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -20,82 +41,27 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
+    new-instance v0, Landroid/text/TextPaint;
 
     .line 5
     .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lo7;->a:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/Thread;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance p1, Ljava/lang/StringBuilder;
+    invoke-direct {v0}, Landroid/text/TextPaint;-><init>()V
 
     .line 7
     .line 8
-    const-string v1, "arch_disk_io_"
-
     .line 9
-    .line 10
-    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput-object v0, p0, Lo7;->a:Landroid/text/TextPaint;
 
+    .line 10
     .line 11
+    const/high16 p0, 0x41200000    # 10.0f
+
     .line 12
     .line 13
-    iget-object p0, p0, Lo7;->a:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-virtual {v0, p0}, Landroid/graphics/Paint;->setTextSize(F)V
 
     .line 14
     .line 15
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
-
     .line 16
-    .line 17
-    .line 18
-    move-result p0
-
-    .line 19
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p0
-
-    .line 26
-    invoke-virtual {v0, p0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
-
-    .line 27
-    .line 28
-    .line 29
-    return-object v0
+    return-void
 .end method

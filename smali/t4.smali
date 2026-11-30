@@ -1,17 +1,28 @@
-.class public final synthetic Lt4;
+.class public abstract Lt4;
 .super Ljava/lang/Object;
-.source "r8-map-id-b91a544ab087b3eb6c80df88b36eae10fab43b20bd201f3729a8742feab138ad"
+.source "r8-map-id-682b31bb986dcef6d20be32f39c897fcb795a9bae029a56a54f4f4fc2f142ab4"
 
 # interfaces
-.implements Landroid/view/View$OnLayoutChangeListener;
+.implements Lue;
+.implements Ljava/io/Serializable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/android/material/carousel/CarouselLayoutManager;
+.field public transient a:Lue;
+
+.field public final b:Ljava/lang/Object;
+
+.field public final c:Ljava/lang/Class;
+
+.field public final d:Ljava/lang/String;
+
+.field public final e:Ljava/lang/String;
+
+.field public final f:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/android/material/carousel/CarouselLayoutManager;)V
+.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)V
     .locals 0
 
     .line 1
@@ -20,68 +31,89 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lt4;->a:Lcom/google/android/material/carousel/CarouselLayoutManager;
+    iput-object p1, p0, Lt4;->b:Ljava/lang/Object;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lt4;->c:Ljava/lang/Class;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lt4;->d:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lt4;->e:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    iput-boolean p5, p0, Lt4;->f:Z
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
-    .locals 0
+.method public abstract d()Lue;
+.end method
+
+.method public final e()Lu5;
+    .locals 1
 
     .line 1
-    sub-int/2addr p4, p2
+    iget-boolean v0, p0, Lt4;->f:Z
 
     .line 2
-    sub-int/2addr p8, p6
-
     .line 3
-    if-ne p4, p8, :cond_1
+    iget-object p0, p0, Lt4;->c:Ljava/lang/Class;
 
     .line 4
     .line 5
-    sub-int/2addr p5, p3
+    if-eqz v0, :cond_0
 
     .line 6
-    sub-int/2addr p9, p7
-
     .line 7
-    if-eq p5, p9, :cond_0
+    sget-object v0, Lcn;->a:Ldn;
 
     .line 8
     .line 9
-    goto :goto_0
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 10
-    :cond_0
-    return-void
-
     .line 11
-    :cond_1
-    :goto_0
-    new-instance p2, Li1;
-
     .line 12
-    .line 13
-    const/4 p3, 0x1
+    new-instance v0, Ljk;
 
+    .line 13
     .line 14
-    iget-object p0, p0, Lt4;->a:Lcom/google/android/material/carousel/CarouselLayoutManager;
+    invoke-direct {v0, p0}, Ljk;-><init>(Ljava/lang/Class;)V
 
     .line 15
     .line 16
-    invoke-direct {p2, p3, p0}, Li1;-><init>(ILjava/lang/Object;)V
-
     .line 17
-    .line 18
-    .line 19
-    invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    return-object v0
 
+    .line 18
+    :cond_0
+    sget-object v0, Lcn;->a:Ldn;
+
+    .line 19
     .line 20
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 21
     .line 22
-    return-void
+    .line 23
+    new-instance v0, Lb6;
+
+    .line 24
+    .line 25
+    invoke-direct {v0, p0}, Lb6;-><init>(Ljava/lang/Class;)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-object v0
 .end method
